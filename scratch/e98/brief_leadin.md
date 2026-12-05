@@ -1,0 +1,3 @@
+# kind: leadin (target 230 rows)
+Fields: "question". A trivia question with a single, unambiguous one-word answer (the gold) that is common knowledge. Mix categories widely: geography (capitals, countries, rivers, oceans, continents), science (planets, elements, organs, gases), animals, food, sports, music instruments, history (famous people's surnames that are one token), language, colors, body, measures, everyday objects, numbers (gold may be a number written in digits like "12" or "206"). 5 to 30 words. The question must not contain the answer or any distractor. Cap: 3 rows per gold (prefer 1).
+Example: {"gold": "Paris", "accept": "Paris", "question": "Which city is the capital of France?", "distractors": ["Lyon", "Rome", "Madrid", "Berlin"]}

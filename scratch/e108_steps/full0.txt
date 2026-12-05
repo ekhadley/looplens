@@ -1,0 +1,2 @@
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-F-s0 lr=1e-3 tokens=240 nsel=120 epochs=3
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py read e108-F-s0-r16 e55sel

@@ -1,0 +1,16 @@
+[project]
+name = "looplens"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "mechtools",
+    "nnsight==0.8.4",
+    "openai>=3.58.0",
+    "pronouncing>=0.3.0",
+    "torchvision>=0.29.2",
+    "transformers==5.24.0",
+]
+
+[tool.uv.sources]
+mechtools = { git = "ssh://git@github.com/ekhadley/mechtools" }

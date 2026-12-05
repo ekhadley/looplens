@@ -1,0 +1,233 @@
+kitten,kitty||What do you call a baby cat?||A baby cat||puppy,cub,foal,calf
+puppy,pup||What do you call a baby dog?||A baby dog||kitten,cub,foal,calf
+foal||What is a baby horse called?||A baby horse||kitten,puppy,calf,lamb
+calf,calves||What is a baby cow called?||A baby cow||kitten,puppy,foal,lamb
+lamb,lambs||What is a baby sheep called?||A baby sheep||kitten,puppy,foal,calf
+fawn,fawns||What is a baby deer called?||A baby deer||kitten,puppy,foal,lamb
+chick,chicks||What is a baby chicken called?||A baby chicken||kitten,puppy,foal,lamb
+cub,cubs||What is a baby bear called?||A baby bear||kitten,puppy,foal,lamb
+pilot,pilots||What is the word for a person who flies planes?||A person who flies planes||doctor,nurse,chef,baker
+baker,bakers||What do you call a person who makes bread for a living?||A person who makes bread for a living||pilot,nurse,chef,judge
+nurse,nurses||What do you call a person who cares for patients in a hospital alongside doctors?||A person who cares for patients in a hospital alongside doctors||pilot,baker,chef,judge
+teacher,teachers||What do you call a person who teaches students at a school?||A person who teaches students at a school||pilot,nurse,chef,judge
+farmer,farmers||What do you call a person who grows crops and raises animals on a farm?||A person who grows crops and raises animals on a farm||pilot,nurse,chef,judge
+judge,judges||What is the word for the official who presides over a trial in a courtroom?||The official who presides over a trial in a courtroom||pilot,nurse,chef,baker
+chef,chefs||What do you call the head cook of a restaurant kitchen?||The head cook of a restaurant kitchen||pilot,nurse,judge,baker
+pack,packs||What is the name for a group of wolves?||A group of wolves||herd,flock,pride,swarm
+herd,herds||What is the name for a group of cattle?||A group of cattle||pack,flock,pride,swarm
+flock,flocks||What is the name for a group of sheep?||A group of sheep||pack,herd,pride,swarm
+pride,prides||What is the name for a group of lions?||A group of lions||pack,herd,flock,swarm
+swarm,swarms||What is the name for a large group of bees?||A large group of bees||pack,herd,flock,pride
+school,schools||What is the name for a group of fish swimming together?||A group of fish swimming together||pack,herd,flock,swarm
+pod,pods||What is the name for a group of whales?||A group of whales||pack,herd,flock,pride
+pork||What do we call the meat of a pig?||The meat of a pig||beef,veal,lamb,ham
+beef||What do we call the meat of a cow?||The meat of a cow||pork,veal,lamb,ham
+veal||What do we call the meat of a young calf?||The meat of a young calf||pork,beef,lamb,ham
+mare,mares||What is a female horse called?||A female horse||bull,boar,ram,sow
+sow,sows||What is a female pig called?||A female pig||bull,mare,ram,ewe
+ewe,ewes||What is a female sheep called?||A female sheep||bull,mare,boar,sow
+bull,bulls||What is a male cow called?||A male cow||mare,boar,sow,ewe
+boar,boars||What is a male pig called?||A male pig||bull,mare,ram,ewe
+ram,rams||What is a male sheep called?||A male sheep||bull,mare,boar,sow
+hen,hens||What is a female chicken called?||A female chicken||bull,mare,boar,ram
+knife,knives||What do you call the sharp handheld tool used to cut food at the table?||The sharp handheld tool used to cut food at the table||fork,spoon,plate,bowl
+fork,forks||What is the name of the utensil with prongs used to pick up food?||The utensil with prongs used to pick up food||knife,spoon,plate,bowl
+spoon,spoons||What is the name of the utensil with a round bowl used to eat soup?||The utensil with a round bowl used to eat soup||knife,fork,plate,cup
+hammer,hammers||What is the tool used to drive nails into wood?||The tool used to drive nails into wood||saw,drill,wrench,knife
+saw,saws||What is the tool with a toothed blade used to cut wood?||The tool with a toothed blade used to cut wood||hammer,drill,wrench,knife
+drill,drills||What is the power tool that bores holes?||The power tool that bores holes||hammer,saw,wrench,knife
+wrench,wrenches||What is the tool used to tighten and loosen bolts and nuts?||The tool used to tighten and loosen bolts and nuts||hammer,saw,drill,knife
+kettle,kettles||What is the pot with a spout used to boil water for tea?||The pot with a spout used to boil water for tea||oven,stove,pan,bowl
+oven,ovens||What is the enclosed kitchen appliance used for baking?||The enclosed kitchen appliance used for baking||kettle,stove,fridge,pan
+fridge,fridges||What is the kitchen appliance that keeps food cold?||The kitchen appliance that keeps food cold||kettle,oven,stove,pan
+uncle,uncles||What do you call your father's brother?||Your father's brother||aunt,cousin,niece,nephew
+aunt,aunts||What do you call your mother's sister?||Your mother's sister||uncle,cousin,niece,nephew
+cousin,cousins||What do you call the child of your parent's sibling?||The child of your parent's sibling||uncle,aunt,niece,nephew
+niece,nieces||What do you call your brother's daughter?||Your brother's daughter||uncle,aunt,cousin,nephew
+nephew,nephews||What do you call your sister's son?||Your sister's son||uncle,aunt,cousin,niece
+circle,circles||What is the shape that is perfectly round with no corners?||The shape that is perfectly round with no corners||square,triangle,oval,cube
+square,squares||What is the shape with four equal sides and four right angles?||The shape with four equal sides and four right angles||circle,triangle,oval,cube
+triangle,triangles||What is the shape with three straight sides?||The shape with three straight sides||circle,square,oval,cube
+cube,cubes||What is the three-dimensional shape with six equal faces, like a die?||The three-dimensional shape with six equal faces, like a die||sphere,cone,circle,oval
+sphere,spheres||What is the three-dimensional shape that is perfectly round like a ball?||The three-dimensional shape that is perfectly round like a ball||cube,cone,circle,square
+cone,cones||What is the three-dimensional shape with a circular base and a pointed top?||The three-dimensional shape with a circular base and a pointed top||cube,sphere,circle,square
+knee,knees||What is the joint in the middle of the leg called?||The joint in the middle of the leg||elbow,wrist,ankle,hip
+elbow,elbows||What is the joint in the middle of the arm called?||The joint in the middle of the arm||knee,wrist,ankle,hip
+wrist,wrists||What is the joint between the hand and the forearm called?||The joint between the hand and the forearm||knee,elbow,ankle,hip
+ankle,ankles||What is the joint between the foot and the leg called?||The joint between the foot and the leg||knee,elbow,wrist,hip
+thumb,thumbs||What is the shortest and thickest finger on the hand called?||The shortest and thickest finger on the hand||knee,elbow,wrist,ankle
+skull,skulls||What is the bony structure that protects the brain called?||The bony structure that protects the brain||rib,spine,heart,lung
+spine||What is the column of bones down the middle of the back called?||The column of bones down the middle of the back||skull,rib,heart,lung
+heart,hearts||What is the organ that pumps blood through the body called?||The organ that pumps blood through the body||brain,lung,liver,kidney
+lung,lungs||What is the organ in the chest used for breathing called?||The organ in the chest used for breathing||brain,heart,liver,kidney
+liver||What is the large organ that filters blood and produces bile called?||The large organ that filters blood and produces bile||brain,heart,lung,kidney
+brain,brains||What is the organ in the head that controls thought and movement called?||The organ in the head that controls thought and movement||heart,lung,liver,kidney
+wood||What is the hard material that comes from trees called?||The hard material that comes from trees||steel,iron,glass,wool
+steel||What is the strong alloy of iron and carbon called?||The strong alloy of iron and carbon||wood,glass,wool,silk
+glass||What is the transparent material made from melted sand called?||The transparent material made from melted sand||wood,steel,wool,silk
+wool||What is the soft fiber that comes from sheep called?||The soft fiber that comes from sheep||wood,steel,glass,leather
+silk||What is the smooth fabric made by silkworms called?||The smooth fabric made by silkworms||wood,steel,wool,leather
+leather||What is the material made from tanned animal hides called?||The material made from tanned animal hides||wood,steel,wool,silk
+rubber||What is the stretchy material made from the sap of certain tropical trees called?||The stretchy material made from the sap of certain tropical trees||wood,steel,wool,silk
+paper||What is the thin flat material that we write and print on called?||The thin flat material that we write and print on||glass,steel,wool,silk
+clay||What is the soft earth material that potters shape and bake called?||The soft earth material that potters shape and bake||wood,steel,wool,silk
+rain||What do we call water falling from clouds in drops?||Water falling from clouds in drops||snow,hail,fog,mist
+snow||What do we call frozen water falling from clouds in white flakes?||Frozen water falling from clouds in white flakes||rain,hail,fog,mist
+hail||What do we call balls of ice falling from storm clouds?||Balls of ice falling from storm clouds||rain,snow,fog,mist
+fog||What do we call thick cloud lying near the ground that makes it hard to see?||Thick cloud lying near the ground that makes it hard to see||rain,snow,hail,storm
+frost||What do we call the thin layer of ice crystals that covers the ground on a freezing morning?||The thin layer of ice crystals that covers the ground on a freezing morning||rain,snow,hail,fog
+breeze||What do we call a gentle light wind?||A gentle light wind||storm,gale,frost,mist
+storm||What do we call a violent weather event with strong wind, rain and thunder?||A violent weather event with strong wind, rain and thunder||breeze,frost,hail,mist
+church||What do we call a building where Christians worship?||A building where Christians worship||castle,barn,library,bank
+castle||What do we call a large fortified building where a king or lord once lived?||A large fortified building where a king or lord once lived||church,barn,library,bank
+barn||What do we call the farm building where hay and animals are kept?||The farm building where hay and animals are kept||church,castle,library,bank
+library||What do we call a building where books are kept for borrowing?||A building where books are kept for borrowing||church,castle,barn,bank
+bank||What do we call a place where people keep and borrow money?||A place where people keep and borrow money||church,castle,barn,library
+hotel||What do we call a building where travelers pay to stay overnight?||A building where travelers pay to stay overnight||church,castle,barn,bank
+hospital||What do we call a building where sick and injured people are treated?||A building where sick and injured people are treated||church,castle,barn,library
+jail||What do we call a place where criminals are locked up?||A place where criminals are locked up||church,castle,barn,library
+museum||What do we call a building that displays art and historical objects?||A building that displays art and historical objects||church,castle,barn,library
+bridge||What do we call a structure that carries traffic across a river?||A structure that carries traffic across a river||tunnel,dam,road,tower
+tunnel||What do we call a passage dug underground or through a mountain for traffic?||A passage dug underground or through a mountain for traffic||bridge,dam,road,tower
+truck||What do we call a large vehicle used to haul cargo on the road?||A large vehicle used to haul cargo on the road||bus,train,boat,taxi
+bus||What do we call a large vehicle that carries many passengers along a fixed route?||A large vehicle that carries many passengers along a fixed route||truck,train,boat,taxi
+train||What do we call a line of railway cars pulled by an engine?||A line of railway cars pulled by an engine||truck,bus,boat,taxi
+taxi||What do we call a car that you pay to drive you where you want to go?||A car that you pay to drive you where you want to go||truck,bus,train,boat
+bike||What do we call a two-wheeled vehicle that you pedal?||A two-wheeled vehicle that you pedal||truck,bus,train,taxi
+boat||What do we call a small vessel that travels on water?||A small vessel that travels on water||truck,bus,train,taxi
+tent,tents||What do we call a portable shelter made of fabric that campers sleep in?||A portable shelter made of fabric that campers sleep in||cabin,hut,barn,shed
+cabin,cabins||What do we call a small wooden house in the woods?||A small wooden house in the woods||tent,hut,barn,shed
+island,islands||What do we call a piece of land completely surrounded by water?||A piece of land completely surrounded by water||lake,river,hill,beach
+lake,lakes||What do we call a large body of fresh water surrounded by land?||A large body of fresh water surrounded by land||island,river,hill,beach
+desert,deserts||What do we call a dry region with very little rain and lots of sand?||A dry region with very little rain and lots of sand||island,lake,hill,beach
+volcano,volcanoes||What do we call a mountain that can erupt with lava?||A mountain that can erupt with lava||island,lake,hill,beach
+cliff,cliffs||What do we call a steep rock face at the edge of the sea?||A steep rock face at the edge of the sea||island,lake,hill,beach
+valley,valleys||What do we call a low area of land between two hills or mountains?||A low area of land between two hills or mountains||island,lake,cliff,beach
+beach,beaches||What do we call a sandy shore beside the sea?||A sandy shore beside the sea||island,lake,cliff,hill
+clock,clocks||What do we call a device on the wall that tells the time?||A device on the wall that tells the time||watch,lamp,radio,phone
+lamp,lamps||What do we call a device that gives light, often sitting on a table?||A device that gives light, often sitting on a table||clock,watch,radio,phone
+umbrella,umbrellas||What do we call a folding canopy you hold over your head in the rain?||A folding canopy you hold over your head in the rain||hat,coat,boot,scarf
+mirror,mirrors||What do we call a glass surface that shows your reflection?||A glass surface that shows your reflection||clock,lamp,window,door
+key,keys||What do we call a small metal object used to open a lock?||A small metal object used to open a lock||lamp,coin,ring,chain
+ladder,ladders||What do we call a set of rungs used for climbing up to high places?||A set of rungs used for climbing up to high places||rope,chair,stair,fence
+needle,needles||What do we call a thin pointed tool used for sewing?||A thin pointed tool used for sewing||pin,knife,saw,drill
+anchor,anchors||What do we call the heavy object dropped from a ship to hold it in place?||The heavy object dropped from a ship to hold it in place||sail,mast,oar,rope
+sail,sails||What do we call the large cloth that catches wind to move a boat?||The large cloth that catches wind to move a boat||anchor,mast,oar,rope
+oar,oars||What do we call the long pole with a flat blade used to row a boat?||The long pole with a flat blade used to row a boat||anchor,sail,mast,rope
+bread||What do we call the baked food made from flour and yeast that we slice for sandwiches?||The baked food made from flour and yeast that we slice for sandwiches||cake,pie,rice,pasta
+cheese||What do we call the food made from curdled milk?||The food made from curdled milk||butter,cream,yogurt,bread
+butter||What do we call the yellow spread made by churning cream?||The yellow spread made by churning cream||cheese,lard,yogurt,jam
+honey||What do we call the sweet food that bees make from nectar?||The sweet food that bees make from nectar||sugar,syrup,jam,butter
+jam||What do we call the sweet spread made by boiling fruit with sugar?||The sweet spread made by boiling fruit with sugar||honey,butter,syrup,cheese
+egg,eggs||What do we call the oval object a hen lays that we eat for breakfast?||The oval object a hen lays that we eat for breakfast||cake,bread,pie,rice
+soup||What do we call the hot liquid food made by boiling meat or vegetables in water?||The hot liquid food made by boiling meat or vegetables in water||salad,stew,pie,rice
+salad||What do we call a dish of mixed raw vegetables, often with dressing?||A dish of mixed raw vegetables, often with dressing||soup,stew,pie,rice
+raisin,raisins||What do we call a dried grape?||A dried grape||prune,date,fig,plum
+prune,prunes||What do we call a dried plum?||A dried plum||raisin,date,fig,grape
+bacon||What do we call the salted and smoked strips of pig meat often eaten at breakfast?||The salted and smoked strips of pig meat often eaten at breakfast||ham,beef,veal,steak
+ham||What do we call the salted or smoked meat from a pig's thigh?||The salted or smoked meat from a pig's thigh||bacon,beef,veal,steak
+vinegar||What do we call the sour liquid made from fermented wine or apples, used on salads?||The sour liquid made from fermented wine or apples, used on salads||oil,sauce,juice,syrup
+orphan,orphans||What do we call a child whose parents have both died?||A child whose parents have both died||widow,twin,heir,baby
+widow,widows||What do we call a woman whose husband has died?||A woman whose husband has died||orphan,bride,nun,queen
+twin,twins||What do we call one of two babies born at the same birth?||One of two babies born at the same birth||orphan,heir,cousin,baby
+bride,brides||What do we call a woman on her wedding day?||A woman on her wedding day||widow,nun,queen,maid
+nun,nuns||What do we call a woman who lives in a convent under religious vows?||A woman who lives in a convent under religious vows||widow,bride,queen,maid
+monk,monks||What do we call a man who lives in a monastery under religious vows?||A man who lives in a monastery under religious vows||priest,knight,king,pilot
+king,kings||What do we call a male ruler of a kingdom?||A male ruler of a kingdom||queen,prince,knight,duke
+queen,queens||What do we call a female ruler of a kingdom?||A female ruler of a kingdom||king,prince,knight,duke
+knight,knights||What do we call a medieval soldier who fought on horseback in armor?||A medieval soldier who fought on horseback in armor||king,queen,monk,duke
+pirate,pirates||What do we call a robber who attacks ships at sea?||A robber who attacks ships at sea||thief,monk,knight,spy
+thief,thieves||What do we call a person who steals things?||A person who steals things||pirate,spy,liar,judge
+spy,spies||What do we call a person who secretly gathers information about an enemy?||A person who secretly gathers information about an enemy||pirate,thief,liar,judge
+miner,miners||What do we call a person who digs coal or metal out of the ground?||A person who digs coal or metal out of the ground||pilot,farmer,chef,baker
+tailor,tailors||What do we call a person who makes and alters clothes?||A person who makes and alters clothes||pilot,farmer,chef,baker
+vet,vets||What do we call a doctor who treats sick animals?||A doctor who treats sick animals||pilot,farmer,nurse,baker
+author,authors||What do we call a person who writes books?||A person who writes books||pilot,farmer,nurse,baker
+poet,poets||What do we call a person who writes poems?||A person who writes poems||pilot,farmer,nurse,baker
+lawyer,lawyers||What do we call a person who gives legal advice and defends clients in court?||A person who gives legal advice and defends clients in court||pilot,farmer,nurse,baker
+kitten,kittens||What is the word for the young of a domestic cat?||The young of a domestic cat||puppy,cub,foal,calf
+pilot,pilots||Who is the person in charge of flying an airliner called?||The person in charge of flying an airliner||doctor,nurse,chef,baker
+pack,packs||What is the word for a group of dogs that hunt together?||A group of dogs that hunt together||herd,flock,pride,swarm
+herd,herds||What is the word for a group of elephants?||A group of elephants||pack,flock,pride,swarm
+flock,flocks||What is the word for a group of birds flying together?||A group of birds flying together||pack,herd,pride,swarm
+swarm,swarms||What is the word for a large group of locusts?||A large group of locusts||pack,herd,flock,pride
+pork||What is the meat from a hog called?||The meat from a hog||beef,veal,lamb,ham
+mare,mares||What is the word for an adult female horse?||An adult female horse||bull,boar,ram,sow
+knife,knives||What is the word for a blade with a handle used for cutting?||A blade with a handle used for cutting||fork,spoon,plate,bowl
+hammer,hammers||What is the word for a tool with a heavy metal head on a handle?||A tool with a heavy metal head on a handle||saw,drill,wrench,knife
+heart,hearts||What is the word for the muscle that beats in your chest?||The muscle that beats in your chest||brain,lung,liver,kidney
+skull,skulls||What is the word for the bones of the head?||The bones of the head||rib,spine,heart,lung
+rain||What is the word for drops of water falling from the sky?||Drops of water falling from the sky||snow,hail,fog,mist
+snow||What is the word for white flakes that fall in winter?||White flakes that fall in winter||rain,hail,fog,mist
+bridge||What is the word for a structure built over a river so people can cross it?||A structure built over a river so people can cross it||tunnel,dam,tower,gate
+library||What is the word for a place full of books where you can borrow them?||A place full of books where you can borrow them||church,castle,barn,bank
+train||What is the word for a long vehicle that runs on rails?||A long vehicle that runs on rails||truck,bus,boat,taxi
+boat||What is the word for a vessel used for traveling on a lake?||A vessel used for traveling on a lake||truck,bus,train,taxi
+island,islands||What is the word for land with water all around it?||Land with water all around it||lake,river,hill,beach
+clock,clocks||What is the word for the round thing on a wall with hands that show the hour?||The round thing on a wall with hands that show the hour||watch,lamp,radio,phone
+tower,towers||What do we call a tall, narrow building or structure?||A tall, narrow building or structure||bridge,castle,barn,tunnel
+dam,dams||What do we call a wall built across a river to hold back water?||A wall built across a river to hold back water||bridge,tower,castle,tunnel
+farm,farms||What do we call a piece of land where crops are grown and animals are raised?||A piece of land where crops are grown and animals are raised||city,town,park,zoo
+zoo,zoos||What do we call a place where wild animals are kept for people to see?||A place where wild animals are kept for people to see||farm,park,mall,museum
+airport,airports||What do we call a place where planes take off and land?||A place where planes take off and land||harbor,station,garage,hotel
+harbor,harbors||What do we call a sheltered place where ships can dock?||A sheltered place where ships can dock||airport,station,garage,hotel
+prison,prisons||What do we call a building where people convicted of crimes are kept?||A building where people convicted of crimes are kept||church,castle,barn,library
+farmer,farmers||Who is the person that owns or works a farm called?||The person that owns or works a farm||pilot,nurse,chef,judge
+soldier,soldiers||What do we call a person who serves in an army?||A person who serves in an army||pilot,nurse,chef,judge
+guard,guards||What do we call a person whose job is to watch over a building or prisoners?||A person whose job is to watch over a building or prisoners||pilot,nurse,chef,judge
+clown,clowns||What do we call a circus performer with a red nose and a funny costume?||A circus performer with a red nose and a funny costume||pilot,nurse,chef,judge
+mayor,mayors||What do we call the elected leader of a city?||The elected leader of a city||pilot,nurse,chef,judge
+coach,coaches||What do we call a person who trains and leads a sports team?||A person who trains and leads a sports team||pilot,nurse,chef,judge
+referee,referees||What do we call the official who enforces the rules in a football game?||The official who enforces the rules in a football game||pilot,nurse,chef,judge
+bee,bees||What do we call the insect that makes honey?||The insect that makes honey||ant,fly,wasp,moth
+spider,spiders||What do we call the eight-legged creature that spins a web?||The eight-legged creature that spins a web||ant,bee,fly,moth
+frog,frogs||What do we call the amphibian that croaks and starts life as a tadpole?||The amphibian that croaks and starts life as a tadpole||toad,snake,lizard,turtle
+snake,snakes||What do we call a long legless reptile that slithers?||A long legless reptile that slithers||frog,toad,lizard,turtle
+turtle,turtles||What do we call the reptile with a hard shell on its back that moves slowly?||The reptile with a hard shell on its back that moves slowly||frog,toad,snake,lizard
+bat,bats||What do we call the flying mammal that sleeps upside down in caves?||The flying mammal that sleeps upside down in caves||owl,hawk,moth,bee
+owl,owls||What do we call the night bird with big eyes that hoots?||The night bird with big eyes that hoots||bat,hawk,duck,crow
+whale,whales||What do we call the largest mammal in the ocean?||The largest mammal in the ocean||shark,seal,fish,crab
+shark,sharks||What do we call the large predatory fish with sharp teeth and a dorsal fin?||The large predatory fish with sharp teeth and a dorsal fin||whale,seal,eel,crab
+camel,camels||What do we call the desert animal with one or two humps?||The desert animal with one or two humps||horse,goat,llama,deer
+penguin,penguins||What do we call the flightless black and white bird that lives in Antarctica?||The flightless black and white bird that lives in Antarctica||owl,duck,goose,swan
+goose,geese||What do we call a large waterbird that honks?||A large waterbird that honks||owl,duck,swan,crow
+deer||What do we call a graceful forest animal, the male of which has antlers?||A graceful forest animal, the male of which has antlers||wolf,bear,fox,hare
+fox,foxes||What do we call the clever red wild dog-like animal with a bushy tail?||The clever red wild dog-like animal with a bushy tail||wolf,bear,deer,hare
+nest,nests||What do we call the home that a bird builds out of twigs?||The home that a bird builds out of twigs||hive,cave,den,web
+hive,hives||What do we call the home that bees live in?||The home that bees live in||nest,cave,den,web
+web,webs||What do we call the sticky trap that a spider spins?||The sticky trap that a spider spins||nest,hive,cave,den
+den,dens||What do we call the hidden home of a wild animal like a fox or a bear?||The hidden home of a wild animal like a fox or a bear||nest,hive,web,barn
+stable,stables||What do we call a building where horses are kept?||A building where horses are kept||barn,coop,pen,sty
+coop,coops||What do we call a small house where chickens are kept?||A small house where chickens are kept||barn,stable,pen,sty
+sty||What do we call a pen where pigs are kept?||A pen where pigs are kept||barn,stable,coop,den
+shell,shells||What do we call the hard outer covering of a snail or an egg?||The hard outer covering of a snail or an egg||skin,fur,wool,bark
+fur||What do we call the soft hair that covers the body of a bear or a cat?||The soft hair that covers the body of a bear or a cat||skin,wool,shell,bark
+bark||What do we call the rough outer covering of a tree trunk?||The rough outer covering of a tree trunk||fur,leaf,root,stem
+root,roots||What do we call the part of a plant that grows underground and absorbs water?||The part of a plant that grows underground and absorbs water||bark,leaf,stem,seed
+seed,seeds||What do we call the small hard thing that a plant grows from?||The small hard thing that a plant grows from||bark,leaf,root,stem
+petal,petals||What do we call a colorful outer part of a flower?||A colorful outer part of a flower||bark,leaf,root,stem
+forest,forests||What do we call a large area covered with trees?||A large area covered with trees||farm,park,field,lake
+orchard,orchards||What do we call a piece of land where fruit trees are grown?||A piece of land where fruit trees are grown||forest,farm,park,field
+
+ice||What do we call water that has frozen solid?||Water that has frozen solid||snow,hail,fog,steam
+steam||What do we call the gas that rises from boiling water?||The gas that rises from boiling water||ice,snow,fog,smoke
+smoke||What do we call the gray cloud that rises from a fire?||The gray cloud that rises from a fire||ice,snow,fog,steam
+flame,flames||What do we call the glowing, burning part of a fire?||The glowing, burning part of a fire||ice,smoke,steam,coal
+coal||What do we call the black rock that is burned as fuel?||The black rock that is burned as fuel||ice,gold,iron,sand
+sand||What do we call the tiny grains of rock that cover a beach?||The tiny grains of rock that cover a beach||coal,mud,dust,salt
+salt||What do we call the white seasoning that comes from seawater?||The white seasoning that comes from seawater||sand,sugar,pepper,flour
+sugar||What do we call the sweet white crystals we put in coffee?||The sweet white crystals we put in coffee||salt,flour,pepper,honey
+milk||What do we call the white drink that comes from cows?||The white drink that comes from cows||tea,juice,wine,beer
+wine||What do we call the alcoholic drink made from fermented grapes?||The alcoholic drink made from fermented grapes||milk,beer,juice,tea
+beer||What do we call the alcoholic drink brewed from malted barley and hops?||The alcoholic drink brewed from malted barley and hops||milk,wine,juice,tea
+sock,socks||What do we call the soft covering that you wear on your foot inside a shoe?||The soft covering that you wear on your foot inside a shoe||glove,hat,coat,scarf
+glove,gloves||What do we call the covering you wear on your hand to keep it warm?||The covering you wear on your hand to keep it warm||sock,hat,coat,scarf
+scarf,scarves||What do we call the long piece of cloth you wrap around your neck in winter?||The long piece of cloth you wrap around your neck in winter||sock,glove,hat,coat
+belt,belts||What do we call the strap you wear around your waist to hold up trousers?||The strap you wear around your waist to hold up trousers||sock,glove,hat,coat
+crown,crowns||What do we call the golden headpiece worn by a king?||The golden headpiece worn by a king||sock,glove,belt,coat
+sword,swords||What do we call the long metal blade that knights carried?||The long metal blade that knights carried||spear,bow,axe,shield
+shield,shields||What do we call the flat guard that a knight held to block blows?||The flat guard that a knight held to block blows||sword,spear,bow,axe
+arrow,arrows||What do we call the pointed shaft that is shot from a bow?||The pointed shaft that is shot from a bow||sword,spear,axe,shield
+piano,pianos||What do we call the large instrument with black and white keys?||The large instrument with black and white keys||drum,harp,flute,horn
+drum,drums||What do we call the percussion instrument that you hit with sticks?||The percussion instrument that you hit with sticks||piano,harp,flute,horn
+harp,harps||What do we call the large stringed instrument that you pluck, often played by angels?||The large stringed instrument that you pluck, often played by angels||piano,drum,flute,horn

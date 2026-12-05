@@ -1,0 +1,362 @@
+{"text": "apple, pear, plum, cherry, fig, mango", "gold": "fruit", "accept": "fruit|fruits", "distractors": ["vegetable", "nut", "flower", "spice"]}
+{"text": "banana, papaya, guava, kiwi, apricot, peach, lychee", "gold": "fruit", "accept": "fruit|fruits", "distractors": ["vegetable", "nut", "herb", "grain"]}
+{"text": "carrot, potato, cabbage, onion, leek, turnip", "gold": "vegetable", "accept": "vegetable|vegetables|veg", "distractors": ["fruit", "herb", "grain", "nut"]}
+{"text": "broccoli, spinach, celery, parsnip, kale, radish, cauliflower", "gold": "vegetable", "accept": "vegetable|vegetables|veg", "distractors": ["fruit", "spice", "seed", "tree"]}
+{"text": "almond, cashew, pecan, pistachio, macadamia, acorn", "gold": "nut", "accept": "nut|nuts", "distractors": ["fruit", "seed", "bean", "grain"]}
+{"text": "basil, parsley, thyme, oregano, rosemary, sage, dill", "gold": "herb", "accept": "herb|herbs", "distractors": ["spice", "vegetable", "flower", "tree"]}
+{"text": "cinnamon, nutmeg, clove, cardamom, cumin, turmeric, paprika", "gold": "spice", "accept": "spice|spices", "distractors": ["herb", "salt", "fruit", "sugar"]}
+{"text": "rose, tulip, daisy, lily, orchid, daffodil, violet", "gold": "flower", "accept": "flower|flowers|bloom", "distractors": ["tree", "herb", "fruit", "grass"]}
+{"text": "peony, marigold, carnation, hyacinth, iris, poppy", "gold": "flower", "accept": "flower|flowers|bloom", "distractors": ["tree", "vegetable", "shrub", "weed"]}
+{"text": "oak, maple, birch, willow, elm, ash, beech", "gold": "tree", "accept": "tree|trees", "distractors": ["flower", "shrub", "grass", "fern"]}
+{"text": "sequoia, baobab, cypress, spruce, cedar, sycamore", "gold": "tree", "accept": "tree|trees", "distractors": ["flower", "vine", "grass", "cactus"]}
+{"text": "sparrow, robin, crow, pigeon, magpie, wren, swallow", "gold": "bird", "accept": "bird|birds", "distractors": ["fish", "insect", "mammal", "reptile"]}
+{"text": "pelican, flamingo, albatross, heron, stork, ostrich, penguin", "gold": "bird", "accept": "bird|birds", "distractors": ["fish", "mammal", "reptile", "insect"]}
+{"text": "salmon, trout, cod, tuna, herring, mackerel, haddock", "gold": "fish", "accept": "fish|fishes", "distractors": ["bird", "mammal", "reptile", "crab"]}
+{"text": "carp, pike, perch, tilapia, halibut, sardine, anchovy", "gold": "fish", "accept": "fish|fishes", "distractors": ["bird", "whale", "insect", "frog"]}
+{"text": "elephant, giraffe, zebra, hippo, rhino, buffalo", "gold": "mammal", "accept": "mammal|mammals", "distractors": ["bird", "reptile", "fish", "insect"]}
+{"text": "crocodile, alligator, iguana, gecko, tortoise, chameleon, komodo", "gold": "reptile", "accept": "reptile|reptiles", "distractors": ["mammal", "bird", "fish", "insect"]}
+{"text": "mosquito, grasshopper, cricket, termite, wasp, cockroach, flea", "gold": "insect", "accept": "insect|insects|bug|bugs", "distractors": ["spider", "bird", "reptile", "crab"]}
+{"text": "poodle, beagle, collie, dachshund, labrador, terrier, husky", "gold": "dog", "accept": "dog|dogs|breed|breeds", "distractors": ["cat", "horse", "cattle", "sheep"]}
+{"text": "rottweiler, chihuahua, greyhound, pug, spaniel, mastiff, dalmatian", "gold": "dog", "accept": "dog|dogs|breed|breeds", "distractors": ["cat", "horse", "pig", "goat"]}
+{"text": "Siamese, Persian, Bengal, Sphynx, Ragdoll, Burmese, Abyssinian", "gold": "cat", "accept": "cat|cats|breed|breeds", "distractors": ["dog", "horse", "cattle", "rodent"]}
+{"text": "Arabian, Clydesdale, Appaloosa, Mustang, Shetland, Palomino, Andalusian", "gold": "horse", "accept": "horse|horses|breed|breeds", "distractors": ["dog", "cattle", "cat", "sheep"]}
+{"text": "Angus, Hereford, Holstein, Jersey, Guernsey, Brahman, Charolais", "gold": "cattle", "accept": "cattle|cow|cows|breed|breeds", "distractors": ["horse", "sheep", "dog", "pig"]}
+{"text": "Mercury, Venus, Mars, Jupiter, Saturn, Neptune", "gold": "planet", "accept": "planet|planets", "distractors": ["star", "moon", "comet", "galaxy"]}
+{"text": "Earth, Uranus, Mars, Venus, Jupiter, Saturn, Mercury", "gold": "planet", "accept": "planet|planets", "distractors": ["star", "moon", "satellite", "galaxy"]}
+{"text": "Io, Europa, Ganymede, Callisto, Titan, Triton, Phobos", "gold": "moon", "accept": "moon|moons|satellite", "distractors": ["planet", "star", "comet", "galaxy"]}
+{"text": "Sirius, Vega, Rigel, Betelgeuse, Polaris, Arcturus, Aldebaran", "gold": "star", "accept": "star|stars", "distractors": ["planet", "moon", "galaxy", "comet"]}
+{"text": "Nile, Amazon, Danube, Thames, Volga, Yangtze, Mississippi", "gold": "river", "accept": "river|rivers", "distractors": ["lake", "mountain", "sea", "canal"]}
+{"text": "Rhine, Seine, Ganges, Mekong, Zambezi, Tigris, Euphrates", "gold": "river", "accept": "river|rivers", "distractors": ["lake", "desert", "sea", "island"]}
+{"text": "Loire, Elbe, Indus, Niger, Orinoco, Missouri", "gold": "river", "accept": "river|rivers", "distractors": ["lake", "canal", "mountain", "volcano"]}
+{"text": "Superior, Victoria, Baikal, Titicaca, Tahoe, Erie, Geneva", "gold": "lake", "accept": "lake|lakes", "distractors": ["river", "sea", "mountain", "desert"]}
+{"text": "Everest, Kilimanjaro, Denali, Matterhorn, Elbrus, Aconcagua, Annapurna", "gold": "mountain", "accept": "mountain|mountains|peak", "distractors": ["river", "lake", "volcano", "desert"]}
+{"text": "Vesuvius, Etna, Krakatoa, Pinatubo, Stromboli, Fuji, Mauna Loa", "gold": "volcano", "accept": "volcano|volcanoes|volcanic", "distractors": ["river", "lake", "desert", "island"]}
+{"text": "Sahara, Gobi, Kalahari, Atacama, Mojave, Namib, Sonoran", "gold": "desert", "accept": "desert|deserts", "distractors": ["river", "mountain", "lake", "forest"]}
+{"text": "Caspian, Baltic, Aegean, Adriatic, Caribbean, Arabian, Coral", "gold": "sea", "accept": "sea|seas", "distractors": ["river", "lake", "ocean", "desert"]}
+{"text": "Gibraltar, Hormuz, Malacca, Bering, Bosporus, Magellan, Dover", "gold": "strait", "accept": "strait|straits", "distractors": ["canal", "river", "island", "bay"]}
+{"text": "Africa, Asia, Europe, Antarctica, Australia, America", "gold": "continent", "accept": "continent|continents", "distractors": ["country", "ocean", "island", "city"]}
+{"text": "France, Brazil, Kenya, Japan, Canada, Peru, Egypt", "gold": "country", "accept": "country|countries|nation", "distractors": ["city", "capital", "continent", "state"]}
+{"text": "Norway, Chile, Vietnam, Ghana, Poland, Iran, Mexico", "gold": "country", "accept": "country|countries|nation", "distractors": ["city", "province", "continent", "island"]}
+{"text": "Paris, Tokyo, Nairobi, Ottawa, Canberra, Lima, Cairo", "gold": "capital", "accept": "capital|capitals", "distractors": ["country", "river", "state", "continent"]}
+{"text": "Oslo, Santiago, Hanoi, Accra, Warsaw, Tehran, Bern", "gold": "capital", "accept": "capital|capitals", "distractors": ["country", "province", "island", "river"]}
+{"text": "Chicago, Houston, Phoenix, Dallas, Seattle, Boston, Denver", "gold": "city", "accept": "city|cities", "distractors": ["state", "country", "river", "island"]}
+{"text": "Texas, Ohio, Oregon, Nevada, Florida, Vermont, Georgia", "gold": "state", "accept": "state|states", "distractors": ["city", "country", "province", "river"]}
+{"text": "Kansas, Iowa, Utah, Alabama, Maine, Montana, Wyoming", "gold": "state", "accept": "state|states", "distractors": ["city", "province", "county", "lake"]}
+{"text": "Ontario, Quebec, Alberta, Manitoba, Saskatchewan, Nova Scotia", "gold": "province", "accept": "province|provinces", "distractors": ["state", "city", "country", "lake"]}
+{"text": "Kent, Surrey, Essex, Devon, Cornwall, Norfolk, Suffolk", "gold": "county", "accept": "county|counties|shire", "distractors": ["city", "river", "country", "island"]}
+{"text": "Madagascar, Borneo, Sumatra, Iceland, Tasmania, Greenland, Sicily", "gold": "island", "accept": "island|islands|isle", "distractors": ["country", "mountain", "peninsula", "lake"]}
+{"text": "iron, copper, silver, gold, tin, zinc, nickel", "gold": "metal", "accept": "metal|metals", "distractors": ["gas", "gem", "mineral", "plastic"]}
+{"text": "titanium, aluminum, cobalt, tungsten, platinum, chromium, magnesium", "gold": "metal", "accept": "metal|metals", "distractors": ["gas", "plastic", "gem", "acid"]}
+{"text": "helium, neon, argon, krypton, xenon, radon", "gold": "gas", "accept": "gas|gases", "distractors": ["metal", "acid", "mineral", "liquid"]}
+{"text": "hydrogen, carbon, oxygen, sulfur, phosphorus, boron, iodine", "gold": "element", "accept": "element|elements", "distractors": ["metal", "gas", "acid", "vitamin"]}
+{"text": "lithium, sodium, potassium, calcium, fluorine, silicon", "gold": "element", "accept": "element|elements", "distractors": ["acid", "sugar", "vitamin", "mineral"]}
+{"text": "ruby, sapphire, emerald, diamond, topaz, opal, amethyst", "gold": "gem", "accept": "gem|gems|gemstone|jewel", "distractors": ["metal", "rock", "mineral", "flower"]}
+{"text": "granite, basalt, marble, slate, shale, gneiss, obsidian", "gold": "rock", "accept": "rock|rocks|stone", "distractors": ["metal", "gem", "soil", "wood"]}
+{"text": "quartz, feldspar, mica, calcite, gypsum, talc, pyrite", "gold": "mineral", "accept": "mineral|minerals", "distractors": ["metal", "gas", "acid", "fabric"]}
+{"text": "red, blue, green, yellow, purple, orange, pink", "gold": "color", "accept": "color|colors|colour|colours", "distractors": ["shape", "metal", "flower", "fruit"]}
+{"text": "crimson, scarlet, magenta, turquoise, indigo, beige, maroon", "gold": "color", "accept": "color|colors|colour|colours", "distractors": ["shape", "fabric", "flower", "gem"]}
+{"text": "circle, square, triangle, hexagon, pentagon, oval, rectangle", "gold": "shape", "accept": "shape|shapes", "distractors": ["color", "number", "letter", "solid"]}
+{"text": "hammer, screwdriver, wrench, saw, chisel, pliers, drill", "gold": "tool", "accept": "tool|tools", "distractors": ["weapon", "utensil", "instrument", "toy"]}
+{"text": "spanner, mallet, trowel, awl, file, vise, crowbar", "gold": "tool", "accept": "tool|tools", "distractors": ["weapon", "utensil", "furniture", "instrument"]}
+{"text": "sword, spear, dagger, axe, mace, bow, crossbow", "gold": "weapon", "accept": "weapon|weapons", "distractors": ["tool", "instrument", "utensil", "vehicle"]}
+{"text": "rifle, pistol, musket, grenade, cannon, bazooka, shotgun", "gold": "weapon", "accept": "weapon|weapons", "distractors": ["tool", "vehicle", "instrument", "toy"]}
+{"text": "violin, cello, flute, oboe, trumpet, clarinet, harp", "gold": "instrument", "accept": "instrument|instruments", "distractors": ["tool", "weapon", "dance", "genre"]}
+{"text": "sitar, banjo, ukulele, accordion, bagpipes, mandolin, tuba", "gold": "instrument", "accept": "instrument|instruments", "distractors": ["tool", "weapon", "dance", "toy"]}
+{"text": "car, bus, truck, van, motorcycle, tractor, scooter", "gold": "vehicle", "accept": "vehicle|vehicles", "distractors": ["boat", "aircraft", "tool", "furniture"]}
+{"text": "Concorde, Spitfire, Cessna, Boeing 747, Airbus A380, Hercules", "gold": "aircraft", "accept": "aircraft|plane|planes|airplane", "distractors": ["ship", "car", "rocket", "train"]}
+{"text": "Titanic, Lusitania, Bismarck, Mayflower, Endeavour, Cutty Sark", "gold": "ship", "accept": "ship|ships|vessel|boat", "distractors": ["aircraft", "car", "train", "rocket"]}
+{"text": "canoe, kayak, yacht, ferry, dinghy, gondola, catamaran", "gold": "boat", "accept": "boat|boats|ship|vessel", "distractors": ["car", "aircraft", "train", "bicycle"]}
+{"text": "sofa, chair, table, wardrobe, dresser, stool, bookcase", "gold": "furniture", "accept": "furniture", "distractors": ["fabric", "appliance", "utensil", "vehicle"]}
+{"text": "fork, spoon, knife, ladle, spatula, whisk, tongs", "gold": "utensil", "accept": "utensil|utensils|cutlery", "distractors": ["tool", "weapon", "furniture", "instrument"]}
+{"text": "yo-yo, kite, teddy, Lego, marbles, Slinky, frisbee", "gold": "toy", "accept": "toy|toys", "distractors": ["tool", "furniture", "weapon", "instrument"]}
+{"text": "waltz, tango, salsa, foxtrot, rumba, samba, polka", "gold": "dance", "accept": "dance|dances|dancing", "distractors": ["sport", "song", "instrument", "genre"]}
+{"text": "flamenco, cha-cha, mambo, jive, quickstep, bolero, merengue", "gold": "dance", "accept": "dance|dances|dancing", "distractors": ["sport", "instrument", "game", "genre"]}
+{"text": "tennis, soccer, cricket, rugby, hockey, golf, basketball", "gold": "sport", "accept": "sport|sports", "distractors": ["game", "dance", "hobby", "exercise"]}
+{"text": "fencing, rowing, archery, judo, wrestling, cycling, karate", "gold": "sport", "accept": "sport|sports", "distractors": ["dance", "game", "hobby", "craft"]}
+{"text": "chess, checkers, backgammon, Go, Monopoly, Scrabble, mahjong", "gold": "game", "accept": "game|games", "distractors": ["sport", "toy", "puzzle", "dance"]}
+{"text": "dollar, euro, yen, pound, rupee, peso, franc", "gold": "currency", "accept": "currency|currencies|money", "distractors": ["language", "country", "metal", "coin"]}
+{"text": "ruble, won, rand, lira, baht, krona, zloty", "gold": "currency", "accept": "currency|currencies|money", "distractors": ["language", "country", "unit", "capital"]}
+{"text": "dinar, real, shekel, dong, forint, kwacha, naira", "gold": "currency", "accept": "currency|currencies|money", "distractors": ["language", "country", "city", "unit"]}
+{"text": "French, Spanish, German, Italian, Russian, Japanese, Swahili", "gold": "language", "accept": "language|languages|tongue", "distractors": ["country", "currency", "alphabet", "religion"]}
+{"text": "Hindi, Tagalog, Bengali, Urdu, Tamil, Korean, Polish", "gold": "language", "accept": "language|languages|tongue", "distractors": ["currency", "country", "religion", "alphabet"]}
+{"text": "Python, Java, Rust, Haskell, Ruby, Perl, Fortran", "gold": "language", "accept": "language|languages|programming", "distractors": ["framework", "database", "browser", "protocol"]}
+{"text": "Latin, Cyrillic, Greek, Hebrew, Arabic, Hangul, Devanagari", "gold": "alphabet", "accept": "alphabet|alphabets|script", "distractors": ["language", "currency", "religion", "font"]}
+{"text": "alpha, beta, gamma, delta, epsilon, omega, sigma", "gold": "letter", "accept": "letter|letters", "distractors": ["number", "word", "symbol", "rune"]}
+{"text": "seven, twelve, forty, ninety, hundred, three, eleven", "gold": "number", "accept": "number|numbers|numeral", "distractors": ["letter", "color", "shape", "word"]}
+{"text": "2, 3, 5, 7, 11, 13, 17", "gold": "prime", "accept": "prime|primes", "distractors": ["even", "square", "letter", "cube"]}
+{"text": "meter, gram, liter, second, kelvin, ampere, joule", "gold": "unit", "accept": "unit|units", "distractors": ["currency", "number", "element", "angle"]}
+{"text": "inch, foot, yard, mile, ounce, pound, gallon", "gold": "unit", "accept": "unit|units", "distractors": ["currency", "number", "shape", "coin"]}
+{"text": "Mozart, Beethoven, Bach, Chopin, Brahms, Haydn, Vivaldi", "gold": "composer", "accept": "composer|composers", "distractors": ["painter", "poet", "scientist", "king"]}
+{"text": "Tchaikovsky, Debussy, Mahler, Verdi, Wagner, Handel, Schubert", "gold": "composer", "accept": "composer|composers", "distractors": ["painter", "poet", "writer", "scientist"]}
+{"text": "Stravinsky, Rachmaninoff, Ravel, Liszt, Dvorak, Puccini", "gold": "composer", "accept": "composer|composers", "distractors": ["painter", "poet", "philosopher", "chemist"]}
+{"text": "Keats, Shelley, Byron, Wordsworth, Tennyson, Yeats, Whitman", "gold": "poet", "accept": "poet|poets|poetry", "distractors": ["composer", "painter", "scientist", "king"]}
+{"text": "Rumi, Neruda, Basho, Dickinson, Frost, Rilke, Pushkin", "gold": "poet", "accept": "poet|poets|poetry", "distractors": ["composer", "painter", "scientist", "emperor"]}
+{"text": "Dickens, Tolstoy, Austen, Hemingway, Orwell, Kafka, Twain", "gold": "writer", "accept": "writer|writers|author|novelist", "distractors": ["composer", "painter", "scientist", "president"]}
+{"text": "Newton, Einstein, Galileo, Darwin, Curie, Faraday, Bohr", "gold": "scientist", "accept": "scientist|scientists|physicist", "distractors": ["composer", "poet", "painter", "king"]}
+{"text": "Euler, Gauss, Riemann, Fermat, Hilbert, Ramanujan, Noether", "gold": "mathematician", "accept": "mathematician|mathematicians", "distractors": ["composer", "poet", "painter", "king"]}
+{"text": "Lavoisier, Mendeleev, Dalton, Avogadro, Pauling, Boyle, Priestley", "gold": "chemist", "accept": "chemist|chemists|chemistry", "distractors": ["composer", "poet", "painter", "emperor"]}
+{"text": "Picasso, Monet, Rembrandt, Vermeer, Matisse, Cezanne, Goya", "gold": "artist", "accept": "artist|artists|painter|painters", "distractors": ["composer", "poet", "scientist", "king"]}
+{"text": "Rubens, Titian, Caravaggio, Renoir, Degas, Klimt, Dali", "gold": "artist", "accept": "artist|artists|painter|painters", "distractors": ["composer", "poet", "writer", "chemist"]}
+{"text": "cheddar, brie, gouda, feta, camembert, gruyere, stilton", "gold": "cheese", "accept": "cheese|cheeses", "distractors": ["bread", "wine", "sausage", "pasta"]}
+{"text": "mozzarella, parmesan, ricotta, roquefort, edam, emmental, halloumi", "gold": "cheese", "accept": "cheese|cheeses", "distractors": ["bread", "pasta", "sausage", "dessert"]}
+{"text": "baguette, ciabatta, focaccia, sourdough, rye, naan, pita", "gold": "bread", "accept": "bread|breads|loaf", "distractors": ["cheese", "cake", "pasta", "cookie"]}
+{"text": "spaghetti, penne, fusilli, linguine, rigatoni, farfalle, tagliatelle", "gold": "pasta", "accept": "pasta", "distractors": ["bread", "cheese", "soup", "noodle"]}
+{"text": "borscht, gazpacho, minestrone, bisque, chowder, pho, consomme", "gold": "soup", "accept": "soup|soups", "distractors": ["sauce", "bread", "salad", "dessert"]}
+{"text": "pesto, ketchup, mayonnaise, bechamel, hollandaise, salsa, aioli", "gold": "sauce", "accept": "sauce|sauces", "distractors": ["soup", "spice", "cheese", "dessert"]}
+{"text": "sponge, Madeira, Battenberg, Bundt, Black Forest, red velvet, angel food", "gold": "cake", "accept": "cake|cakes", "distractors": ["bread", "cookie", "pie", "candy"]}
+{"text": "tiramisu, souffle, mousse, sorbet, trifle, pavlova, panna cotta", "gold": "dessert", "accept": "dessert|desserts|pudding|sweet", "distractors": ["soup", "sauce", "bread", "salad"]}
+{"text": "toffee, fudge, licorice, marshmallow, nougat, caramel, gumdrop", "gold": "candy", "accept": "candy|candies|sweets|confectionery", "distractors": ["cookie", "bread", "cheese", "fruit"]}
+{"text": "shortbread, macaron, snickerdoodle, biscotti, gingersnap, oreo, macaroon", "gold": "cookie", "accept": "cookie|cookies|biscuit|biscuits", "distractors": ["cake", "muffin", "candy", "pie"]}
+{"text": "merlot, chardonnay, riesling, shiraz, malbec, pinot noir, sauvignon", "gold": "wine", "accept": "wine|wines|grape", "distractors": ["beer", "liquor", "tea", "cheese"]}
+{"text": "lager, stout, porter, pilsner, IPA, bock, hefeweizen", "gold": "beer", "accept": "beer|beers|ale", "distractors": ["wine", "liquor", "tea", "coffee"]}
+{"text": "vodka, gin, rum, whisky, tequila, brandy, mezcal", "gold": "liquor", "accept": "liquor|liquors|spirit|spirits", "distractors": ["wine", "beer", "tea", "juice"]}
+{"text": "oolong, darjeeling, assam, sencha, matcha, earl grey, rooibos", "gold": "tea", "accept": "tea|teas", "distractors": ["coffee", "wine", "beer", "herb"]}
+{"text": "espresso, latte, cappuccino, macchiato, mocha, americano, cortado", "gold": "coffee", "accept": "coffee", "distractors": ["tea", "wine", "beer", "liquor"]}
+{"text": "Caesar, Waldorf, Cobb, caprese, Nicoise, tabbouleh, coleslaw", "gold": "salad", "accept": "salad|salads", "distractors": ["soup", "sauce", "sandwich", "dessert"]}
+{"text": "Reuben, BLT, club, panini, sub, hoagie, Cuban", "gold": "sandwich", "accept": "sandwich|sandwiches", "distractors": ["salad", "soup", "pizza", "pie"]}
+{"text": "korma, vindaloo, tikka masala, madras, jalfrezi, rogan josh, massaman", "gold": "curry", "accept": "curry|curries", "distractors": ["soup", "salad", "bread", "sauce"]}
+{"text": "chorizo, salami, bratwurst, kielbasa, pepperoni, frankfurter, andouille", "gold": "sausage", "accept": "sausage|sausages", "distractors": ["cheese", "bread", "steak", "pasta"]}
+{"text": "sirloin, ribeye, filet mignon, porterhouse, T-bone, flank", "gold": "steak", "accept": "steak|steaks|beef", "distractors": ["fish", "sausage", "cheese", "poultry"]}
+{"text": "wheat, barley, oats, rye, rice, millet, sorghum", "gold": "grain", "accept": "grain|grains|cereal", "distractors": ["nut", "bean", "vegetable", "fruit"]}
+{"text": "kidney, pinto, lima, fava, mung, adzuki, navy", "gold": "bean", "accept": "bean|beans", "distractors": ["nut", "grain", "fruit", "seed"]}
+{"text": "lemon, lime, orange, grapefruit, tangerine, kumquat, yuzu", "gold": "citrus", "accept": "citrus", "distractors": ["berry", "vegetable", "nut", "herb"]}
+{"text": "denim, velvet, satin, tweed, corduroy, chiffon, muslin", "gold": "fabric", "accept": "fabric|fabrics|cloth|textile", "distractors": ["metal", "wood", "leather", "paper"]}
+{"text": "silk, wool, cotton, linen, cashmere, polyester, nylon", "gold": "fabric", "accept": "fabric|fabrics|cloth|textile", "distractors": ["metal", "wood", "paper", "glass"]}
+{"text": "petrol, diesel, kerosene, propane, coal, ethanol, butane", "gold": "fuel", "accept": "fuel|fuels", "distractors": ["metal", "acid", "mineral", "plastic"]}
+{"text": "citric, acetic, sulfuric, nitric, lactic, formic, hydrochloric", "gold": "acid", "accept": "acid|acids", "distractors": ["sugar", "gas", "metal", "vitamin"]}
+{"text": "glucose, fructose, sucrose, lactose, maltose, galactose, dextrose", "gold": "sugar", "accept": "sugar|sugars", "distractors": ["acid", "protein", "vitamin", "enzyme"]}
+{"text": "riboflavin, niacin, thiamine, biotin, folate, retinol, cobalamin", "gold": "vitamin", "accept": "vitamin|vitamins", "distractors": ["mineral", "hormone", "enzyme", "sugar"]}
+{"text": "insulin, adrenaline, cortisol, estrogen, testosterone, melatonin, oxytocin", "gold": "hormone", "accept": "hormone|hormones", "distractors": ["vitamin", "enzyme", "sugar", "acid"]}
+{"text": "amylase, lipase, pepsin, trypsin, lactase, protease, catalase", "gold": "enzyme", "accept": "enzyme|enzymes", "distractors": ["hormone", "vitamin", "sugar", "acid"]}
+{"text": "femur, tibia, fibula, humerus, radius, ulna, sternum", "gold": "bone", "accept": "bone|bones", "distractors": ["organ", "muscle", "joint", "nerve"]}
+{"text": "heart, liver, kidney, lung, spleen, pancreas, stomach", "gold": "organ", "accept": "organ|organs", "distractors": ["bone", "muscle", "gland", "nerve"]}
+{"text": "biceps, triceps, deltoid, quadriceps, hamstring, pectoral, gluteus", "gold": "muscle", "accept": "muscle|muscles", "distractors": ["bone", "organ", "nerve", "joint"]}
+{"text": "measles, malaria, cholera, tuberculosis, smallpox, typhoid, leprosy", "gold": "disease", "accept": "disease|diseases|illness", "distractors": ["drug", "vitamin", "organ", "vaccine"]}
+{"text": "influenza, rabies, Ebola, HIV, mumps, Zika, dengue", "gold": "virus", "accept": "virus|viruses", "distractors": ["bacteria", "fungus", "drug", "vaccine"]}
+{"text": "aspirin, ibuprofen, paracetamol, morphine, codeine, warfarin, metformin", "gold": "drug", "accept": "drug|drugs|medicine|medication", "distractors": ["vitamin", "hormone", "disease", "enzyme"]}
+{"text": "penicillin, amoxicillin, tetracycline, erythromycin, vancomycin, ciprofloxacin, streptomycin", "gold": "antibiotic", "accept": "antibiotic|antibiotics", "distractors": ["painkiller", "vaccine", "vitamin", "hormone"]}
+{"text": "joy, anger, fear, sadness, disgust, surprise, envy", "gold": "emotion", "accept": "emotion|emotions|feeling|feelings", "distractors": ["virtue", "sin", "color", "sense"]}
+{"text": "prudence, justice, temperance, fortitude, faith, hope, charity", "gold": "virtue", "accept": "virtue|virtues", "distractors": ["sin", "emotion", "crime", "vice"]}
+{"text": "pride, greed, lust, envy, gluttony, wrath, sloth", "gold": "sin", "accept": "sin|sins|vice", "distractors": ["virtue", "emotion", "crime", "disease"]}
+{"text": "theft, arson, fraud, burglary, murder, kidnapping, bribery", "gold": "crime", "accept": "crime|crimes|offence|offense", "distractors": ["sin", "punishment", "disease", "sport"]}
+{"text": "doctor, lawyer, teacher, plumber, nurse, electrician, carpenter", "gold": "job", "accept": "job|jobs|profession|occupation", "distractors": ["hobby", "sport", "tool", "rank"]}
+{"text": "private, corporal, sergeant, lieutenant, captain, major, colonel", "gold": "rank", "accept": "rank|ranks", "distractors": ["title", "job", "weapon", "medal"]}
+{"text": "duke, earl, baron, viscount, marquess, count, baronet", "gold": "title", "accept": "title|titles|noble|nobility|peer", "distractors": ["rank", "king", "job", "saint"]}
+{"text": "Patrick, Bernadette, Augustine, Christopher, Dominic, Teresa, Ignatius", "gold": "saint", "accept": "saint|saints", "distractors": ["king", "pope", "apostle", "prophet"]}
+{"text": "Peter, Andrew, James, John, Thomas, Matthew, Bartholomew", "gold": "apostle", "accept": "apostle|apostles|disciple", "distractors": ["prophet", "pope", "king", "angel"]}
+{"text": "Isaiah, Jeremiah, Ezekiel, Elijah, Jonah, Amos, Hosea", "gold": "prophet", "accept": "prophet|prophets", "distractors": ["apostle", "king", "pope", "angel"]}
+{"text": "Gregory, Pius, Leo, Urban, Innocent, Benedict, Clement", "gold": "pope", "accept": "pope|popes", "distractors": ["king", "emperor", "prophet", "bishop"]}
+{"text": "Ramses, Tutankhamun, Khufu, Akhenaten, Thutmose, Cleopatra, Hatshepsut", "gold": "pharaoh", "accept": "pharaoh|pharaohs", "distractors": ["emperor", "god", "pope", "prophet"]}
+{"text": "Augustus, Nero, Caligula, Hadrian, Trajan, Claudius, Tiberius", "gold": "emperor", "accept": "emperor|emperors", "distractors": ["pharaoh", "pope", "king", "poet"]}
+{"text": "Henry, Edward, Richard, George, William, Charles, John", "gold": "king", "accept": "king|kings|monarch", "distractors": ["pope", "president", "emperor", "saint"]}
+{"text": "Victoria, Elizabeth, Anne, Mary, Isabella, Catherine, Boudica", "gold": "queen", "accept": "queen|queens|monarch", "distractors": ["king", "saint", "goddess", "duchess"]}
+{"text": "Lincoln, Washington, Jefferson, Roosevelt, Kennedy, Obama, Reagan", "gold": "president", "accept": "president|presidents", "distractors": ["king", "emperor", "pope", "general"]}
+{"text": "Zeus, Apollo, Poseidon, Hades, Ares, Hermes, Dionysus", "gold": "god", "accept": "god|gods|deity", "distractors": ["titan", "hero", "king", "muse"]}
+{"text": "Odin, Thor, Loki, Freyr, Tyr, Baldur, Heimdall", "gold": "god", "accept": "god|gods|deity", "distractors": ["giant", "hero", "king", "viking"]}
+{"text": "Ra, Osiris, Anubis, Horus, Thoth, Set, Ptah", "gold": "god", "accept": "god|gods|deity", "distractors": ["pharaoh", "king", "hero", "prophet"]}
+{"text": "Cronus, Rhea, Oceanus, Hyperion, Atlas, Prometheus, Themis", "gold": "titan", "accept": "titan|titans", "distractors": ["muse", "hero", "planet", "king"]}
+{"text": "Calliope, Clio, Erato, Euterpe, Melpomene, Terpsichore, Urania", "gold": "muse", "accept": "muse|muses", "distractors": ["titan", "nymph", "queen", "saint"]}
+{"text": "Michael, Gabriel, Raphael, Uriel, Azrael, Metatron", "gold": "angel", "accept": "angel|angels|archangel", "distractors": ["saint", "prophet", "apostle", "demon"]}
+{"text": "Merlin, Gandalf, Dumbledore, Saruman, Radagast, Rincewind", "gold": "wizard", "accept": "wizard|wizards|sorcerer|mage", "distractors": ["knight", "king", "dragon", "pirate"]}
+{"text": "Lancelot, Galahad, Gawain, Percival, Tristan, Bedivere, Kay", "gold": "knight", "accept": "knight|knights", "distractors": ["wizard", "king", "saint", "pirate"]}
+{"text": "Blackbeard, Kidd, Morgan, Bonny, Rackham, Drake, Roberts", "gold": "pirate", "accept": "pirate|pirates|buccaneer", "distractors": ["knight", "explorer", "admiral", "king"]}
+{"text": "Holmes, Poirot, Marple, Maigret, Columbo, Morse, Rebus", "gold": "detective", "accept": "detective|detectives|sleuth", "distractors": ["villain", "pirate", "wizard", "knight"]}
+{"text": "Smaug, Drogon, Toothless, Falkor, Fafnir, Glaurung, Norbert", "gold": "dragon", "accept": "dragon|dragons", "distractors": ["wizard", "knight", "giant", "horse"]}
+{"text": "Hastings, Waterloo, Gettysburg, Stalingrad, Trafalgar, Agincourt, Somme", "gold": "battle", "accept": "battle|battles", "distractors": ["treaty", "city", "river", "king"]}
+{"text": "Crimean, Boer, Peloponnesian, Napoleonic, Vietnam, Korean, Punic", "gold": "war", "accept": "war|wars", "distractors": ["battle", "treaty", "empire", "revolution"]}
+{"text": "Roman, Ottoman, Mongol, Byzantine, Aztec, Inca, Mughal", "gold": "empire", "accept": "empire|empires", "distractors": ["language", "religion", "city", "war"]}
+{"text": "Oscar, Emmy, Grammy, Tony, BAFTA, Golden Globe", "gold": "award", "accept": "award|awards|prize", "distractors": ["medal", "rank", "title", "degree"]}
+{"text": "Nobel, Pulitzer, Booker, Turing, Fields, Abel, Wolf", "gold": "prize", "accept": "prize|prizes|award", "distractors": ["medal", "rank", "title", "degree"]}
+{"text": "Cambrian, Ordovician, Silurian, Devonian, Jurassic, Triassic, Cretaceous", "gold": "period", "accept": "period|periods|era", "distractors": ["epoch", "dynasty", "empire", "rock"]}
+{"text": "Holocene, Pleistocene, Pliocene, Miocene, Oligocene, Eocene, Paleocene", "gold": "epoch", "accept": "epoch|epochs", "distractors": ["period", "dynasty", "empire", "rock"]}
+{"text": "Carmen, Tosca, Aida, Rigoletto, Turandot, Norma, Otello", "gold": "opera", "accept": "opera|operas", "distractors": ["ballet", "musical", "novel", "symphony"]}
+{"text": "Giselle, Coppelia, Swan Lake, Nutcracker, Sylphide, Raymonda", "gold": "ballet", "accept": "ballet|ballets", "distractors": ["opera", "musical", "novel", "painting"]}
+{"text": "Hamilton, Wicked, Rent, Evita, Grease, Oklahoma, Cats", "gold": "musical", "accept": "musical|musicals", "distractors": ["opera", "ballet", "novel", "painting"]}
+{"text": "Ulysses, Middlemarch, Dracula, Frankenstein, Emma, Rebecca, Lolita", "gold": "novel", "accept": "novel|novels|book", "distractors": ["opera", "poem", "play", "painting"]}
+{"text": "Beowulf, Iliad, Odyssey, Aeneid, Inferno, Kubla Khan, The Raven", "gold": "poem", "accept": "poem|poems|poetry", "distractors": ["novel", "opera", "play", "painting"]}
+{"text": "Hamlet, Macbeth, Othello, Lear, Tartuffe, Faust, Medea", "gold": "play", "accept": "play|plays|drama", "distractors": ["novel", "poem", "painting", "symphony"]}
+{"text": "jazz, blues, reggae, punk, techno, folk, hip-hop", "gold": "genre", "accept": "genre|genres|music", "distractors": ["instrument", "dance", "band", "singer"]}
+{"text": "Chrome, Firefox, Safari, Opera, Edge, Brave, Vivaldi", "gold": "browser", "accept": "browser|browsers", "distractors": ["database", "editor", "language", "protocol"]}
+{"text": "PostgreSQL, MySQL, SQLite, MongoDB, Redis, Cassandra, MariaDB", "gold": "database", "accept": "database|databases", "distractors": ["browser", "framework", "language", "protocol"]}
+{"text": "HTTP, FTP, SMTP, TCP, UDP, SSH, IMAP", "gold": "protocol", "accept": "protocol|protocols", "distractors": ["language", "database", "browser", "framework"]}
+{"text": "React, Django, Rails, Flask, Angular, Vue, Laravel", "gold": "framework", "accept": "framework|frameworks|library", "distractors": ["database", "browser", "protocol", "language"]}
+{"text": "Vim, Emacs, Nano, Notepad, Sublime, Atom, Kate", "gold": "editor", "accept": "editor|editors", "distractors": ["browser", "database", "language", "framework"]}
+{"text": "PlayStation, Xbox, Wii, GameCube, Dreamcast, Genesis, Atari", "gold": "console", "accept": "console|consoles", "distractors": ["browser", "processor", "computer", "phone"]}
+{"text": "Pentium, Athlon, Ryzen, Xeon, Celeron, Snapdragon, Itanium", "gold": "processor", "accept": "processor|processors|chip|CPU", "distractors": ["console", "browser", "database", "phone"]}
+{"text": "bowline, reef, sheepshank, granny, clove hitch, half hitch", "gold": "knot", "accept": "knot|knots", "distractors": ["sail", "tool", "rope", "weave"]}
+{"text": "cumulus, stratus, cirrus, nimbus, altostratus, cirrocumulus, cumulonimbus", "gold": "cloud", "accept": "cloud|clouds", "distractors": ["wind", "storm", "rock", "star"]}
+{"text": "mistral, sirocco, chinook, foehn, bora, harmattan, zonda", "gold": "wind", "accept": "wind|winds", "distractors": ["cloud", "storm", "river", "dance"]}
+{"text": "hammerhead, mako, tiger, bull, nurse, thresher, blue", "gold": "shark", "accept": "shark|sharks", "distractors": ["whale", "dolphin", "snake", "ray"]}
+{"text": "cobra, python, viper, mamba, boa, anaconda, adder", "gold": "snake", "accept": "snake|snakes|serpent", "distractors": ["lizard", "worm", "eel", "frog"]}
+{"text": "iguana, gecko, chameleon, skink, monitor, basilisk, anole", "gold": "lizard", "accept": "lizard|lizards", "distractors": ["snake", "frog", "turtle", "crocodile"]}
+{"text": "tarantula, recluse, widow, wolf, huntsman, jumping, orb-weaver", "gold": "spider", "accept": "spider|spiders", "distractors": ["insect", "crab", "scorpion", "snake"]}
+{"text": "ladybird, scarab, weevil, firefly, stag, dung, longhorn", "gold": "beetle", "accept": "beetle|beetles", "distractors": ["spider", "butterfly", "ant", "bee"]}
+{"text": "macaque, baboon, mandrill, capuchin, howler, marmoset, tamarin", "gold": "monkey", "accept": "monkey|monkeys", "distractors": ["ape", "rodent", "cat", "dog"]}
+{"text": "gorilla, chimpanzee, orangutan, bonobo, gibbon, siamang", "gold": "ape", "accept": "ape|apes", "distractors": ["monkey", "rodent", "bear", "deer"]}
+{"text": "rat, mouse, squirrel, beaver, hamster, gerbil, porcupine", "gold": "rodent", "accept": "rodent|rodents", "distractors": ["bird", "reptile", "insect", "cat"]}
+{"text": "elk, moose, sambar, caribou, roe, fallow, muntjac", "gold": "deer", "accept": "deer", "distractors": ["horse", "cattle", "goat", "sheep"]}
+{"text": "Tyrannosaurus, Triceratops, Stegosaurus, Velociraptor, Brachiosaurus, Diplodocus, Ankylosaurus", "gold": "dinosaur", "accept": "dinosaur|dinosaurs", "distractors": ["mammal", "bird", "fish", "insect"]}
+{"text": "macaw, cockatoo, budgerigar, lorikeet, cockatiel, kakapo, conure", "gold": "parrot", "accept": "parrot|parrots", "distractors": ["eagle", "owl", "duck", "finch"]}
+{"text": "bald, golden, harpy, Steller's, martial, crowned, booted", "gold": "eagle", "accept": "eagle|eagles", "distractors": ["owl", "duck", "parrot", "finch"]}
+{"text": "mallard, teal, pintail, wigeon, eider, shoveler, merganser", "gold": "duck", "accept": "duck|ducks", "distractors": ["goose", "swan", "eagle", "owl"]}
+{"text": "humpback, orca, sperm, beluga, narwhal, minke, blue", "gold": "whale", "accept": "whale|whales", "distractors": ["shark", "fish", "seal", "dolphin"]}
+{"text": "hermit, fiddler, king, spider, blue, coconut, mud", "gold": "crab", "accept": "crab|crabs", "distractors": ["shrimp", "lobster", "fish", "octopus"]}
+{"text": "saguaro, cholla, prickly pear, barrel, ocotillo, peyote", "gold": "cactus", "accept": "cactus|cacti", "distractors": ["fern", "tree", "flower", "grass"]}
+{"text": "bracken, maidenhair, staghorn, bird's-nest, royal, ostrich, sword", "gold": "fern", "accept": "fern|ferns", "distractors": ["moss", "grass", "flower", "tree"]}
+{"text": "Phalaenopsis, Cattleya, Dendrobium, Oncidium, Vanda, Cymbidium, Paphiopedilum", "gold": "orchid", "accept": "orchid|orchids", "distractors": ["rose", "lily", "fern", "cactus"]}
+{"text": "damask, floribunda, hybrid tea, rambler, musk, dog, eglantine", "gold": "rose", "accept": "rose|roses", "distractors": ["lily", "tulip", "orchid", "daisy"]}
+{"text": "coconut, date, sago, raffia, oil, betel, royal", "gold": "palm", "accept": "palm|palms", "distractors": ["fern", "cactus", "oak", "grass"]}
+{"text": "Concord, Thompson, Muscat, Zinfandel, Tempranillo, Sangiovese, Grenache", "gold": "grape", "accept": "grape|grapes", "distractors": ["apple", "berry", "citrus", "plum"]}
+{"text": "bamboo, fescue, timothy, pampas, esparto, marram, bent", "gold": "grass", "accept": "grass|grasses", "distractors": ["fern", "moss", "flower", "shrub"]}
+{"text": "Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra", "gold": "zodiac", "accept": "zodiac|sign|signs|star sign", "distractors": ["planet", "month", "element", "god"]}
+{"text": "Scorpio, Sagittarius, Capricorn, Aquarius, Pisces, Leo, Gemini", "gold": "zodiac", "accept": "zodiac|sign|signs|star sign", "distractors": ["planet", "month", "god", "moon"]}
+{"text": "Christmas, Easter, Hanukkah, Diwali, Thanksgiving, Eid, Passover", "gold": "holiday", "accept": "holiday|holidays|festival", "distractors": ["month", "season", "saint", "religion"]}
+{"text": "Buddhism, Hinduism, Islam, Judaism, Sikhism, Jainism, Shinto", "gold": "religion", "accept": "religion|religions|faith", "distractors": ["language", "philosophy", "holiday", "empire"]}
+{"text": "January, March, April, June, August, October, December", "gold": "month", "accept": "month|months", "distractors": ["day", "season", "holiday", "planet"]}
+{"text": "February, May, July, September, November, January, March", "gold": "month", "accept": "month|months", "distractors": ["day", "season", "holiday", "zodiac"]}
+{"text": "comma, period, colon, semicolon, apostrophe, hyphen, ellipsis", "gold": "punctuation", "accept": "punctuation|mark|marks", "distractors": ["letter", "number", "shape", "font"]}
+{"text": "Helvetica, Arial, Garamond, Futura, Verdana, Calibri, Baskerville", "gold": "font", "accept": "font|fonts|typeface", "distractors": ["color", "language", "alphabet", "browser"]}
+{"text": "sight, hearing, touch, taste, smell, balance", "gold": "sense", "accept": "sense|senses", "distractors": ["emotion", "organ", "virtue", "feeling"]}
+{"text": "thyroid, pituitary, adrenal, pineal, thymus, parathyroid, salivary", "gold": "gland", "accept": "gland|glands", "distractors": ["bone", "muscle", "nerve", "hormone"]}
+{"text": "aorta, carotid, femoral, brachial, radial, coronary, pulmonary", "gold": "artery", "accept": "artery|arteries", "distractors": ["vein", "nerve", "bone", "muscle"]}
+{"text": "incisor, canine, molar, premolar, wisdom, bicuspid", "gold": "tooth", "accept": "tooth|teeth", "distractors": ["bone", "muscle", "nail", "nerve"]}
+{"text": "neuron, erythrocyte, lymphocyte, osteocyte, fibroblast, macrophage, platelet", "gold": "cell", "accept": "cell|cells", "distractors": ["organ", "tissue", "bone", "gland"]}
+{"text": "electron, proton, neutron, muon, neutrino, photon, quark", "gold": "particle", "accept": "particle|particles", "distractors": ["element", "molecule", "planet", "gas"]}
+{"text": "up, down, charm, strange, top, bottom", "gold": "quark", "accept": "quark|quarks", "distractors": ["lepton", "boson", "gluon", "color"]}
+{"text": "gravity, magnetism, friction, tension, drag, thrust, lift", "gold": "force", "accept": "force|forces", "distractors": ["element", "particle", "energy", "unit"]}
+{"text": "bronze, brass, steel, pewter, solder, electrum, nichrome", "gold": "alloy", "accept": "alloy|alloys", "distractors": ["metal", "element", "mineral", "plastic"]}
+{"text": "sodium chloride, potassium nitrate, calcium carbonate, magnesium sulfate, ammonium chloride", "gold": "salt", "accept": "salt|salts", "distractors": ["acid", "sugar", "metal", "gas"]}
+{"text": "cubic, tetragonal, orthorhombic, hexagonal, monoclinic, triclinic", "gold": "crystal", "accept": "crystal|crystals|system", "distractors": ["mineral", "rock", "gem", "color"]}
+{"text": "trilobite, ammonite, belemnite, crinoid, graptolite, brachiopod", "gold": "fossil", "accept": "fossil|fossils", "distractors": ["rock", "mineral", "dinosaur", "gem"]}
+{"text": "Pythagorean, Fermat's last, Bayes', Noether's, Godel's incompleteness, Stokes'", "gold": "theorem", "accept": "theorem|theorems", "distractors": ["equation", "law", "particle", "unit"]}
+{"text": "Ohm's, Hooke's, Boyle's, Coulomb's, Kepler's, Newton's, Faraday's", "gold": "law", "accept": "law|laws", "distractors": ["theorem", "unit", "particle", "equation"]}
+{"text": "stoicism, empiricism, existentialism, nihilism, utilitarianism, rationalism, idealism", "gold": "philosophy", "accept": "philosophy|school", "distractors": ["religion", "science", "genre", "art"]}
+{"text": "Victoria Cross, Purple Heart, Bronze Star, Iron Cross, George Cross, Navy Cross", "gold": "medal", "accept": "medal|medals", "distractors": ["rank", "title", "trophy", "flag"]}
+{"text": "artichoke, asparagus, eggplant, zucchini, okra, beetroot, courgette", "gold": "vegetable", "accept": "vegetable|vegetables|veg", "distractors": ["fruit", "herb", "nut", "grain"]}
+{"text": "mint, coriander, tarragon, chervil, chives, marjoram, lovage", "gold": "herb", "accept": "herb|herbs", "distractors": ["spice", "vegetable", "flower", "grass"]}
+{"text": "saffron, galangal, mace, fenugreek, sumac, anise, ginger", "gold": "spice", "accept": "spice|spices", "distractors": ["herb", "nut", "fruit", "salt"]}
+{"text": "kangaroo, koala, wombat, platypus, wallaby, possum, dingo", "gold": "mammal", "accept": "mammal|mammals", "distractors": ["bird", "reptile", "fish", "insect"]}
+{"text": "turtle, cobra, python, gecko, monitor, tuatara, caiman", "gold": "reptile", "accept": "reptile|reptiles", "distractors": ["mammal", "bird", "fish", "frog"]}
+{"text": "beetle, moth, aphid, locust, dragonfly, ladybird, mayfly", "gold": "insect", "accept": "insect|insects|bug|bugs", "distractors": ["spider", "worm", "snail", "crab"]}
+{"text": "Thoroughbred, Percheron, Lipizzaner, Friesian, Morgan, Hanoverian, Shire", "gold": "horse", "accept": "horse|horses|breed|breeds", "distractors": ["dog", "cattle", "sheep", "pig"]}
+{"text": "Maine Coon, Manx, Birman, Siberian, Bombay, Korat, Chartreux", "gold": "cat", "accept": "cat|cats|breed|breeds", "distractors": ["dog", "horse", "rodent", "rabbit"]}
+{"text": "Antares, Deneb, Altair, Capella, Procyon, Spica, Canopus", "gold": "star", "accept": "star|stars", "distractors": ["planet", "moon", "comet", "galaxy"]}
+{"text": "Deimos, Charon, Enceladus, Miranda, Oberon, Titania, Rhea", "gold": "moon", "accept": "moon|moons|satellite", "distractors": ["planet", "star", "comet", "asteroid"]}
+{"text": "Michigan, Huron, Ontario, Ladoga, Malawi, Tanganyika, Como", "gold": "lake", "accept": "lake|lakes", "distractors": ["river", "sea", "mountain", "canal"]}
+{"text": "K2, Eiger, Olympus, Kosciuszko, Ararat, Rainier, Whitney", "gold": "mountain", "accept": "mountain|mountains|peak", "distractors": ["river", "lake", "desert", "island"]}
+{"text": "Mont Blanc, Kangchenjunga, Lhotse, Makalu, Etna, Logan", "gold": "mountain", "accept": "mountain|mountains|peak", "distractors": ["river", "lake", "desert", "sea"]}
+{"text": "Thar, Negev, Sinai, Taklamakan, Chihuahuan, Sonoran, Syrian", "gold": "desert", "accept": "desert|deserts", "distractors": ["river", "mountain", "lake", "forest"]}
+{"text": "Mediterranean, Sargasso, Ionian, Tasman, Bering, Okhotsk, Weddell", "gold": "sea", "accept": "sea|seas", "distractors": ["river", "lake", "desert", "bay"]}
+{"text": "Java, Crete, Cyprus, Sardinia, Hokkaido, Luzon, Mallorca", "gold": "island", "accept": "island|islands|isle", "distractors": ["country", "mountain", "lake", "city"]}
+{"text": "Suez, Panama, Erie, Kiel, Corinth, Welland, Rideau", "gold": "canal", "accept": "canal|canals", "distractors": ["river", "strait", "lake", "bridge"]}
+{"text": "Biscay, Bengal, Hudson, Fundy, Botany, Chesapeake, Tokyo", "gold": "bay", "accept": "bay|bays", "distractors": ["strait", "river", "lake", "canal"]}
+{"text": "Lyon, Milan, Munich, Osaka, Barcelona, Glasgow, Mumbai", "gold": "city", "accept": "city|cities", "distractors": ["country", "state", "river", "island"]}
+{"text": "Detroit, Atlanta, Miami, Portland, Austin, Memphis, Nashville", "gold": "city", "accept": "city|cities", "distractors": ["state", "country", "lake", "river"]}
+{"text": "Bhutan, Laos, Chad, Fiji, Belize, Oman, Latvia", "gold": "country", "accept": "country|countries|nation", "distractors": ["city", "capital", "island", "continent"]}
+{"text": "Bangkok, Madrid, Buenos Aires, Ankara, Dublin, Helsinki, Lisbon", "gold": "capital", "accept": "capital|capitals", "distractors": ["country", "state", "river", "island"]}
+{"text": "Arizona, Idaho, Kentucky, Louisiana, Nebraska, Oklahoma, Virginia", "gold": "state", "accept": "state|states", "distractors": ["city", "country", "province", "river"]}
+{"text": "lead, mercury, bismuth, osmium, iridium, palladium, vanadium", "gold": "metal", "accept": "metal|metals", "distractors": ["gas", "plastic", "gem", "alloy"]}
+{"text": "oxygen, nitrogen, hydrogen, chlorine, methane, ammonia, ozone", "gold": "gas", "accept": "gas|gases", "distractors": ["metal", "acid", "mineral", "liquid"]}
+{"text": "arsenic, selenium, bromine, germanium, antimony, tellurium", "gold": "element", "accept": "element|elements", "distractors": ["gas", "acid", "vitamin", "alloy"]}
+{"text": "garnet, peridot, tanzanite, jade, aquamarine, turquoise, onyx", "gold": "gem", "accept": "gem|gems|gemstone|jewel", "distractors": ["metal", "rock", "flower", "shell"]}
+{"text": "hematite, magnetite, galena, halite, fluorite, dolomite, olivine", "gold": "mineral", "accept": "mineral|minerals", "distractors": ["metal", "gas", "acid", "gem"]}
+{"text": "rake, hoe, shovel, pitchfork, spade, shears, scythe", "gold": "tool", "accept": "tool|tools", "distractors": ["weapon", "utensil", "furniture", "toy"]}
+{"text": "halberd, scimitar, rapier, trident, flail, cutlass, javelin", "gold": "weapon", "accept": "weapon|weapons", "distractors": ["tool", "instrument", "utensil", "vehicle"]}
+{"text": "piano, organ, harpsichord, xylophone, marimba, celesta, glockenspiel", "gold": "instrument", "accept": "instrument|instruments", "distractors": ["tool", "weapon", "dance", "genre"]}
+{"text": "ambulance, taxi, limousine, jeep, minivan, pickup, tram", "gold": "vehicle", "accept": "vehicle|vehicles", "distractors": ["boat", "aircraft", "tool", "furniture"]}
+{"text": "sloop, schooner, trawler, barge, galleon, junk, dhow", "gold": "boat", "accept": "boat|boats|ship|vessel", "distractors": ["car", "aircraft", "train", "bicycle"]}
+{"text": "ottoman, armchair, cabinet, desk, futon, divan, sideboard", "gold": "furniture", "accept": "furniture", "distractors": ["tool", "appliance", "utensil", "vehicle"]}
+{"text": "ballet, hula, bhangra, polka, minuet, conga, lambada", "gold": "dance", "accept": "dance|dances|dancing", "distractors": ["sport", "instrument", "genre", "game"]}
+{"text": "polo, lacrosse, squash, badminton, curling, bobsleigh, handball", "gold": "sport", "accept": "sport|sports", "distractors": ["game", "dance", "hobby", "craft"]}
+{"text": "poker, bridge, rummy, solitaire, cribbage, canasta, blackjack", "gold": "game", "accept": "game|games", "distractors": ["sport", "toy", "puzzle", "dance"]}
+{"text": "Milton, Chaucer, Donne, Blake, Coleridge, Eliot, Auden", "gold": "poet", "accept": "poet|poets|poetry", "distractors": ["composer", "painter", "scientist", "king"]}
+{"text": "Dostoevsky, Flaubert, Proust, Joyce, Woolf, Faulkner, Steinbeck", "gold": "writer", "accept": "writer|writers|author|novelist", "distractors": ["composer", "painter", "scientist", "president"]}
+{"text": "Marquez, Borges, Murakami, Achebe, Rushdie, Nabokov, Calvino", "gold": "writer", "accept": "writer|writers|author|novelist", "distractors": ["composer", "painter", "scientist", "king"]}
+{"text": "Planck, Heisenberg, Schrodinger, Fermi, Dirac, Feynman, Maxwell", "gold": "scientist", "accept": "scientist|scientists|physicist", "distractors": ["composer", "poet", "painter", "king"]}
+{"text": "Euclid, Archimedes, Pythagoras, Descartes, Leibniz, Cantor, Turing", "gold": "mathematician", "accept": "mathematician|mathematicians", "distractors": ["composer", "poet", "painter", "king"]}
+{"text": "Botticelli, Raphael, Durer, Turner, Constable, Gauguin, Kandinsky", "gold": "artist", "accept": "artist|artists|painter|painters", "distractors": ["composer", "poet", "scientist", "king"]}
+{"text": "manchego, pecorino, gorgonzola, mascarpone, havarti, jarlsberg, provolone", "gold": "cheese", "accept": "cheese|cheeses", "distractors": ["bread", "wine", "pasta", "sausage"]}
+{"text": "brioche, challah, pumpernickel, bagel, tortilla, chapati, focaccia", "gold": "bread", "accept": "bread|breads|loaf", "distractors": ["cheese", "cake", "pasta", "cookie"]}
+{"text": "macaroni, ravioli, lasagne, tortellini, orzo, gnocchi, cannelloni", "gold": "pasta", "accept": "pasta", "distractors": ["bread", "cheese", "soup", "rice"]}
+{"text": "ramen, goulash, mulligatawny, vichyssoise, gumbo, laksa, miso", "gold": "soup", "accept": "soup|soups", "distractors": ["sauce", "bread", "salad", "dessert"]}
+{"text": "marinara, tartare, bearnaise, teriyaki, gravy, sriracha, tahini", "gold": "sauce", "accept": "sauce|sauces", "distractors": ["soup", "spice", "cheese", "dessert"]}
+{"text": "cabernet, syrah, chianti, rioja, prosecco, champagne, port", "gold": "wine", "accept": "wine|wines|grape", "distractors": ["beer", "liquor", "tea", "juice"]}
+{"text": "bitter, saison, lambic, dunkel, kolsch, gueuze, weissbier", "gold": "beer", "accept": "beer|beers|ale", "distractors": ["wine", "liquor", "tea", "cider"]}
+{"text": "absinthe, grappa, schnapps, cognac, bourbon, sake, ouzo", "gold": "liquor", "accept": "liquor|liquors|spirit|spirits", "distractors": ["wine", "beer", "tea", "juice"]}
+{"text": "chai, lapsang souchong, pu-erh, keemun, gunpowder, genmaicha", "gold": "tea", "accept": "tea|teas", "distractors": ["coffee", "wine", "beer", "juice"]}
+{"text": "baklava, cannoli, eclair, flan, crumble, gelato, profiterole", "gold": "dessert", "accept": "dessert|desserts|pudding|sweet", "distractors": ["soup", "sauce", "bread", "salad"]}
+{"text": "gingham, calico, flannel, taffeta, seersucker, chenille, jersey", "gold": "fabric", "accept": "fabric|fabrics|cloth|textile", "distractors": ["metal", "wood", "paper", "leather"]}
+{"text": "diabetes, asthma, arthritis, leukemia, anemia, lupus, epilepsy", "gold": "disease", "accept": "disease|diseases|illness", "distractors": ["drug", "vitamin", "organ", "bone"]}
+{"text": "atorvastatin, insulin, lithium, diazepam, prozac, heparin, atropine", "gold": "drug", "accept": "drug|drugs|medicine|medication", "distractors": ["vitamin", "disease", "enzyme", "bone"]}
+{"text": "brain, bladder, gallbladder, intestine, skin, uterus, thyroid", "gold": "organ", "accept": "organ|organs", "distractors": ["bone", "muscle", "nerve", "cell"]}
+{"text": "skull, pelvis, clavicle, scapula, patella, mandible, vertebra", "gold": "bone", "accept": "bone|bones", "distractors": ["organ", "muscle", "nerve", "gland"]}
+{"text": "grief, shame, guilt, pride, jealousy, love, anxiety", "gold": "emotion", "accept": "emotion|emotions|feeling|feelings", "distractors": ["virtue", "sin", "sense", "color"]}
+{"text": "embezzlement, forgery, perjury, smuggling, blackmail, extortion, treason", "gold": "crime", "accept": "crime|crimes|offence|offense", "distractors": ["sin", "disease", "sport", "punishment"]}
+{"text": "baker, butcher, tailor, pilot, architect, dentist, farmer", "gold": "job", "accept": "job|jobs|profession|occupation", "distractors": ["hobby", "tool", "rank", "sport"]}
+{"text": "teal, ochre, mauve, lavender, cyan, olive, amber", "gold": "color", "accept": "color|colors|colour|colours", "distractors": ["shape", "metal", "flower", "gem"]}
+{"text": "octagon, rhombus, trapezoid, ellipse, parallelogram, crescent, heptagon", "gold": "shape", "accept": "shape|shapes", "distractors": ["color", "number", "letter", "solid"]}
+{"text": "newton, watt, volt, ohm, pascal, hertz, coulomb", "gold": "unit", "accept": "unit|units", "distractors": ["currency", "number", "element", "particle"]}
+{"text": "tartaric, oxalic, malic, ascorbic, phosphoric, benzoic, boric", "gold": "acid", "accept": "acid|acids", "distractors": ["sugar", "salt", "metal", "vitamin"]}
+{"text": "Mustang, Messerschmitt, Zero, Lancaster, Harrier, Tomcat, Hornet", "gold": "aircraft", "accept": "aircraft|plane|planes|airplane", "distractors": ["ship", "car", "rocket", "tank"]}
+{"text": "duralumin, invar, constantan, alnico, stellite, cupronickel", "gold": "alloy", "accept": "alloy|alloys", "distractors": ["metal", "element", "mineral", "ore"]}
+{"text": "Georgian, Armenian, Runic, Ogham, Glagolitic, Coptic, Gothic", "gold": "alphabet", "accept": "alphabet|alphabets|script", "distractors": ["language", "currency", "religion", "font"]}
+{"text": "silverback, chimp, orangutan, gibbon, bonobo, gorilla", "gold": "ape", "accept": "ape|apes", "distractors": ["monkey", "lemur", "bear", "rodent"]}
+{"text": "Marathon, Thermopylae, Bunker Hill, Verdun, Midway, Austerlitz, Culloden", "gold": "battle", "accept": "battle|battles", "distractors": ["treaty", "city", "river", "war"]}
+{"text": "soy, black, cannellini, borlotti, runner, haricot, butter", "gold": "bean", "accept": "bean|beans", "distractors": ["nut", "grain", "seed", "lentil"]}
+{"text": "Netscape, Mosaic, Konqueror, Lynx, Midori, Epiphany", "gold": "browser", "accept": "browser|browsers", "distractors": ["database", "editor", "protocol", "framework"]}
+{"text": "saguaro, cholla, organ pipe, hedgehog, Christmas, golden barrel", "gold": "cactus", "accept": "cactus|cacti", "distractors": ["fern", "tree", "grass", "palm"]}
+{"text": "Sachertorte, Dobos, Lamington, Pavlova, Genoise, Charlotte", "gold": "cake", "accept": "cake|cakes", "distractors": ["bread", "cookie", "pie", "candy"]}
+{"text": "lollipop, jellybean, gobstopper, humbug, praline, brittle, taffy", "gold": "candy", "accept": "candy|candies|sweets|confectionery", "distractors": ["cookie", "bread", "cheese", "fruit"]}
+{"text": "Longhorn, Highland, Limousin, Simmental, Ayrshire, Dexter, Galloway", "gold": "cattle", "accept": "cattle|cow|cows|breed|breeds", "distractors": ["horse", "sheep", "pig", "goat"]}
+{"text": "Haber, Nobel, Bunsen, Kekule, Arrhenius, Liebig, Berzelius", "gold": "chemist", "accept": "chemist|chemists|chemistry", "distractors": ["composer", "poet", "painter", "king"]}
+{"text": "cirrostratus, altocumulus, nimbostratus, stratocumulus, cumulus, lenticular", "gold": "cloud", "accept": "cloud|clouds", "distractors": ["wind", "storm", "rock", "gas"]}
+{"text": "flat white, ristretto, lungo, affogato, frappe, doppio", "gold": "coffee", "accept": "coffee", "distractors": ["tea", "wine", "beer", "liquor"]}
+{"text": "NES, Saturn, Jaguar, Vita, Gameboy, Nintendo 64", "gold": "console", "accept": "console|consoles", "distractors": ["browser", "processor", "phone", "computer"]}
+{"text": "digestive, Hobnob, Jaffa, custard cream, bourbon, Garibaldi", "gold": "cookie", "accept": "cookie|cookies|biscuit|biscuits", "distractors": ["cake", "bread", "candy", "pie"]}
+{"text": "Cumbria, Dorset, Somerset, Durham, Rutland, Northumberland, Merseyside", "gold": "county", "accept": "county|counties|shire", "distractors": ["city", "river", "country", "island"]}
+{"text": "korma, dhansak, balti, biryani, saag, dopiaza, pasanda", "gold": "curry", "accept": "curry|curries", "distractors": ["soup", "salad", "bread", "sauce"]}
+{"text": "Oracle, DB2, Neo4j, DynamoDB, Couchbase, Elasticsearch, InfluxDB", "gold": "database", "accept": "database|databases", "distractors": ["browser", "framework", "language", "protocol"]}
+{"text": "Allosaurus, Spinosaurus, Iguanodon, Parasaurolophus, Pachycephalosaurus, Apatosaurus", "gold": "dinosaur", "accept": "dinosaur|dinosaurs", "distractors": ["mammal", "bird", "fish", "reptile"]}
+{"text": "Smaug, Puff, Saphira, Viserion, Rhaegal, Fafnir, Ladon", "gold": "dragon", "accept": "dragon|dragons", "distractors": ["wizard", "knight", "giant", "unicorn"]}
+{"text": "Constantine, Justinian, Charlemagne, Napoleon, Hirohito, Akbar, Diocletian", "gold": "emperor", "accept": "emperor|emperors", "distractors": ["pharaoh", "pope", "president", "poet"]}
+{"text": "British, Persian, Carolingian, Khmer, Mali, Songhai, Assyrian", "gold": "empire", "accept": "empire|empires", "distractors": ["language", "religion", "city", "war"]}
+{"text": "helicase, ligase, polymerase, kinase, lysozyme, rubisco, urease", "gold": "enzyme", "accept": "enzyme|enzymes", "distractors": ["hormone", "vitamin", "sugar", "acid"]}
+{"text": "Holocene, Pleistocene, Miocene, Eocene, Pliocene, Paleocene", "gold": "epoch", "accept": "epoch|epochs", "distractors": ["period", "era", "empire", "rock"]}
+{"text": "Times, Courier, Comic Sans, Georgia, Tahoma, Gill Sans, Bodoni", "gold": "font", "accept": "font|fonts|typeface", "distractors": ["color", "language", "alphabet", "browser"]}
+{"text": "Express, Svelte, Ember, Symfony, FastAPI, Phoenix, Next.js", "gold": "framework", "accept": "framework|frameworks|library", "distractors": ["database", "browser", "protocol", "language"]}
+{"text": "gasoline, biodiesel, methanol, hydrogen, peat, charcoal, LPG", "gold": "fuel", "accept": "fuel|fuels", "distractors": ["metal", "acid", "mineral", "plastic"]}
+{"text": "rap, soul, funk, disco, metal, grunge, ska", "gold": "genre", "accept": "genre|genres|music", "distractors": ["instrument", "dance", "band", "singer"]}
+{"text": "maize, spelt, quinoa, teff, buckwheat, amaranth, farro", "gold": "grain", "accept": "grain|grains|cereal", "distractors": ["nut", "bean", "vegetable", "fruit"]}
+{"text": "Halloween, Ramadan, Purim, Holi, Kwanzaa, Vesak, Lent", "gold": "holiday", "accept": "holiday|holidays|festival", "distractors": ["month", "season", "saint", "religion"]}
+{"text": "glucagon, thyroxine, serotonin, dopamine, prolactin, leptin, ghrelin", "gold": "hormone", "accept": "hormone|hormones", "distractors": ["vitamin", "enzyme", "sugar", "acid"]}
+{"text": "Arthur, Alfred, Canute, Harold, Edgar, Ethelred, Offa", "gold": "king", "accept": "king|kings|monarch", "distractors": ["pope", "president", "emperor", "saint"]}
+{"text": "Ivanhoe, Roland, El Cid, Bors, Agravaine, Mordred", "gold": "knight", "accept": "knight|knights", "distractors": ["wizard", "king", "saint", "pirate"]}
+{"text": "Charles's, Avogadro's, Snell's, Gauss's, Ampere's, Dalton's", "gold": "law", "accept": "law|laws", "distractors": ["theorem", "unit", "particle", "equation"]}
+{"text": "Komodo, iguana, gila, skink, agama, uromastyx", "gold": "lizard", "accept": "lizard|lizards", "distractors": ["snake", "frog", "turtle", "crocodile"]}
+{"text": "colobus, langur, proboscis, vervet, tamarin, gelada, titi", "gold": "monkey", "accept": "monkey|monkeys", "distractors": ["ape", "rodent", "cat", "lemur"]}
+{"text": "Annie, Chicago, Cabaret, Hair, Oliver, Carousel, Godspell", "gold": "musical", "accept": "musical|musicals", "distractors": ["opera", "ballet", "novel", "painting"]}
+{"text": "Moby-Dick, Jane Eyre, Ivanhoe, Persuasion, Kidnapped, Nostromo", "gold": "novel", "accept": "novel|novels|book", "distractors": ["opera", "poem", "play", "painting"]}
+{"text": "Fidelio, Lohengrin, Parsifal, Nabucco, Madama Butterfly, Salome", "gold": "opera", "accept": "opera|operas", "distractors": ["ballet", "musical", "novel", "symphony"]}
+{"text": "macaw, kea, lovebird, parakeet, rosella, galah, amazon", "gold": "parrot", "accept": "parrot|parrots", "distractors": ["eagle", "owl", "duck", "finch"]}
+{"text": "Seti, Menes, Djoser, Khafre, Amenhotep, Nefertiti, Sneferu", "gold": "pharaoh", "accept": "pharaoh|pharaohs", "distractors": ["emperor", "god", "pope", "prophet"]}
+{"text": "Sixtus, Paul, Boniface, Alexander, Julius, Hadrian, Celestine", "gold": "pope", "accept": "pope|popes", "distractors": ["king", "emperor", "prophet", "bishop"]}
+{"text": "Truman, Eisenhower, Nixon, Carter, Clinton, Bush, Madison", "gold": "president", "accept": "president|presidents", "distractors": ["king", "emperor", "pope", "general"]}
+{"text": "Moses, Samuel, Daniel, Micah, Habakkuk, Malachi, Zechariah", "gold": "prophet", "accept": "prophet|prophets", "distractors": ["apostle", "king", "pope", "angel"]}
+{"text": "Cleopatra, Nefertiti, Esther, Sheba, Guinevere, Margaret, Matilda", "gold": "queen", "accept": "queen|queens|monarch", "distractors": ["king", "saint", "goddess", "duchess"]}
+{"text": "Christianity, Taoism, Zoroastrianism, Bahai, Confucianism, Wicca", "gold": "religion", "accept": "religion|religions|faith", "distractors": ["language", "philosophy", "holiday", "empire"]}
+{"text": "Jerome, Ambrose, Anselm, Bede, Columba, Brigid, Cuthbert", "gold": "saint", "accept": "saint|saints", "distractors": ["king", "pope", "apostle", "prophet"]}
+{"text": "fattoush, panzanella, Greek, potato, slaw, Cobb, Waldorf", "gold": "salad", "accept": "salad|salads", "distractors": ["soup", "sauce", "sandwich", "dessert"]}
+{"text": "bratwurst, chipolata, merguez, mortadella, boudin, cumberland, weisswurst", "gold": "sausage", "accept": "sausage|sausages", "distractors": ["cheese", "bread", "steak", "pasta"]}
+{"text": "taipan, krait, asp, boomslang, copperhead, cottonmouth, sidewinder", "gold": "snake", "accept": "snake|snakes|serpent", "distractors": ["lizard", "worm", "eel", "frog"]}
+{"text": "Dardanelles, Messina, Taiwan, Florida, Hudson, Bass, Cook", "gold": "strait", "accept": "strait|straits", "distractors": ["canal", "river", "island", "bay"]}
+{"text": "Pythagoras's, Rolle's, Lagrange's, Wilson's, Cauchy's, Euler's", "gold": "theorem", "accept": "theorem|theorems", "distractors": ["equation", "law", "particle", "unit"]}
+{"text": "Rubik's cube, Barbie, Etch A Sketch, Tamagotchi, Furby, pogo stick", "gold": "toy", "accept": "toy|toys", "distractors": ["tool", "furniture", "weapon", "instrument"]}
+{"text": "colander, peeler, grater, sieve, skimmer, masher, zester", "gold": "utensil", "accept": "utensil|utensils|cutlery", "distractors": ["tool", "weapon", "furniture", "instrument"]}
+{"text": "Popocatepetl, Kilauea, Hekla, Tambora, Cotopaxi, Erebus, Sakurajima", "gold": "volcano", "accept": "volcano|volcanoes|volcanic", "distractors": ["river", "lake", "desert", "island"]}
+{"text": "Hundred Years', Thirty Years', Seven Years', Opium, Falklands, Gulf", "gold": "war", "accept": "war|wars", "distractors": ["battle", "treaty", "empire", "revolution"]}
+{"text": "fin, bowhead, gray, right, pilot, sei, Bryde's", "gold": "whale", "accept": "whale|whales", "distractors": ["shark", "fish", "seal", "dolphin"]}
+{"text": "Prospero, Jafar, Elminster, Raistlin, Ged, Harry Potter", "gold": "wizard", "accept": "wizard|wizards|sorcerer|mage", "distractors": ["knight", "king", "dragon", "pirate"]}
+{"text": "pumice, schist, quartzite, andesite, diorite, tuff, chalk", "gold": "rock", "accept": "rock|rocks|stone", "distractors": ["metal", "gem", "soil", "wood"]}
+{"text": "honesty, courage, patience, humility, kindness, generosity, diligence", "gold": "virtue", "accept": "virtue|virtues", "distractors": ["sin", "emotion", "crime", "vice"]}
+{"text": "ribose, xylose, mannose, trehalose, sorbitol, raffinose", "gold": "sugar", "accept": "sugar|sugars", "distractors": ["acid", "protein", "vitamin", "enzyme"]}
+{"text": "ascorbic acid, tocopherol, calciferol, phylloquinone, pyridoxine, pantothenic acid", "gold": "vitamin", "accept": "vitamin|vitamins", "distractors": ["mineral", "hormone", "enzyme", "sugar"]}

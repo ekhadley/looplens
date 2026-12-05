@@ -1,0 +1,8 @@
+Kind: listlast. Row shape: {"request"}.
+- request: one request that asks for a list of exactly three or four things of some kind, each of which is ONE common word, to be given in the singular, separated by commas, with nothing else. The number must be written as the word "three" or "four". 5 to 28 words.
+- The kind of thing asked for must have MANY good answers (at least ten) that are common single words, so that different requests get different lists: "three animals that live in the desert", "four things you would pack for a beach trip", "three tools a carpenter uses", "four words that describe cold weather", "three verbs for ways of moving on foot", "three ingredients of a typical salad".
+- Do not ask for names of people, brands, titles or anything usually written with two or more words, and do not ask for numbers or letters.
+- Vary the wording of the request a lot (Name, List, Give me, Tell me, I need, What are, Write down, ...), where the format instruction sits, and the topic: nature, home, food, work, travel, feelings, sports, school, weather, clothing, city, farm, sea, music, body, science, verbs, adjectives. Your task says which topics are yours.
+- The category must be named in the request; never give example members in it.
+Aim: 300 rows, all different kinds of thing (never the same kind twice in other words).
+Examples: {"request": "Name three animals that live in the desert. Use singular words separated by commas, nothing else."} and {"request": "I need four things a baker uses every morning, as single words in the singular, comma-separated and with no other text."}

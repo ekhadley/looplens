@@ -1,0 +1,32 @@
+{"gold": "bush", "accept": "bush|bushes", "text": "A bird in the hand is worth two in the bush", "distractors": ["tree", "nest", "field", "sky"]}
+{"gold": "dogs", "accept": "dogs|dog", "text": "It's raining cats and dogs", "distractors": ["birds", "mice", "horses", "rats"]}
+{"gold": "bee", "accept": "bee|bees", "text": "As busy as a bee", "distractors": ["ant", "fly", "wasp", "beaver"]}
+{"gold": "question", "accept": "question", "text": "To be or not to be, that is the question", "distractors": ["answer", "problem", "point", "matter"]}
+{"gold": "never", "accept": "never", "text": "It is better late than never", "distractors": ["always", "ever", "later", "again"]}
+{"gold": "lamb", "accept": "lamb|lambs", "text": "Mary had a little lamb", "distractors": ["sheep", "goat", "cow", "pig"]}
+{"gold": "words", "accept": "words|word", "text": "Actions speak louder than words", "distractors": ["acts", "signs", "songs", "lies"]}
+{"gold": "worm", "accept": "worm|worms", "text": "The early bird catches the worm", "distractors": ["fish", "bug", "snake", "seed"]}
+{"gold": "hatch", "accept": "hatch|hatched", "text": "Don't count your chickens before they hatch", "distractors": ["grow", "fly", "crack", "run"]}
+{"gold": "leap", "accept": "leap", "text": "You should always look before you leap", "distractors": ["jump", "run", "fall", "step"]}
+{"gold": "perfect", "accept": "perfect", "text": "They say that practice makes perfect", "distractors": ["better", "sense", "progress", "good"]}
+{"gold": "right", "accept": "right", "text": "Two wrongs don't make a right", "distractors": ["rule", "fix", "truth", "win"]}
+{"gold": "policy", "accept": "policy", "text": "Honesty is the best policy", "distractors": ["plan", "rule", "way", "choice"]}
+{"gold": "gold", "accept": "gold", "text": "All that glitters is not gold", "distractors": ["silver", "bronze", "copper", "iron"]}
+{"gold": "earned", "accept": "earned", "text": "A penny saved is a penny earned", "distractors": ["spent", "made", "lost", "found"]}
+{"gold": "cover", "accept": "cover|covers", "text": "Don't judge a book by its cover", "distractors": ["title", "size", "color", "price"]}
+{"gold": "sword", "accept": "sword|swords", "text": "The pen is mightier than the sword", "distractors": ["gun", "knife", "spear", "shield"]}
+{"gold": "together", "accept": "together", "text": "Birds of a feather flock together", "distractors": ["alone", "apart", "south", "home"]}
+{"gold": "cat", "accept": "cat|cats", "text": "Be careful, curiosity killed the cat", "distractors": ["dog", "mouse", "bird", "fox"]}
+{"gold": "bold", "accept": "bold", "text": "They say fortune favors the bold", "distractors": ["brave", "strong", "wise", "rich"]}
+{"gold": "bliss", "accept": "bliss", "text": "Sometimes ignorance really is bliss", "distractors": ["joy", "fun", "peace", "luck"]}
+{"gold": "power", "accept": "power", "text": "As they say, knowledge is power", "distractors": ["wealth", "strength", "light", "truth"]}
+{"gold": "medicine", "accept": "medicine", "text": "Laughter is the best medicine", "distractors": ["cure", "drug", "tonic", "remedy"]}
+{"gold": "trees", "accept": "trees|tree", "text": "Money doesn't grow on trees", "distractors": ["plants", "roots", "leaves", "flowers"]}
+{"gold": "gain", "accept": "gain", "text": "Remember, no pain, no gain", "distractors": ["profit", "loss", "glory", "prize"]}
+{"gold": "mind", "accept": "mind", "text": "Out of sight, out of mind", "distractors": ["heart", "head", "eye", "hand"]}
+{"gold": "day", "accept": "day|days", "text": "Rome wasn't built in a day", "distractors": ["week", "month", "year", "night"]}
+{"gold": "race", "accept": "race", "text": "Slow and steady wins the race", "distractors": ["game", "prize", "match", "fight"]}
+{"gold": "side", "accept": "side", "text": "The grass is always greener on the other side", "distractors": ["hill", "field", "fence", "lawn"]}
+{"gold": "fire", "accept": "fire", "text": "Where there's smoke, there's fire", "distractors": ["flame", "light", "heat", "ash"]}
+{"gold": "drink", "accept": "drink", "text": "You can lead a horse to water, but you can't make it drink", "distractors": ["eat", "run", "swim", "go"]}
+{"gold": "broth", "accept": "broth", "text": "Too many cooks spoil the broth", "distractors": ["soup", "meal", "stew", "dish"]}

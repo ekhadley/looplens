@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.env
+weights/
+acts/
+runs/
+logs/
+looped-lens-challenge/
+data/*.gz
+data/*.safetensors
+data/arith2tr.jsonl
+# over 50 MB (GitHub's limit is 100 MB); these are in eekay/looplens-acts under data/
+data/e102e_tr.jsonl
+data/e31tr.jsonl
+.cache/

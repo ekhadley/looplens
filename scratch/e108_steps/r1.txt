@@ -1,0 +1,11 @@
+mkdir -p dl && .venv/bin/hf download eekay/looplens-acts --repo-type dataset --include 'e107/box/*.safetensors' --local-dir dl | tail -1 && cp dl/e107/box/*.safetensors runs/restart/ && ls runs/restart | wc -l
+TRAIN=e107 VISITS=6,11 .venv/bin/python e101_box_restart.py read e107-A-v1-r16,e107-B-v1-r16 e55sel
+TRAIN=e107 VISITS=14,17,18 .venv/bin/python e101_box_restart.py read e107-A-v2-r16,e107-B-v2-r16 e55sel
+TRAIN=e107 VISITS=20,23,26,29 .venv/bin/python e101_box_restart.py read e107-A-v3-r16,e107-B-v3-r16 e55sel
+TRAIN=e107 VISITS=17 .venv/bin/python e101_box_restart.py read e107-A-r2-r0,e107-A-r2-r1,e107-A-r2-r4,e107-B-r2-r0,e107-B-r2-r1,e107-B-r2-r4 e55sel
+TRAIN=e107 VISITS=26,27,28,29,37,38,39,40,41 .venv/bin/python e101_box_restart.py read entry,model e55sel
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-A-seq1 lr=1e-3 tokens=240 nsel=120 drop=plan,dplan,poem,ctx,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble,ctx,plan,dplan,poem,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble,animal,count,numfact,pass,pronoun,row,sport epochs=2
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-A-seq2 lr=1e-3 tokens=240 nsel=120 drop=plan,dplan,poem,ctx,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble,one,typo,multi,hop,a2,a2c,wp,chain epochs=2 init=e108-A-seq1-r16
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-B-seq1 lr=1e-3 tokens=240 nsel=120 drop=a2,a2c,wp,chain,hop,animal,count,numfact,pass,pronoun,row,sport,ctx,plan,dplan,poem,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble,animal,count,numfact,pass,pronoun,row,sport epochs=2
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-B-seq2 lr=1e-3 tokens=240 nsel=120 drop=a2,a2c,wp,chain,hop,animal,count,numfact,pass,pronoun,row,sport,one,typo,multi,hop,a2,a2c,wp,chain epochs=2 init=e108-B-seq1-r16
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py read e108-A-seq2-r16,e108-B-seq2-r16 e55sel

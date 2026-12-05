@@ -1,0 +1,3 @@
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-A-seed2 lr=1e-3 tokens=240 nsel=120 drop=plan,dplan,poem,ctx,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble epochs=2 seed=2
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-B-seed2 lr=1e-3 tokens=240 nsel=120 drop=a2,a2c,wp,chain,hop,animal,count,numfact,pass,pronoun,row,sport epochs=2 seed=2
+TRAIN=e107 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py read e108-A-seed2-r16,e108-B-seed2-r16 e55sel

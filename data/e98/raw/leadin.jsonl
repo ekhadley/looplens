@@ -1,0 +1,224 @@
+{"gold": "Paris", "accept": "Paris", "question": "Which city is the capital of France?", "distractors": ["Lyon", "Rome", "Madrid", "Berlin"]}
+{"gold": "Tokyo", "accept": "Tokyo", "question": "What is the capital city of Japan?", "distractors": ["Beijing", "Seoul", "Osaka", "Bangkok"]}
+{"gold": "Canberra", "accept": "Canberra", "question": "What is the capital city of Australia?", "distractors": ["Sydney", "Perth", "Brisbane", "Dublin"]}
+{"gold": "Ottawa", "accept": "Ottawa", "question": "What is the capital city of Canada?", "distractors": ["Toronto", "Montreal", "Vancouver", "Calgary"]}
+{"gold": "Cairo", "accept": "Cairo", "question": "What is the capital city of Egypt?", "distractors": ["Tunis", "Dakar", "Nairobi", "Accra"]}
+{"gold": "Moscow", "accept": "Moscow", "question": "What is the capital city of Russia?", "distractors": ["Kiev", "Minsk", "Warsaw", "Prague"]}
+{"gold": "Lima", "accept": "Lima", "question": "What is the capital city of Peru?", "distractors": ["Quito", "Bogota", "Caracas", "Santiago"]}
+{"gold": "Nile", "accept": "Nile", "question": "What is the longest river in Africa?", "distractors": ["Congo", "Niger", "Rhine", "Danube"]}
+{"gold": "Amazon", "accept": "Amazon", "question": "Which South American river carries the most water of any river in the world?", "distractors": ["Volga", "Nile", "Ganges", "Mekong"]}
+{"gold": "Pacific", "accept": "Pacific", "question": "What is the largest ocean on Earth?", "distractors": ["Atlantic", "Indian", "Arctic", "Southern"]}
+{"gold": "Mars", "accept": "Mars", "question": "Which planet is known as the Red Planet?", "distractors": ["Venus", "Jupiter", "Saturn", "Mercury"]}
+{"gold": "Jupiter", "accept": "Jupiter", "question": "What is the largest planet in our solar system?", "distractors": ["Mars", "Saturn", "Neptune", "Uranus"]}
+{"gold": "Saturn", "accept": "Saturn", "question": "Which planet is famous for its prominent rings?", "distractors": ["Mars", "Venus", "Mercury", "Earth"]}
+{"gold": "Mercury", "accept": "Mercury", "question": "Which planet is closest to the Sun?", "distractors": ["Venus", "Mars", "Saturn", "Neptune"]}
+{"gold": "Gold", "accept": "Gold", "question": "Which chemical element has the symbol Au?", "distractors": ["Silver", "Iron", "Copper", "Zinc"]}
+{"gold": "Iron", "accept": "Iron", "question": "Which metal has the chemical symbol Fe?", "distractors": ["Gold", "Lead", "Tin", "Zinc"]}
+{"gold": "Heart", "accept": "Heart", "question": "Which organ pumps blood around the human body?", "distractors": ["Liver", "Lung", "Kidney", "Brain"]}
+{"gold": "Liver", "accept": "Liver", "question": "Which large organ in the abdomen produces bile?", "distractors": ["Heart", "Lung", "Colon", "Brain"]}
+{"gold": "Skin", "accept": "Skin", "question": "What is the largest organ of the human body?", "distractors": ["Heart", "Liver", "Brain", "Lung"]}
+{"gold": "Brain", "accept": "Brain", "question": "Which organ inside the skull controls the nervous system?", "distractors": ["Heart", "Liver", "Kidney", "Lung"]}
+{"gold": "Whale", "accept": "Whale", "question": "What is the largest animal that has ever lived on Earth?", "distractors": ["Shark", "Elephant", "Dolphin", "Seal"]}
+{"gold": "Bee", "accept": "Bee", "question": "Which small flying insect makes honey and lives in a hive?", "distractors": ["Ant", "Wasp", "Fly", "Moth"]}
+{"gold": "Spider", "accept": "Spider", "question": "Which eight-legged creature spins webs?", "distractors": ["Beetle", "Ant", "Cricket", "Moth"]}
+{"gold": "Frog", "accept": "Frog", "question": "Which amphibian starts life as a tadpole?", "distractors": ["Snake", "Lizard", "Toad", "Turtle"]}
+{"gold": "Cheese", "accept": "Cheese", "question": "What dairy product is made by curdling milk and pressing the curds?", "distractors": ["Butter", "Yogurt", "Cream", "Tea"]}
+{"gold": "Bread", "accept": "Bread", "question": "What baked food is made from flour, water and yeast?", "distractors": ["Rice", "Pasta", "Cake", "Pie"]}
+{"gold": "Rice", "accept": "Rice", "question": "Which grain is the main staple food in much of Asia and grown in paddies?", "distractors": ["Wheat", "Corn", "Rye", "Barley"]}
+{"gold": "Tomato", "accept": "Tomato", "question": "Which red fruit is the main ingredient in ketchup?", "distractors": ["Apple", "Cherry", "Grape", "Pepper"]}
+{"gold": "Banana", "accept": "Banana", "question": "Which long yellow fruit do monkeys famously like to eat?", "distractors": ["Apple", "Lemon", "Mango", "Pear"]}
+{"gold": "Lemon", "accept": "Lemon", "question": "Which sour yellow citrus fruit is used to make lemonade?", "distractors": ["Orange", "Lime", "Banana", "Grape"]}
+{"gold": "Pizza", "accept": "Pizza", "question": "Which Italian dish is a flat round bread topped with tomato sauce and cheese?", "distractors": ["Pasta", "Burger", "Taco", "Sushi"]}
+{"gold": "Sushi", "accept": "Sushi", "question": "Which Japanese dish uses vinegared rice and often raw fish?", "distractors": ["Pizza", "Pasta", "Curry", "Taco"]}
+{"gold": "Chocolate", "accept": "Chocolate", "question": "Which sweet food is made from roasted cocoa beans?", "distractors": ["Vanilla", "Coffee", "Candy", "Honey"]}
+{"gold": "Tennis", "accept": "Tennis", "question": "In which sport do players hit a ball over a net using a racket at Wimbledon?", "distractors": ["Golf", "Cricket", "Squash", "Rugby"]}
+{"gold": "Golf", "accept": "Golf", "question": "In which sport do players try to hit a ball into a hole using as few strokes as possible?", "distractors": ["Tennis", "Hockey", "Rugby", "Polo"]}
+{"gold": "Soccer", "accept": "Soccer", "question": "Which sport do Americans call by a different name than football, played with a round ball and goals?", "distractors": ["Hockey", "Rugby", "Tennis", "Cricket"]}
+{"gold": "Violin", "accept": "Violin", "question": "Which stringed instrument is played with a bow and has four strings tuned in fifths?", "distractors": ["Guitar", "Flute", "Piano", "Drum"]}
+{"gold": "Piano", "accept": "Piano", "question": "Which instrument has 88 black and white keys?", "distractors": ["Violin", "Guitar", "Flute", "Harp"]}
+{"gold": "Guitar", "accept": "Guitar", "question": "Which stringed instrument typically has six strings and is strummed by rock musicians?", "distractors": ["Violin", "Piano", "Flute", "Drum"]}
+{"gold": "Flute", "accept": "Flute", "question": "Which woodwind instrument is played by blowing across a hole in a metal tube?", "distractors": ["Tuba", "Violin", "Piano", "Drum"]}
+{"gold": "Drum", "accept": "Drum", "question": "Which percussion instrument is struck with sticks to keep the beat in a band?", "distractors": ["Flute", "Violin", "Harp", "Piano"]}
+{"gold": "Shakespeare", "accept": "Shakespeare", "question": "Which English playwright wrote Hamlet and Romeo and Juliet?", "distractors": ["Dickens", "Milton", "Chaucer", "Marlowe"]}
+{"gold": "Einstein", "accept": "Einstein", "question": "Which physicist developed the theory of relativity and the equation E equals mc squared?", "distractors": ["Newton", "Bohr", "Darwin", "Curie"]}
+{"gold": "Lincoln", "accept": "Lincoln", "question": "Which American president delivered the Gettysburg Address and ended slavery?", "distractors": ["Washington", "Jefferson", "Grant", "Jackson"]}
+{"gold": "Mozart", "accept": "Mozart", "question": "Which Austrian composer wrote The Magic Flute and was a child prodigy in Salzburg?", "distractors": ["Bach", "Chopin", "Handel", "Brahms"]}
+{"gold": "Beethoven", "accept": "Beethoven", "question": "Which deaf German composer wrote nine symphonies including the Ninth with its Ode to Joy?", "distractors": ["Mozart", "Bach", "Liszt", "Haydn"]}
+{"gold": "Spanish", "accept": "Spanish", "question": "What language is mainly spoken in Mexico, Argentina and Spain?", "distractors": ["French", "Italian", "German", "Portuguese"]}
+{"gold": "Portuguese", "accept": "Portuguese", "question": "What language is spoken in Brazil?", "distractors": ["Spanish", "French", "Italian", "German"]}
+{"gold": "Red", "accept": "Red", "question": "What color is a ripe tomato, a fire engine or a stop sign?", "distractors": ["Blue", "Green", "Yellow", "Purple"]}
+{"gold": "Green", "accept": "Green", "question": "What color is grass, as well as the color of a traffic light that means go?", "distractors": ["Blue", "Red", "Yellow", "Orange"]}
+{"gold": "Purple", "accept": "Purple", "question": "What color do you get by mixing red and blue paint?", "distractors": ["Green", "Orange", "Pink", "Brown"]}
+{"gold": "Orange", "accept": "Orange", "question": "What color do you get by mixing red and yellow paint?", "distractors": ["Green", "Purple", "Pink", "Brown"]}
+{"gold": "Blue", "accept": "Blue", "question": "What color is the clear daytime sky?", "distractors": ["Green", "Red", "Yellow", "Black"]}
+{"gold": "Black", "accept": "Black", "question": "What color is a lump of coal or the night sky?", "distractors": ["White", "Gray", "Brown", "Blue"]}
+{"gold": "Knee", "accept": "Knee", "question": "Which joint in the middle of the human leg lets it bend?", "distractors": ["Elbow", "Ankle", "Wrist", "Hip"]}
+{"gold": "Elbow", "accept": "Elbow", "question": "Which joint in the middle of the human arm lets it bend?", "distractors": ["Knee", "Ankle", "Wrist", "Hip"]}
+{"gold": "Inch", "accept": "Inch", "question": "Which unit of length equals about two and a half centimeters?", "distractors": ["Mile", "Yard", "Foot", "Meter"]}
+{"gold": "Mile", "accept": "Mile", "question": "Which unit of distance equals 5280 feet, used on road signs in the United States?", "distractors": ["Inch", "Foot", "Yard", "Meter"]}
+{"gold": "Kilogram", "accept": "Kilogram", "question": "Which metric unit of mass is equal to one thousand grams?", "distractors": ["Pound", "Ounce", "Ton", "Stone"]}
+{"gold": "Liter", "accept": "Liter", "question": "Which metric unit of volume is used to measure bottles of soda?", "distractors": ["Gallon", "Pint", "Ounce", "Quart"]}
+{"gold": "Hour", "accept": "Hour", "question": "How many minutes make up one sixty-minute unit of time called a what?", "distractors": ["Second", "Day", "Week", "Month"]}
+{"gold": "Week", "accept": "Week", "question": "Which unit of time is made of seven days?", "distractors": ["Month", "Hour", "Decade", "Minute"]}
+{"gold": "Decade", "accept": "Decade", "question": "Which word means a period of ten years?", "distractors": ["Century", "Month", "Week", "Hour"]}
+{"gold": "Century", "accept": "Century", "question": "Which word means a period of one hundred years?", "distractors": ["Decade", "Month", "Week", "Hour"]}
+{"gold": "Clock", "accept": "Clock", "question": "Which device on the wall shows the hour and minute with hands?", "distractors": ["Lamp", "Mirror", "Radio", "Phone"]}
+{"gold": "Mirror", "accept": "Mirror", "question": "Which glass object do you look into to see your own reflection?", "distractors": ["Window", "Lamp", "Clock", "Door"]}
+{"gold": "Key", "accept": "Key", "question": "Which small metal object do you put in a lock to open a door?", "distractors": ["Coin", "Nail", "Pin", "Ring"]}
+{"gold": "Candle", "accept": "Candle", "question": "Which wax object with a wick is lit to give light and burns down over time?", "distractors": ["Lamp", "Torch", "Match", "Bulb"]}
+{"gold": "Pencil", "accept": "Pencil", "question": "Which writing tool with a graphite core can be erased?", "distractors": ["Pen", "Chalk", "Brush", "Marker"]}
+{"gold": "12", "accept": "12", "question": "How many eggs are in a dozen, written in digits?", "distractors": ["10", "6", "8", "24"]}
+{"gold": "206", "accept": "206", "question": "How many bones are in the typical adult human body?", "distractors": ["100", "150", "300", "250"]}
+{"gold": "7", "accept": "7", "question": "How many days are there in one week, written as a digit?", "distractors": ["5", "6", "8", "10"]}
+{"gold": "52", "accept": "52", "question": "How many weeks are in a standard year?", "distractors": ["12", "24", "48", "365"]}
+{"gold": "64", "accept": "64", "question": "How many squares are on a standard chess board?", "distractors": ["32", "36", "100", "81"]}
+{"gold": "26", "accept": "26", "question": "How many letters are in the English alphabet?", "distractors": ["24", "25", "27", "30"]}
+{"gold": "Newton", "accept": "Newton", "question": "Which scientist is said to have formulated the law of gravity after seeing an apple fall?", "distractors": ["Einstein", "Galileo", "Bohr", "Curie"]}
+{"gold": "Darwin", "accept": "Darwin", "question": "Which naturalist wrote On the Origin of Species?", "distractors": ["Newton", "Mendel", "Freud", "Bohr"]}
+{"gold": "Napoleon", "accept": "Napoleon", "question": "Which French emperor was defeated at the Battle of Waterloo in 1815?", "distractors": ["Caesar", "Louis", "Nelson", "Hitler"]}
+{"gold": "Columbus", "accept": "Columbus", "question": "Which Italian explorer sailed across the Atlantic in 1492 under the Spanish crown?", "distractors": ["Cook", "Magellan", "Drake", "Raleigh"]}
+{"gold": "Picasso", "accept": "Picasso", "question": "Which Spanish painter co-founded Cubism and painted Guernica?", "distractors": ["Monet", "Goya", "Matisse", "Rembrandt"]}
+{"gold": "Blood", "accept": "Blood", "question": "What red fluid runs through your veins and arteries?", "distractors": ["Water", "Milk", "Sweat", "Oil"]}
+{"gold": "Hammer", "accept": "Hammer", "question": "Which tool do you use to drive a nail into wood?", "distractors": ["Saw", "Drill", "Wrench", "Spade"]}
+{"gold": "Umbrella", "accept": "Umbrella", "question": "Which handheld object do you open to stay dry in the rain?", "distractors": ["Hat", "Coat", "Glove", "Shirt"]}
+{"gold": "Latin", "accept": "Latin", "question": "Which ancient language of the Romans is the ancestor of French, Spanish and Italian?", "distractors": ["Greek", "Hebrew", "Sanskrit", "Norse"]}
+{"gold": "Twelve", "accept": "Twelve", "question": "How many months are there in one year, written as a word?", "distractors": ["Ten", "Eleven", "Nine", "Eight"]}
+{"gold": "Elephant", "accept": "Elephant", "question": "Which huge gray animal has a trunk and large tusks?", "distractors": ["Rhino", "Hippo", "Bear", "Camel"]}
+{"gold": "Dolphin", "accept": "Dolphin", "question": "Which intelligent sea mammal is known for clicking and leaping out of the water?", "distractors": ["Shark", "Whale", "Seal", "Eel"]}
+{"gold": "Shark", "accept": "Shark", "question": "Which large fish with sharp teeth is the star of the movie Jaws?", "distractors": ["Whale", "Dolphin", "Eel", "Seal"]}
+{"gold": "Owl", "accept": "Owl", "question": "Which nocturnal bird is known for hooting and big round eyes?", "distractors": ["Eagle", "Hawk", "Duck", "Crow"]}
+{"gold": "Camel", "accept": "Camel", "question": "Which desert animal stores fat in its humps?", "distractors": ["Horse", "Llama", "Goat", "Cow"]}
+{"gold": "Bat", "accept": "Bat", "question": "Which flying mammal sleeps hanging upside down in caves?", "distractors": ["Bird", "Moth", "Mouse", "Crow"]}
+{"gold": "Tiger", "accept": "Tiger", "question": "Which big orange cat has black stripes?", "distractors": ["Lion", "Bear", "Wolf", "Fox"]}
+{"gold": "Panda", "accept": "Panda", "question": "Which black and white bear eats mostly bamboo in China?", "distractors": ["Koala", "Lion", "Wolf", "Fox"]}
+{"gold": "Salmon", "accept": "Salmon", "question": "Which fish swims upstream to spawn and has pink flesh?", "distractors": ["Tuna", "Cod", "Eel", "Bass"]}
+{"gold": "Duck", "accept": "Duck", "question": "Which common waterbird with webbed feet says quack?", "distractors": ["Goose", "Swan", "Hen", "Crow"]}
+{"gold": "Cow", "accept": "Cow", "question": "Which farm animal gives us milk?", "distractors": ["Pig", "Hen", "Goat", "Horse"]}
+{"gold": "Sheep", "accept": "Sheep", "question": "Which farm animal gives us wool?", "distractors": ["Pig", "Cow", "Horse", "Duck"]}
+{"gold": "Egg", "accept": "Egg", "question": "What does a hen lay that is often eaten for breakfast?", "distractors": ["Milk", "Cheese", "Bread", "Rice"]}
+{"gold": "Butter", "accept": "Butter", "question": "What spread is made by churning cream?", "distractors": ["Cheese", "Honey", "Jam", "Oil"]}
+{"gold": "Pasta", "accept": "Pasta", "question": "Which Italian food comes in shapes like spaghetti and penne?", "distractors": ["Rice", "Bread", "Pizza", "Soup"]}
+{"gold": "Soup", "accept": "Soup", "question": "Which hot liquid food is often eaten with a spoon from a bowl?", "distractors": ["Salad", "Pizza", "Bread", "Cake"]}
+{"gold": "Coffee", "accept": "Coffee", "question": "Which dark drink made from roasted beans is popular for waking up in the morning?", "distractors": ["Tea", "Milk", "Juice", "Cocoa"]}
+{"gold": "Tea", "accept": "Tea", "question": "Which hot drink is made by steeping dried leaves in water and is popular in Britain?", "distractors": ["Coffee", "Milk", "Juice", "Cocoa"]}
+{"gold": "Wine", "accept": "Wine", "question": "Which alcoholic drink is made from fermented grapes?", "distractors": ["Beer", "Milk", "Juice", "Rum"]}
+{"gold": "Beer", "accept": "Beer", "question": "Which alcoholic drink made from fermented barley and hops is served in pints?", "distractors": ["Wine", "Milk", "Juice", "Rum"]}
+{"gold": "Sugar", "accept": "Sugar", "question": "Which sweet white crystals come from sugarcane or beets?", "distractors": ["Salt", "Flour", "Rice", "Honey"]}
+{"gold": "Salt", "accept": "Salt", "question": "Which white seasoning is made of sodium chloride and found in a shaker next to the pepper?", "distractors": ["Sugar", "Flour", "Rice", "Honey"]}
+{"gold": "Apple", "accept": "Apple", "question": "Which fruit is said to keep the doctor away if you eat one a day?", "distractors": ["Pear", "Plum", "Grape", "Lime"]}
+{"gold": "Grape", "accept": "Grape", "question": "Which small fruit grows in bunches on vines and is dried into raisins?", "distractors": ["Apple", "Plum", "Pear", "Lime"]}
+{"gold": "Potato", "accept": "Potato", "question": "Which starchy tuber is made into fries and chips?", "distractors": ["Carrot", "Onion", "Pea", "Bean"]}
+{"gold": "Onion", "accept": "Onion", "question": "Which layered vegetable makes people cry when they cut it?", "distractors": ["Carrot", "Potato", "Pea", "Bean"]}
+{"gold": "Corn", "accept": "Corn", "question": "Which yellow cereal crop grows on cobs and is popped into a movie snack?", "distractors": ["Rice", "Wheat", "Pea", "Bean"]}
+{"gold": "London", "accept": "London", "question": "What is the capital city of the United Kingdom?", "distractors": ["Paris", "Dublin", "Oxford", "Bristol"]}
+{"gold": "Berlin", "accept": "Berlin", "question": "What is the capital city of Germany?", "distractors": ["Munich", "Vienna", "Bonn", "Hamburg"]}
+{"gold": "Madrid", "accept": "Madrid", "question": "What is the capital city of Spain?", "distractors": ["Lisbon", "Seville", "Barcelona", "Rome"]}
+{"gold": "Rome", "accept": "Rome", "question": "What is the capital city of Italy?", "distractors": ["Milan", "Venice", "Naples", "Turin"]}
+{"gold": "Beijing", "accept": "Beijing", "question": "What is the capital city of China?", "distractors": ["Tokyo", "Shanghai", "Seoul", "Hanoi"]}
+{"gold": "Delhi", "accept": "Delhi", "question": "Which city is the capital of India, home to India Gate?", "distractors": ["Mumbai", "Dhaka", "Karachi", "Kolkata"]}
+{"gold": "Havana", "accept": "Havana", "question": "What is the capital city of Cuba?", "distractors": ["Lima", "Quito", "Panama", "Santiago"]}
+{"gold": "Oslo", "accept": "Oslo", "question": "What is the capital city of Norway?", "distractors": ["Stockholm", "Helsinki", "Copenhagen", "Reykjavik"]}
+{"gold": "Vienna", "accept": "Vienna", "question": "What is the capital city of Austria?", "distractors": ["Berlin", "Prague", "Zurich", "Budapest"]}
+{"gold": "Lisbon", "accept": "Lisbon", "question": "What is the capital city of Portugal?", "distractors": ["Madrid", "Porto", "Seville", "Rome"]}
+{"gold": "Warsaw", "accept": "Warsaw", "question": "What is the capital city of Poland?", "distractors": ["Prague", "Berlin", "Krakow", "Budapest"]}
+{"gold": "Nairobi", "accept": "Nairobi", "question": "What is the capital city of Kenya?", "distractors": ["Kampala", "Accra", "Dakar", "Cairo"]}
+{"gold": "Bangkok", "accept": "Bangkok", "question": "What is the capital city of Thailand?", "distractors": ["Hanoi", "Manila", "Jakarta", "Seoul"]}
+{"gold": "Seoul", "accept": "Seoul", "question": "What is the capital city of South Korea?", "distractors": ["Tokyo", "Beijing", "Busan", "Hanoi"]}
+{"gold": "Washington", "accept": "Washington", "question": "Which city is the capital of the United States?", "distractors": ["Boston", "Chicago", "Dallas", "Denver"]}
+{"gold": "Brazil", "accept": "Brazil", "question": "Which South American country is the largest by area and speaks Portuguese?", "distractors": ["Peru", "Chile", "Cuba", "Spain"]}
+{"gold": "Canada", "accept": "Canada", "question": "Which North American country is north of the United States and has maple leaf on its flag?", "distractors": ["Mexico", "Cuba", "Peru", "Chile"]}
+{"gold": "Egypt", "accept": "Egypt", "question": "Which African country is home to the pyramids of Giza?", "distractors": ["Kenya", "Ghana", "Libya", "Chad"]}
+{"gold": "Italy", "accept": "Italy", "question": "Which European country is shaped like a boot?", "distractors": ["Spain", "France", "Greece", "Poland"]}
+{"gold": "Japan", "accept": "Japan", "question": "Which island country in East Asia is known as the Land of the Rising Sun?", "distractors": ["China", "Korea", "Laos", "Nepal"]}
+{"gold": "Australia", "accept": "Australia", "question": "Which country is also a continent and home to kangaroos?", "distractors": ["Canada", "Brazil", "India", "Peru"]}
+{"gold": "Russia", "accept": "Russia", "question": "Which country is the largest in the world by land area?", "distractors": ["Canada", "China", "India", "Brazil"]}
+{"gold": "Danube", "accept": "Danube", "question": "Which European river flows through Vienna, Budapest and Belgrade?", "distractors": ["Rhine", "Seine", "Thames", "Volga"]}
+{"gold": "Thames", "accept": "Thames", "question": "Which river flows through London?", "distractors": ["Seine", "Rhine", "Danube", "Tiber"]}
+{"gold": "Seine", "accept": "Seine", "question": "Which river flows through Paris?", "distractors": ["Thames", "Rhine", "Danube", "Tiber"]}
+{"gold": "Mississippi", "accept": "Mississippi", "question": "Which long river flows south through the central United States into the Gulf of Mexico?", "distractors": ["Hudson", "Colorado", "Nile", "Ohio"]}
+{"gold": "Atlantic", "accept": "Atlantic", "question": "Which ocean lies between North America and Europe?", "distractors": ["Pacific", "Indian", "Arctic", "Southern"]}
+{"gold": "Hawaii", "accept": "Hawaii", "question": "Which US state is a chain of volcanic islands in the Pacific, with the city Honolulu?", "distractors": ["Alaska", "Texas", "Utah", "Ohio"]}
+{"gold": "California", "accept": "California", "question": "Which US state has Los Angeles and San Francisco?", "distractors": ["Texas", "Utah", "Ohio", "Maine"]}
+{"gold": "Texas", "accept": "Texas", "question": "Which large US state has the capital city Austin?", "distractors": ["Utah", "Ohio", "Maine", "Florida"]}
+{"gold": "Florida", "accept": "Florida", "question": "Which US state has Miami and Orlando, and is shaped like a peninsula?", "distractors": ["Texas", "Utah", "Ohio", "Maine"]}
+{"gold": "Moon", "accept": "Moon", "question": "What is the name of the natural satellite that orbits the Earth?", "distractors": ["Mars", "Sun", "Venus", "Comet"]}
+{"gold": "Sun", "accept": "Sun", "question": "Which star is at the center of our solar system?", "distractors": ["Moon", "Mars", "Venus", "Comet"]}
+{"gold": "Venus", "accept": "Venus", "question": "Which planet is the hottest in the solar system, with a thick cloud atmosphere?", "distractors": ["Mars", "Earth", "Mercury", "Saturn"]}
+{"gold": "Neptune", "accept": "Neptune", "question": "Which blue ice giant is the eighth planet from the Sun?", "distractors": ["Mars", "Venus", "Saturn", "Jupiter"]}
+{"gold": "Uranus", "accept": "Uranus", "question": "Which ice giant planet is tilted on its side and is seventh from the Sun?", "distractors": ["Mars", "Venus", "Saturn", "Jupiter"]}
+{"gold": "Pluto", "accept": "Pluto", "question": "Which dwarf planet was once the ninth planet in the solar system?", "distractors": ["Mars", "Venus", "Saturn", "Jupiter"]}
+{"gold": "Gravity", "accept": "Gravity", "question": "Which force pulls objects toward the center of the Earth?", "distractors": ["Magnet", "Light", "Heat", "Sound"]}
+{"gold": "Atom", "accept": "Atom", "question": "What is the smallest unit of a chemical element made of protons, neutrons and electrons?", "distractors": ["Cell", "Molecule", "Gene", "Quark"]}
+{"gold": "Cell", "accept": "Cell", "question": "What is the basic building block of all living things?", "distractors": ["Atom", "Gene", "Organ", "Bone"]}
+{"gold": "Silver", "accept": "Silver", "question": "Which shiny metal has the chemical symbol Ag?", "distractors": ["Gold", "Iron", "Lead", "Zinc"]}
+{"gold": "Copper", "accept": "Copper", "question": "Which reddish metal with symbol Cu is used in electrical wires?", "distractors": ["Gold", "Iron", "Lead", "Zinc"]}
+{"gold": "Diamond", "accept": "Diamond", "question": "Which very hard gemstone is made of carbon?", "distractors": ["Ruby", "Pearl", "Opal", "Quartz"]}
+{"gold": "Steam", "accept": "Steam", "question": "What do we call water in its gas state?", "distractors": ["Ice", "Rain", "Snow", "Fog"]}
+{"gold": "Ice", "accept": "Ice", "question": "What do we call water in its solid state?", "distractors": ["Steam", "Rain", "Fog", "Dew"]}
+{"gold": "Thunder", "accept": "Thunder", "question": "Which loud noise follows a flash of lightning?", "distractors": ["Rain", "Wind", "Hail", "Snow"]}
+{"gold": "Hurricane", "accept": "Hurricane", "question": "Which powerful tropical storm with a spinning eye forms over warm Atlantic water?", "distractors": ["Blizzard", "Drought", "Flood", "Fog"]}
+{"gold": "Washington", "accept": "Washington", "question": "Who was the first president of the United States, after whom the capital city is named?", "distractors": ["Adams", "Jefferson", "Lincoln", "Grant"]}
+{"gold": "Cleopatra", "accept": "Cleopatra", "question": "Which famous queen of ancient Egypt allied with Julius Caesar and Mark Antony?", "distractors": ["Helen", "Athena", "Hera", "Isis"]}
+{"gold": "Edison", "accept": "Edison", "question": "Which American inventor is credited with the practical light bulb and the phonograph?", "distractors": ["Tesla", "Bell", "Ford", "Morse"]}
+{"gold": "Galileo", "accept": "Galileo", "question": "Which Italian astronomer used a telescope to discover the moons of Jupiter?", "distractors": ["Newton", "Kepler", "Darwin", "Euclid"]}
+{"gold": "Freud", "accept": "Freud", "question": "Which Austrian founder of psychoanalysis wrote about the unconscious mind?", "distractors": ["Jung", "Pavlov", "Darwin", "Marx"]}
+{"gold": "Marx", "accept": "Marx", "question": "Which German philosopher wrote Das Kapital with Engels?", "distractors": ["Freud", "Hegel", "Kant", "Lenin"]}
+{"gold": "Orwell", "accept": "Orwell", "question": "Which author wrote the novels Animal Farm and Nineteen Eighty-Four?", "distractors": ["Huxley", "Dickens", "Austen", "Kafka"]}
+{"gold": "Tolkien", "accept": "Tolkien", "question": "Which author wrote The Hobbit and The Lord of the Rings?", "distractors": ["Lewis", "Orwell", "Dickens", "Martin"]}
+{"gold": "Plato", "accept": "Plato", "question": "Which Greek philosopher was a student of Socrates and the teacher of Aristotle?", "distractors": ["Homer", "Zeno", "Euclid", "Pliny"]}
+{"gold": "Hamlet", "accept": "Hamlet", "question": "Which Danish prince is the title character of a famous Shakespeare tragedy about a ghost?", "distractors": ["Othello", "Romeo", "Lear", "Brutus"]}
+{"gold": "Hockey", "accept": "Hockey", "question": "Which sport is played on ice with sticks and a puck?", "distractors": ["Soccer", "Tennis", "Rugby", "Cricket"]}
+{"gold": "Cricket", "accept": "Cricket", "question": "Which bat and ball sport has wickets and is hugely popular in India and England?", "distractors": ["Soccer", "Hockey", "Tennis", "Golf"]}
+{"gold": "Rugby", "accept": "Rugby", "question": "Which sport has scrums, tries and an oval ball and is popular in New Zealand?", "distractors": ["Soccer", "Hockey", "Tennis", "Golf"]}
+{"gold": "Poker", "accept": "Poker", "question": "Which card game involves betting, bluffing and hands like a flush or a straight?", "distractors": ["Bingo", "Chess", "Bridge", "Dice"]}
+{"gold": "Bridge", "accept": "Bridge", "question": "Which structure carries a road or railway over a river?", "distractors": ["Tunnel", "Tower", "Dam", "Wall"]}
+{"gold": "Castle", "accept": "Castle", "question": "Which fortified medieval building was home to a king or lord and had a moat?", "distractors": ["Temple", "Church", "Palace", "Barn"]}
+{"gold": "Church", "accept": "Church", "question": "Which Christian building of worship has a steeple and a bell?", "distractors": ["Mosque", "Temple", "Castle", "School"]}
+{"gold": "Library", "accept": "Library", "question": "Which public building is full of books that you can borrow?", "distractors": ["Museum", "Bank", "School", "Market"]}
+{"gold": "Hospital", "accept": "Hospital", "question": "Which building do doctors and nurses work in to treat sick patients?", "distractors": ["School", "Bank", "Hotel", "Market"]}
+{"gold": "Airport", "accept": "Airport", "question": "Which place do planes take off from and land at?", "distractors": ["Harbor", "Station", "Garage", "Stadium"]}
+{"gold": "Train", "accept": "Train", "question": "Which vehicle runs on rails and stops at stations?", "distractors": ["Bus", "Taxi", "Boat", "Plane"]}
+{"gold": "Ship", "accept": "Ship", "question": "Which large vessel carries passengers or cargo across the sea?", "distractors": ["Train", "Bus", "Plane", "Truck"]}
+{"gold": "Spanish", "accept": "Spanish", "question": "Which language is spoken in Colombia, Chile and Argentina?", "distractors": ["French", "Dutch", "German", "Italian"]}
+{"gold": "French", "accept": "French", "question": "Which language is spoken in Paris, Quebec and Senegal?", "distractors": ["Spanish", "Dutch", "German", "Italian"]}
+{"gold": "German", "accept": "German", "question": "Which language is spoken in Vienna, Berlin and Zurich?", "distractors": ["Spanish", "Dutch", "French", "Italian"]}
+{"gold": "Japanese", "accept": "Japanese", "question": "Which language uses the kanji, hiragana and katakana writing systems?", "distractors": ["Chinese", "Korean", "Thai", "Hindi"]}
+{"gold": "Dictionary", "accept": "Dictionary", "question": "Which book lists words in alphabetical order with their meanings?", "distractors": ["Atlas", "Novel", "Poem", "Almanac"]}
+{"gold": "Atlas", "accept": "Atlas", "question": "Which book of maps shows the countries and oceans of the world?", "distractors": ["Novel", "Poem", "Dictionary", "Menu"]}
+{"gold": "Piano", "accept": "Piano", "question": "Which large keyboard instrument has hammers that strike strings when you press the keys?", "distractors": ["Organ", "Harp", "Flute", "Drum"]}
+{"gold": "Dozen", "accept": "Dozen", "question": "What word means a group of twelve things, like eggs?", "distractors": ["Pair", "Score", "Gross", "Trio"]}
+{"gold": "Pair", "accept": "Pair", "question": "What word means a set of two matching things, like shoes?", "distractors": ["Dozen", "Score", "Trio", "Half"]}
+{"gold": "Triangle", "accept": "Triangle", "question": "Which shape has three sides and three angles?", "distractors": ["Square", "Circle", "Oval", "Cube"]}
+{"gold": "Circle", "accept": "Circle", "question": "Which round shape has no corners and a constant distance from its center?", "distractors": ["Square", "Triangle", "Cube", "Cone"]}
+{"gold": "Square", "accept": "Square", "question": "Which four-sided shape has four equal sides and four right angles?", "distractors": ["Circle", "Triangle", "Oval", "Cone"]}
+{"gold": "Zero", "accept": "Zero", "question": "What number do you get when you subtract any number from itself?", "distractors": ["One", "Two", "Ten", "Five"]}
+{"gold": "Hundred", "accept": "Hundred", "question": "How many years are in a century, written as a word?", "distractors": ["Ten", "Twenty", "Thousand", "Million"]}
+{"gold": "360", "accept": "360", "question": "How many degrees are there in a full circle?", "distractors": ["90", "180", "270", "100"]}
+{"gold": "100", "accept": "100", "question": "How many centimeters are there in a meter?", "distractors": ["10", "12", "60", "50"]}
+{"gold": "60", "accept": "60", "question": "How many seconds are there in one minute?", "distractors": ["24", "30", "100", "12"]}
+{"gold": "24", "accept": "24", "question": "How many hours are there in a day?", "distractors": ["12", "60", "7", "30"]}
+{"gold": "365", "accept": "365", "question": "How many days are there in a common year?", "distractors": ["360", "300", "366", "400"]}
+{"gold": "50", "accept": "50", "question": "How many states are in the United States?", "distractors": ["13", "48", "52", "100"]}
+{"gold": "9", "accept": "9", "question": "What is the square root of 81, written in digits?", "distractors": ["3", "8", "7", "6"]}
+{"gold": "Monday", "accept": "Monday", "question": "Which day of the week comes right after Sunday?", "distractors": ["Friday", "Saturday", "Thursday", "Tuesday"]}
+{"gold": "Friday", "accept": "Friday", "question": "Which day of the week comes right before Saturday?", "distractors": ["Monday", "Sunday", "Thursday", "Tuesday"]}
+{"gold": "January", "accept": "January", "question": "Which month begins the calendar year?", "distractors": ["March", "June", "July", "August"]}
+{"gold": "December", "accept": "December", "question": "Which month ends the calendar year and includes Christmas?", "distractors": ["March", "June", "July", "August"]}
+{"gold": "Winter", "accept": "Winter", "question": "Which season is the coldest, with snow and short days?", "distractors": ["Summer", "Spring", "Autumn", "Fall"]}
+{"gold": "Summer", "accept": "Summer", "question": "Which season is the hottest, with long days and school holidays?", "distractors": ["Winter", "Spring", "Autumn", "Fall"]}
+{"gold": "Dollar", "accept": "Dollar", "question": "What is the currency of the United States?", "distractors": ["Euro", "Pound", "Yen", "Peso"]}
+{"gold": "Euro", "accept": "Euro", "question": "What is the common currency of much of the European Union?", "distractors": ["Dollar", "Pound", "Yen", "Peso"]}
+{"gold": "Yen", "accept": "Yen", "question": "What is the currency of Japan?", "distractors": ["Dollar", "Euro", "Won", "Peso"]}
+{"gold": "Pound", "accept": "Pound", "question": "What is the currency of the United Kingdom?", "distractors": ["Dollar", "Euro", "Yen", "Peso"]}
+{"gold": "Rupee", "accept": "Rupee", "question": "What is the currency of India?", "distractors": ["Dollar", "Euro", "Yen", "Peso"]}
+{"gold": "Lamp", "accept": "Lamp", "question": "Which household object gives light when you switch it on and sits on a desk?", "distractors": ["Fan", "Clock", "Radio", "Phone"]}
+{"gold": "Chair", "accept": "Chair", "question": "Which piece of furniture has a seat, four legs and a back?", "distractors": ["Table", "Desk", "Bed", "Sofa"]}
+{"gold": "Bed", "accept": "Bed", "question": "Which piece of furniture do you sleep on at night?", "distractors": ["Chair", "Table", "Desk", "Sofa"]}
+{"gold": "Door", "accept": "Door", "question": "Which part of a room do you open to walk in or out?", "distractors": ["Floor", "Wall", "Roof", "Window"]}
+{"gold": "Roof", "accept": "Roof", "question": "Which top part of a house keeps the rain out?", "distractors": ["Floor", "Wall", "Door", "Window"]}
+{"gold": "Bell", "accept": "Bell", "question": "Which metal object rings when struck, as in a church tower or a school?", "distractors": ["Drum", "Gong", "Horn", "Whistle"]}
+{"gold": "Whistle", "accept": "Whistle", "question": "Which small instrument do referees blow to stop play?", "distractors": ["Drum", "Gong", "Horn", "Bell"]}
+{"gold": "Pilot", "accept": "Pilot", "question": "Which professional flies an airplane?", "distractors": ["Doctor", "Nurse", "Vet", "Chef"]}
+{"gold": "Chef", "accept": "Chef", "question": "Which professional cooks meals in a restaurant kitchen?", "distractors": ["Doctor", "Nurse", "Vet", "Pilot"]}
+{"gold": "Teacher", "accept": "Teacher", "question": "Which professional works in a school and gives lessons to students?", "distractors": ["Doctor", "Nurse", "Vet", "Pilot"]}
+{"gold": "Judge", "accept": "Judge", "question": "Which court official presides over a trial and decides sentences?", "distractors": ["Doctor", "Nurse", "Vet", "Pilot"]}

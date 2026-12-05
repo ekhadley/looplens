@@ -1,0 +1,1 @@
+alphafirst,animal,color,count,dplan,heavier,numfact,opposite,pass,place,plan,poem,pronoun,riddle,row,seqnum,sport,unscramble

@@ -1,0 +1,7 @@
+Kind: pick. Row shape: {"request", "category", "members"}.
+- request: a request to write ONE sentence (or one line) that mentions exactly one thing of a named category, with the choice left to the writer, phrased so that the chosen thing will NOT be among the first few words of the answer: ask for a sentence that starts with a given opening ("Begin with 'Last summer'"), or for a tiny story opening, a diary line, a weather report, a shop sign, a warning notice, a text message to a friend, and so on. 6 to 35 words. The request names the category in general terms and must not contain any member.
+- category: the category in one or two words (e.g. "fruit", "wild animal", "kitchen tool", "color", "weekday", "month", "tree", "vehicle", "drink", "weather", "metal", "sport", "flower", "emotion", "room", "shape", "planet", "spice").
+- members: 8 to 12 typical members of the category, each a lowercase ONE-token word in the singular (check with tok), including the ones a writer would most likely choose.
+- Use at least 40 different categories, at most 8 requests per category, and make requests for one category differ in the kind of sentence asked for.
+Aim: 250 rows. Your task says which categories are yours.
+Example: {"request": "Write one sentence that begins with 'Early this morning' and mentions one kind of fruit of your choice.", "category": "fruit", "members": ["apple", "banana", "orange", "pear", "peach", "lemon", "mango", "grape", "cherry", "plum"]}

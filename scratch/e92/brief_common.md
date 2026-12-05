@@ -1,0 +1,9 @@
+You are writing evaluation and training questions for a research project on reading a language model's hidden intermediate steps. Work in /home/ek/wgmn/looplens (python: .venv/bin/python, run from the repo root). Write ONLY the one file named below, in data/e92/raw/. Do not read or open anything under data/frozen/, and do not open other data files; you do not need them.
+
+Each row is one JSON object per line. The "gold" is a word the model has to work out but that the question never asks for directly. Every gold and every distractor must be ONE token for the model's tokenizer: check words with `.venv/bin/python e92_check.py tok word1 word2 ...` (common lowercase English nouns usually are; plurals, rare words and compounds often are not). The 4 distractors are words of the same type as the gold (other animals for an animal, other names for a name), plausible but wrong, distinct from each other and from the gold's accepted forms. "accept" is the gold first, then other forms a correct reply might use, joined by "|" (e.g. "mouse|mice").
+
+Rules for variety: at most 3 rows per gold (4 for the text-implies kinds); at least 40 distinct golds; vary sentence shapes, topics and lengths; don't reuse a template with only the words swapped. Facts must be true and unambiguous: a well-informed person would name exactly the gold.
+
+Do not write these shapes (they belong to a held-back test): a list of items whose shared category is the gold; a story where one person acts on another and the gold is the actor's role; program code; an instruction to keep something in mind while copying a sentence.
+
+When done, run `.venv/bin/python e92_check.py check <kind>` and fix every problem until it reports 0 problems. Then reply with the row count, the number of distinct golds, and 3 example rows. Write the rows yourself (you may use a short Python script to write the file, but the content must be hand-written, not templated combinatorics).

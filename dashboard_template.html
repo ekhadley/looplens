@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>looplens results</title>
+<style>
+:root { color-scheme: dark; --page: #0d0d0d; --box: #1a1a19; --line: rgba(255,255,255,0.10); --ink: #f0efec; --ink2: #a3a29c; --grid: #2b2b29; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1800px; margin: 0 auto; padding: 16px; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin: 0 0 10px; }
+h1 { font-size: 18px; font-weight: 600; margin: 0; }
+.sub { color: var(--ink2); font-size: 12.5px; }
+.filters { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 0 0 12px; font-size: 13px; color: var(--ink2); }
+.filters label { display: flex; gap: 6px; align-items: center; }
+select { font: inherit; color: var(--ink); background: var(--box); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+.card { background: var(--box); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 8px; overflow-x: auto; margin-bottom: 12px; }
+.card h2 { font-size: 14px; font-weight: 600; margin: 0 0 2px; }
+.note { color: var(--ink2); font-size: 12px; margin: 0 0 6px; }
+svg { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 11.5px; display: block; }
+svg .hit:hover rect.bar, svg .hit:focus rect.bar { filter: brightness(1.2); }
+svg .hit:focus { outline: none; }
+table { border-collapse: collapse; font-size: 12.5px; width: 100%; }
+th, td { text-align: right; padding: 4px 7px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; white-space: nowrap; }
+th { color: var(--ink2); font-weight: 500; }
+th:first-child, td:first-child { text-align: left; }
+svg text.copy { cursor: pointer; }
+svg text.copy:hover { fill: var(--ink); text-decoration: underline; }
+td i { display: inline-block; width: 9px; height: 9px; margin-right: 7px; }
+td .n { color: var(--ink2); }
+#tip { position: fixed; pointer-events: none; background: #232321; border: 1px solid var(--line); border-left: 3px solid var(--ink2); border-radius: 6px; padding: 7px 10px; font-size: 12px; display: none; max-width: 340px; box-shadow: 0 4px 14px rgba(0,0,0,0.5); }
+#tip b { display: block; font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
+#tip .h { color: var(--ink); font-weight: 600; margin: 2px 0 0; }
+#tip dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 5px 0 0; padding-top: 5px; border-top: 1px solid var(--line); }
+#tip dt { color: var(--ink2); }
+#tip dd { margin: 0; color: var(--ink); font-variant-numeric: tabular-nums; }
+#tip .good { color: #5cc97a; } #tip .bad { color: #ef6a5e; }
+</style>
+</head>
+<body>
+<main>
+    <header><h1>looplens results</h1><span class="sub">Local test set. The table's judge column says how each run was scored: gpt-6-luna is the leaderboard's judge, luna-table a free lookup of the pairs luna has named. A row holds a label's dev run and, when there is one, its holdout run (a judge column of A / B gives dev's judge, then holdout's); the split filter picks which questions count, and a row with no run on the split shows no questions. Error bars: 95% intervals. Built by dashboard.py from runs/*/meta.json.</span></header>
+    <div class="filters">
+        <label>split <select id="tier"><option value="dev">dev</option><option value="holdout">holdout</option><option value="all">all</option></select></label>
+        <label>source <select id="source"><option value="all">all</option><option value="wsb">workspace-bench</option><option value="new">new</option><option value="fresh">fresh two-hop</option></select></label>
+        <label>two-hop shortcut flags <select id="shortcut"><option value="include">include</option><option value="exclude">exclude</option></select></label>
+    </div>
+    <div class="card"><h2>Headline score on dev and on holdout</h2><p class="note">The mean of readout (entity and processing weighted 58/42), standing in for leaderboard dataset B, and two-hop from workspace-bench and the fresh set, standing in for C (E12). multihop-new, typo and multilingual are shown below but not counted. This card shows both splits whatever the split filter says; the source and shortcut filters apply. Bootstrap 95% intervals. Dashed line: the starter on the leaderboard, mean of B and C (0.663). Within each lens, rows are sorted by headline on the split filter's questions.</p><svg id="top"></svg></div>
+    <div class="card"><h2>Pass rate by stratum</h2><p class="note">Entity: athlete, landmark, musician. Processing: arithmetic, day, month. Wilson intervals. Hover a bar for its count.</p><svg id="strata"></svg></div>
+    <div class="card"><h2>All numbers</h2><table id="table"></table></div>
+</main>
+<div id="tip"></div>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const KIND = {logit: "#3987e5", jlens: "#d95926", tuned: "#199e70", sup: "#c98500"};  // one hue per kind of lens, the label's first word (CLAUDE.md, "Naming fitted lenses"). Add a hue here for a new kind.
+const INK = "#f0efec", INK2 = "#a3a29c", GRID = "#2b2b29", BOX = "#1a1a19";
+const lens = r => r.label.split("/")[0];  // a run's label is <lens>/<visits>@<position>
+const lenses = [...new Set(D.runs.map(lens))];
+const kind = r => { const k = r.label.split(/[-./]/)[0]; if (!(k in KIND)) throw new Error(`no color for lens kind "${k}" (run ${r.run}): add it to KIND`); return k; };
+const color = Object.fromEntries(D.runs.map(r => [r.run, KIND[kind(r)]]));  // a run's color: its kind's hue
+const label = r => r.label;
+
+for (const id of ["tier", "source", "shortcut"]) $(id).onchange = render;
+
+function inScope(q, tier = $("tier").value) {
+    const source = $("source").value;
+    if (tier !== "all" && q.split !== tier) return false;
+    if (source !== "all" && q.source !== source) return false;
+    return !($("shortcut").value === "exclude" && q.shortcut);
+}
+const scoped = (run, tier) => Object.keys(run.pass).filter(i => inScope(D.questions[i], tier));
+function byStratum(run, ids) { const out = {}; for (const i of ids) (out[D.questions[i].stratum] ??= []).push(run.pass[i]); return out; }
+const mean = v => v.reduce((a, b) => a + b, 0) / v.length;
+function headline(groups) {  // weighted mean over the headline strata present; null if none are
+    let total = 0, weight = 0;
+    for (const [s, w] of Object.entries(D.weights)) if (groups[s]?.length) { total += w * mean(groups[s]); weight += w; }
+    return weight ? total / weight : null;
+}
+function rng(seed) { return () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function bootstrap(groups, n = 1000) {  // 95% interval of headline(groups), resampling within each stratum
+    const rand = rng(7), stats = [];
+    for (let b = 0; b < n; b++) {
+        const re = {};
+        for (const [s, v] of Object.entries(groups)) re[s] = Array.from(v, () => v[Math.floor(rand() * v.length)]);
+        stats.push(headline(re));
+    }
+    stats.sort((x, y) => x - y);
+    return [stats[Math.floor(0.025 * n)], stats[Math.floor(0.975 * n)]];
+}
+function wilson(k, n, z = 1.96) { const p = k / n, den = 1 + z * z / n, c = (p + z * z / (2 * n)) / den, h = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den; return [c - h, c + h]; }
+
+const tip = $("tip");
+// lines: strings, shown as headings, and [key, value, class] rows, shown as a two-column list; class "good" or "bad" colors the value
+function showTip(x, y, value, lines, color = INK) {
+    const node = (tag, text, cls) => { const n = document.createElement(tag); n.textContent = text; if (cls) n.className = cls; return n; };
+    const b = node("b", value), dl = document.createElement("dl"); b.style.color = color; tip.style.borderLeftColor = color;
+    for (const [k, v, cls] of lines.filter(l => typeof l !== "string")) dl.append(node("dt", k), node("dd", v, cls));
+    tip.replaceChildren(b, ...lines.filter(l => typeof l === "string").map(l => node("div", l, "h")), ...(dl.children.length ? [dl] : []));
+    tip.style.display = "block"; tip.style.left = Math.min(x + 14, innerWidth - 350) + "px"; tip.style.top = (y + 14) + "px";
+}
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, text) { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); if (text !== undefined) n.textContent = text; return n; }
+function copy(text, e) {  // a click on a lens or run label copies its full name
+    navigator.clipboard.writeText(text).then(() => showTip(e.clientX, e.clientY, "copied", [text]), err => showTip(e.clientX, e.clientY, "copy failed", [String(err)]));
+    setTimeout(() => tip.style.display = "none", 1200);
+}
+
+// Horizontal bars, one row per run, grouped by lens, with the run labels on the left and several panels side by side sharing the rows.
+// rows: [{group, label, copy}], where group is the group heading and copy the text a click on the row's label copies; panels: [{title, xmin, xmax, ticks, fmt, dashed, bars: [{color, value, lo, hi, text, tip}], one bar per row}]
+function hbars(svg, rows, panels, {w, rh = 20, gap = 8, mt = 26, pg = 26}) {
+    svg.replaceChildren(); svg.setAttribute("width", w);
+    const ys = [], heads = [];
+    let yy = mt;
+    rows.forEach((r, i) => { if (i === 0 || r.group !== rows[i - 1].group) { yy += i ? gap : 0; heads.push([r.group, yy]); } ys.push(yy); yy += rh; });
+    const h = yy + 24; svg.setAttribute("height", h); svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    const groupLabels = heads.map(([m, y0]) => el("text", {x: 0, y: y0 + rh / 2 + 4, fill: INK, "font-weight": 600, class: "copy"}, m));
+    groupLabels.forEach((t, i) => t.addEventListener("click", e => copy(heads[i][0], e)));
+    svg.append(...groupLabels);
+    const gw = Math.max(...groupLabels.map(t => t.getBBox().width)) + 14;  // the lens names take the first label column, the run labels the second
+    const runLabels = rows.map((r, i) => el("text", {x: gw, y: ys[i] + rh / 2 + 4, fill: INK2, class: "copy"}, r.label));
+    runLabels.forEach((t, i) => t.addEventListener("click", e => copy(rows[i].copy, e)));
+    svg.append(...runLabels);
+    const lw = gw + Math.max(...runLabels.map(t => t.getBBox().width)) + 18, pw = (w - lw - pg * (panels.length - 1)) / panels.length;
+    panels.forEach((p, k) => {
+        const x0 = lw + k * (pw + pg), x = v => x0 + pw * (v - p.xmin) / (p.xmax - p.xmin);
+        svg.append(el("text", {x: x0, y: 14, fill: INK, "font-weight": 600}, p.title));
+        for (let i = 0; i <= p.ticks; i++) {
+            const v = p.xmin + (p.xmax - p.xmin) * i / p.ticks;
+            svg.append(el("line", {x1: x(v), x2: x(v), y1: mt, y2: yy, stroke: GRID}), el("text", {x: x(v), y: yy + 15, "text-anchor": i === 0 ? "start" : i === p.ticks ? "end" : "middle", fill: INK2}, p.fmt(v)));
+        }
+        svg.append(el("line", {x1: x(Math.max(0, p.xmin)), x2: x(Math.max(0, p.xmin)), y1: mt, y2: yy, stroke: INK2}));
+        if (p.dashed !== undefined) svg.append(el("line", {x1: x(p.dashed), x2: x(p.dashed), y1: mt, y2: yy, stroke: INK2, "stroke-width": 1.5, "stroke-dasharray": "6 4"}));
+        p.bars.forEach((b, i) => {
+            const y0 = ys[i], cy = y0 + rh / 2;
+            if (b.value === null) { svg.append(el("text", {x: x(Math.max(0, p.xmin)) + 6, y: cy + 4, fill: INK2}, b.text)); return; }
+            const hit = el("g", {class: "hit", tabindex: 0});
+            hit.append(el("rect", {x: x0, y: y0, width: pw, height: rh, fill: "transparent"}),
+                el("rect", {class: "bar", x: Math.min(x(0), x(b.value)), y: y0 + 3, width: Math.abs(x(b.value) - x(0)), height: rh - 6, fill: b.color}));
+            if (b.lo !== undefined) for (const [x1, x2, y1, y2] of [[x(b.lo), x(b.hi), cy, cy], [x(b.lo), x(b.lo), cy - 4, cy + 4], [x(b.hi), x(b.hi), cy - 4, cy + 4]])
+                hit.append(el("line", {x1, x2, y1, y2, stroke: INK, "stroke-width": 1.2}));
+            const pos = b.value >= 0, end = pos ? x(b.hi ?? b.value) + 5 : x(b.lo ?? b.value) - 5, fits = pos ? end + 30 < x0 + pw : end - 30 > x0;
+            const t = fits ? el("text", {x: end, y: cy + 4, "text-anchor": pos ? "start" : "end", fill: INK}, b.text)
+                : el("text", {x: pos ? x(b.lo ?? b.value) - 4 : x(b.hi ?? b.value) + 4, y: cy + 4, "text-anchor": pos ? "end" : "start", fill: "#0d0d0d", "font-weight": 600}, b.text);
+            hit.append(t);
+            hit.addEventListener("pointermove", e => showTip(e.clientX, e.clientY, b.text, b.tip, b.color));
+            hit.addEventListener("pointerleave", () => tip.style.display = "none");
+            hit.addEventListener("focus", () => { const r = hit.getBoundingClientRect(); showTip(r.right, r.top, b.text, b.tip, b.color); });
+            hit.addEventListener("blur", () => tip.style.display = "none");
+            svg.append(hit);
+            if (fits) { const bb = t.getBBox(); t.before(el("rect", {x: bb.x - 2, y: bb.y, width: bb.width + 4, height: bb.height, fill: BOX})); }  // a box-colored backing so gridlines never run through a value label
+        });
+    });
+}
+
+function render() {
+    const score = (r, split) => headline(byStratum(r, scoped(r, split))) ?? -Infinity;
+    const order = lenses.flatMap(m => D.runs.filter(r => lens(r) === m).sort((a, b) => (score(b, $("tier").value) - score(a, $("tier").value)) || (score(b, "dev") - score(a, "dev"))));  // grouped by lens; within a lens by headline on the filtered questions of the chosen split, runs with none there last by dev headline
+    const S = order.map(r => { const ids = scoped(r), groups = byStratum(r, ids); return {r, ids, groups, h: headline(groups)}; });
+    const W = $("top").parentElement.clientWidth - 28, rows = S.map(({r}) => ({group: lens(r), label: r.label.slice(lens(r).length + 1), copy: r.label}));
+
+    const heads = split => S.map(({r}) => {
+        const ids = scoped(r, split), groups = byStratum(r, ids), h = headline(groups), ci = h === null ? null : bootstrap(groups);
+        return {color: color[r.run], value: h, lo: ci?.[0], hi: ci?.[1], text: h === null ? "no questions" : h.toFixed(3),
+            tip: [label(r), ...(ci ? [["95% interval", `${ci[0].toFixed(3)} – ${ci[1].toFixed(3)}`]] : []), ["questions", String(ids.length)], ["visits", r.visits.join(", ")], ["position", typeof r.pos === "object" ? "last '?'" : String(r.pos)], ["judge", r.judge], ["run", r.run], ["date", r.date]]};
+    });
+    hbars($("top"), rows, ["dev", "holdout"].map(split => ({title: `${split} headline pass rate`, xmin: 0, xmax: 1, ticks: 5, fmt: v => +v.toFixed(2), dashed: D.reference.headline, bars: heads(split)})), {w: W});
+
+    hbars($("strata"), rows, D.strata.map(s => ({title: `${s}  n=${Math.max(0, ...S.map(({groups}) => groups[s]?.length ?? 0))}`, xmin: 0, xmax: 1, ticks: 2, fmt: v => +v.toFixed(1),
+        bars: S.map(({r, groups}) => {
+            const v = groups[s];
+            if (!v?.length) return {value: null, text: "-"};
+            const p = v.reduce((a, b) => a + b, 0), [lo, hi] = wilson(p, v.length);
+            return {color: color[r.run], value: p / v.length, lo, hi, text: (p / v.length).toFixed(2), tip: [label(r), ["stratum", s], ["pass", `${p} of ${v.length}`], ["Wilson 95% interval", `${lo.toFixed(3)} – ${hi.toFixed(3)}`]]};
+        })})), {w: W});
+
+    const head = ["run", "headline", ...D.strata, "questions", "judge"];
+    const tr = cells => { const row = document.createElement("tr"); row.append(...cells); return row; };
+    const cell = (tag, content) => { const c = document.createElement(tag); c.append(...content); return c; };
+    $("table").replaceChildren(tr(head.map(h => cell("th", [h]))), ...S.map(({r, ids, groups, h}) => {
+        const sw = document.createElement("i"); sw.style.background = color[r.run];
+        return tr([cell("td", [sw, r.label]), cell("td", [h === null ? "" : h.toFixed(3)]),
+            ...D.strata.map(s => { const v = groups[s]; if (!v?.length) return cell("td", ["-"]); const p = v.reduce((a, b) => a + b, 0), n = document.createElement("span"); n.className = "n"; n.textContent = ` ${p}/${v.length}`; return cell("td", [(p / v.length).toFixed(3), n]); }),
+            cell("td", [String(ids.length)]), cell("td", [r.judge])]);
+    }));
+}
+render();
+addEventListener("resize", render);
+</script>
+</body>
+</html>

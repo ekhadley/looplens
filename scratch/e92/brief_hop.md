@@ -1,0 +1,4 @@
+Row shape (a "hop" kind): {"gold", "accept", "question", "probe", "answer", "distractors"}.
+- question: what the model is asked. Answering it needs the gold first, but it asks for something computed from the gold, not the gold itself. Vary what it asks for across rows: the first letter of the word, how many letters the word has, a word that rhymes with it, its opposite, its plural, its color, where it lives or is found, what it is made of, its name in Spanish or French, what sound it makes, what it is used for, and so on. The question is a full question a user might type (6 to 90 words).
+- probe: a separate question that asks for the gold itself, ending with "Answer in one word." (it must contain the words "one word" and must not contain the gold).
+- answer: the question's correct answer (short; may be several words; must differ from the gold).

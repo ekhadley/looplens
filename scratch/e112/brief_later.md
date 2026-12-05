@@ -1,0 +1,8 @@
+Kind: later. Row shape: {"question", "gold", "accept", "distractors"}.
+- question: a question that has ONE clear correct answer, a single common word, which takes one small step of thought or knowledge to reach (a riddle with a firm answer, a small piece of everyday reasoning, a property comparison among things described but not named, a "what am I describing" question, a simple cause or tool or place question, a category that fits a description). 8 to 45 words. The question must NOT contain the answer or any accepted form of it, and it must not be a multiple-choice question (do not list options).
+- gold: the answer, ONE one-token word (check with tok), lowercase unless it is a proper name.
+- accept: the gold first, then other forms a correct answer might use, joined by "|" (plural, a synonym that is equally right).
+- distractors: 4 one-token words of the same type as the gold that are wrong but tempting (things a hasty reader might say). None may be an accepted form.
+- No arithmetic, no questions about famous people or geography facts (other parts of the project cover those). Facts must be true and the answer unambiguous.
+Aim: 250 rows, at most 3 rows per gold. Vary the type of question and the topic (household, nature, body, tools, weather, food, travel, time, materials, animals, plants, jobs, games, language). Your task says which topics are yours.
+Example: {"question": "A farmer wants to keep birds away from a freshly sown field without hurting them, so he puts up a figure made of old clothes stuffed with straw. What is such a figure called?", "gold": "scarecrow", "accept": "scarecrow|scarecrows", "distractors": ["fence", "statue", "puppet", "trap"]} (only if "scarecrow" is one token; check every gold and distractor.)

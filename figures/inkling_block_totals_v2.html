@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkling 2 Mini: what each block reads, pass by pass</title>
+<style>
+    body { background: #0e1014; color: #d7dce5; font: 16px/1.5 system-ui, sans-serif; margin: 0; }
+    main { max-width: 1240px; margin: 0 auto; padding: 24px 20px 60px; }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    h2 { font-size: 19px; margin: 36px 0 6px; }
+    p, li { color: #b9c0cc; max-width: 900px; }
+    .dim { color: #7f8898; font-size: 14px; }
+    svg { width: 100%; height: auto; display: block; }
+    svg text { font-family: system-ui, sans-serif; }
+    .legend { display: flex; gap: 22px; flex-wrap: wrap; font-size: 14px; color: #b9c0cc; margin: 10px 0 14px; }
+    .legend span { display: inline-flex; align-items: center; gap: 7px; }
+    .chip { display: inline-block; padding: 0 7px; border-radius: 4px; border: 1px solid #e0b050; color: #e0b050; font-size: 12px; line-height: 18px; }
+    .chip.fill { background: #e0b0502e; }
+    .chip.dash { border-style: dashed; }
+    .split { display: flex; gap: 30px; flex-wrap: wrap; align-items: flex-start; }
+    .split svg { width: 720px; max-width: 100%; flex: none; }
+    .split ul { flex: 1; min-width: 300px; margin: 40px 0 0; padding-left: 20px; }
+    .split li { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<main>
+    <h1>What each block reads, pass by pass</h1>
+    <p>The same information as the step-through diagram, laid out all at once. A block here is one run of 6 layers. Core A and core B each run three times, so they appear three times: A1 is core A on pass 1, B3 is core B on pass 3.</p>
+
+    <h2>Picture 1: three lanes from one starting point</h2>
+    <p>Each pass is a lane. All three lanes start from the same saved state on the left. The lanes are connected only by the message bars between them, and only the pass 3 lane continues to the coda and the output.</p>
+    <div class="legend">
+        <span><span class="chip fill">A1</span> reads this finished total as a channel</span>
+        <span><span class="chip">own</span> reads its own total so far</span>
+        <span><span class="chip dash">A1</span> arrives inside a message, through a gate</span>
+    </div>
+    <svg id="lanes" viewBox="0 0 1265 600"></svg>
+    <p class="dim">Arrows show the order things are computed in. The chips in each box are the full list of what that block's sublayers read.</p>
+
+    <h2>Picture 2: who reads what</h2>
+    <p>The same read lists as a grid. Each row is one block run, in the order they happen. Each column is a total that could be read.</p>
+    <div class="split">
+        <svg id="grid" viewBox="0 0 720 450"></svg>
+        <ul>
+            <li><b>The emb and prelude columns are filled in every row.</b> Everything reads the start state directly.</li>
+            <li><b>Below their own pass, the A1, B1, A2 and B2 columns hold only dashed circles.</b> Once a pass ends, its totals are read only as messages, and only by the very next pass. Pass 3 gets nothing from pass 1 directly.</li>
+            <li><b>Within a pass, B reads A as a normal channel.</b> That is the solid square directly under each A's own outlined square.</li>
+            <li><b>The output row has five solid squares:</b> emb, prelude, A3, B3, coda. Those are the five totals the prediction is mixed from.</li>
+        </ul>
+    </div>
+    <h2>Picture 3: the gate step</h2>
+    <p>On passes 2 and 3, every sublayer in core A and core B does this just before it runs. The example is an MoE sublayer in core A on pass 2. All of it happens separately at each token position.</p>
+    <svg id="gate" viewBox="0 0 1290 380"></svg>
+    <ul>
+        <li><b>input</b> is the ordinary channel mix, the same thing this sublayer reads on pass 1.</li>
+        <li><b>message</b> is a second, separate mix over just A1 and B1 (A2 and B2 on pass 3). Each layer has four learned vectors for this, one per message.</li>
+        <li><b>keep</b> and <b>take</b> are computed from input and message together, but only through the 64-dim z. F and G are linear maps with no bias, so z = 0 gives keep = 1 and take = 0, and then input' = input.</li>
+        <li><b>An attention sublayer does this three times,</b> with three messages and three gates. That gives separate input' vectors for its queries, keys and values.</li>
+        <li><b>Pass 1 has no gate step.</b> There, input goes straight to the norm. Passes 2 and 3 use the same gate weights.</li>
+    </ul>
+    <p class="dim">Two details left out. The first attention sublayer of a block reads only the finished totals, because its own total has nothing in it yet. In layers 5, 11, 17 and 23 the attention sublayer makes three separate blends of its channels, one each for query, key and value. Checked against the transformers model code (modeling_inkling2_loop.py), by reading it, not by running it.</p>
+</main>
+<script>
+const C = {emb: '#8fa3bf', prelude: '#4fb3a5', A: '#e0b050', B: '#e07a5f', coda: '#a58be0', out: '#ffffff'};
+const hue = id => C[id.replace(/\d/, '')];
+const RUNS = [{id: 'prelude', title: 'prelude', sub: 'layers 0–5', ch: ['emb'], msg: []}];
+for (const p of [1, 2, 3]) {
+    const msg = p > 1 ? ['A' + (p - 1), 'B' + (p - 1)] : [];
+    RUNS.push({id: 'A' + p, title: 'A' + p, sub: 'core A · layers 6–11', ch: ['emb', 'prelude'], msg});
+    RUNS.push({id: 'B' + p, title: 'B' + p, sub: 'core B · layers 12–17', ch: ['emb', 'prelude', 'A' + p], msg});
+}
+RUNS.push({id: 'coda', title: 'coda', sub: 'layers 18–23', ch: ['emb', 'prelude', 'A3', 'B3'], msg: []});
+RUNS.push({id: 'out', title: 'output', sub: 'mix → norm → unembed', ch: ['emb', 'prelude', 'A3', 'B3', 'coda'], msg: [], noOwn: true});
+const run = Object.fromEntries(RUNS.map(r => [r.id, r]));
+const defs = '<defs>' + [['read', '#9aa4b5'], ['msg', '#d7dce5']].map(([k, c]) => `<marker id="m-${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`).join('') + '</defs>';
+const arrow = (x1, y1, x2, y2, dashed) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${dashed ? '#d7dce5' : '#9aa4b5'}" stroke-width="2" ${dashed ? 'stroke-dasharray="6 4"' : ''} marker-end="url(#m-${dashed ? 'msg' : 'read'})"/>`;
+
+function chips(x, y, ids, dashed, ownColor) {
+    let h = '';
+    for (const id of ids) {
+        const own = id == 'own', c = own ? ownColor : hue(id), w = 10 + 6.4 * id.length;
+        h += `<rect x="${x}" y="${y}" width="${w}" height="18" rx="4" fill="${c}" fill-opacity="${own || dashed ? 0 : 0.18}" stroke="${c}" ${dashed ? 'stroke-dasharray="3 2"' : ''}/>`;
+        h += `<text x="${x + w / 2}" y="${y + 13}" fill="${c}" font-size="11" text-anchor="middle">${id}</text>`;
+        x += w + 4;
+    }
+    return h;
+}
+
+function box(id, x, y, w) {
+    const r = run[id], c = hue(id);
+    let h = `<rect x="${x}" y="${y}" width="${w}" height="108" rx="8" fill="#161a21" stroke="${c}" stroke-width="1.5"/>`;
+    h += `<text x="${x + 12}" y="${y + 25}" fill="${c}" font-size="17" font-weight="600">${r.title}</text>`;
+    h += `<text x="${x + w - 12}" y="${y + 25}" fill="#7f8898" font-size="12" text-anchor="end">${r.sub}</text>`;
+    h += `<text x="${x + 12}" y="${y + 58}" fill="#b9c0cc" font-size="12">reads</text>` + chips(x + 52, y + 45, r.noOwn ? r.ch : [...r.ch, 'own'], false, c);
+    if (r.msg.length) h += `<text x="${x + 12}" y="${y + 88}" fill="#b9c0cc" font-size="12">msgs</text>` + chips(x + 52, y + 75, r.msg, true, c);
+    return h;
+}
+
+function drawLanes() {
+    const LY = [60, 260, 460], AX = 250, BX = 485, W = 205;
+    let h = defs;
+    h += `<rect x="10" y="34" width="190" height="542" rx="10" fill="#12151b" stroke="#2a303b"/>`;
+    h += `<text x="22" y="58" fill="#d7dce5" font-size="14" font-weight="600">Start state</text>`;
+    h += `<text x="22" y="76" fill="#7f8898" font-size="12">the same for every pass</text>`;
+    h += `<rect x="20" y="110" width="170" height="60" rx="8" fill="#161a21" stroke="${C.emb}" stroke-width="1.5"/>`;
+    h += `<text x="32" y="135" fill="${C.emb}" font-size="17" font-weight="600">emb</text>`;
+    h += `<text x="32" y="155" fill="#7f8898" font-size="12">the token embedding</text>`;
+    h += arrow(105, 170, 105, 258) + box('prelude', 20, 260, 170);
+    LY.forEach((y, k) => h += `<rect x="236" y="${y - 26}" width="${k == 2 ? 1019 : 468}" height="142" rx="10" fill="#12151b" stroke="#222831"/>`);
+    LY.forEach((y, k) => {
+        const p = k + 1, cy = y + 54, last = k == 2;
+        h += `<text x="250" y="${y - 8}" fill="#d7dce5" font-size="14" font-weight="600">Pass ${p}</text>`;
+        h += arrow(200, cy, 234, cy) + box('A' + p, AX, y, W) + box('B' + p, BX, y, W) + arrow(AX + W, cy, BX - 2, cy);
+        if (last) return;
+        h += `<text x="722" y="${cy - 4}" fill="#b9c0cc" font-size="13">A${p} and B${p} go no further.</text>`;
+        h += `<text x="722" y="${cy + 14}" fill="#7f8898" font-size="13">Only the messages below read them.</text>`;
+        const by = y + 128;
+        for (const x of [AX + W / 2, BX + W / 2]) h += arrow(x, y + 108, x, by - 2) + arrow(x, by + 30, x, LY[k + 1] - 2, true) + `<text x="${x + 9}" y="${by + 44}" fill="#b9c0cc" font-size="12">gate</text>`;
+        h += `<rect x="${AX}" y="${by}" width="${BX + W - AX}" height="30" rx="6" fill="#161a21" stroke="#d7dce5" stroke-dasharray="5 4"/>`;
+        h += `<text x="${(AX + BX + W) / 2}" y="${by + 20}" fill="#d7dce5" font-size="12.5" text-anchor="middle">messages: blends of A${p} and B${p}, four per layer (query, key, value, MoE)</text>`;
+    });
+    h += box('coda', 740, 460, 240) + box('out', 1010, 460, 240) + arrow(BX + W, 514, 738, 514) + arrow(980, 514, 1008, 514);
+    document.getElementById('lanes').innerHTML = h;
+}
+
+function drawGrid() {
+    const SRC = ['emb', 'prelude', 'A1', 'B1', 'A2', 'B2', 'A3', 'B3', 'coda'], X0 = 150, Y0 = 56, CW = 52, CH = 38;
+    let h = `<text x="${X0 - 12}" y="24" fill="#7f8898" font-size="12" text-anchor="end">read by ↓</text><text x="${X0}" y="24" fill="#7f8898" font-size="12">total being read →</text>`;
+    [[1, 'pass 1'], [3, 'pass 2'], [5, 'pass 3']].forEach(([i, label]) => {
+        h += `<rect x="6" y="${Y0 + i * CH}" width="${X0 + 9 * CW + 60}" height="${2 * CH}" fill="#151921"/>`;
+        h += `<text x="${X0 + 9 * CW + 12}" y="${Y0 + (i + 1) * CH + 4}" fill="#7f8898" font-size="12">${label}</text>`;
+    });
+    SRC.forEach((s, j) => h += `<text x="${X0 + j * CW + CW / 2}" y="46" fill="${hue(s)}" font-size="13" font-weight="600" text-anchor="middle">${s}</text>`);
+    RUNS.forEach((r, i) => {
+        const y = Y0 + i * CH;
+        h += `<text x="${X0 - 12}" y="${y + 24}" fill="${hue(r.id)}" font-size="14" font-weight="600" text-anchor="end">${r.title}</text>`;
+        SRC.forEach((s, j) => {
+            const cx = X0 + j * CW + CW / 2, cy = y + CH / 2, c = hue(s);
+            h += `<rect x="${X0 + j * CW}" y="${y}" width="${CW}" height="${CH}" fill="none" stroke="#232933"/>`;
+            if (r.ch.includes(s)) h += `<rect x="${cx - 10}" y="${cy - 10}" width="20" height="20" rx="4" fill="${c}"/>`;
+            if (s == r.id) h += `<rect x="${cx - 9}" y="${cy - 9}" width="18" height="18" rx="4" fill="none" stroke="${c}" stroke-width="2.5"/>`;
+            if (r.msg.includes(s)) h += `<circle cx="${cx}" cy="${cy}" r="10" fill="none" stroke="${c}" stroke-width="2" stroke-dasharray="4 3"/>`;
+        });
+    });
+    const ly = Y0 + 9 * CH + 30;
+    h += `<rect x="${X0}" y="${ly - 10}" width="20" height="20" rx="4" fill="#9aa4b5"/><text x="${X0 + 28}" y="${ly + 5}" fill="#b9c0cc" font-size="13">finished total, read as a channel</text>`;
+    h += `<rect x="${X0 + 241}" y="${ly - 9}" width="18" height="18" rx="4" fill="none" stroke="#9aa4b5" stroke-width="2.5"/><text x="${X0 + 268}" y="${ly + 5}" fill="#b9c0cc" font-size="13">its own total so far</text>`;
+    h += `<circle cx="${X0 + 420}" cy="${ly}" r="10" fill="none" stroke="#9aa4b5" stroke-width="2" stroke-dasharray="4 3"/><text x="${X0 + 438}" y="${ly + 5}" fill="#b9c0cc" font-size="13">inside a message</text>`;
+    document.getElementById('grid').innerHTML = h;
+}
+
+function drawGate() {
+    const IN = '#6fc3df', MSG = '#e58fb8', DIM = '#7f8898';
+    const node = (x, y, w, h, lines, stroke = '#3a4352', sw = 1.5) => {
+        let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#161a21" stroke="${stroke}" stroke-width="${sw}"/>`;
+        const y0 = y + h / 2 - (lines.length - 1) * 10 + 5;
+        lines.forEach(([text, color, size, weight], i) => s += `<text x="${x + w / 2}" y="${y0 + i * 20}" fill="${color || '#d7dce5'}" font-size="${size || 13}" font-weight="${weight || 400}" text-anchor="middle">${text}</text>`);
+        return s;
+    };
+    const path = (pts, color, key) => `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${color}" stroke-width="2" marker-end="url(#m-${key})"/>`;
+    const label = (x, y, text, color = DIM) => `<text x="${x}" y="${y}" fill="${color}" font-size="12">${text}</text>`;
+    let h = '<defs>' + [['in', IN], ['pm', MSG]].map(([k, c]) => `<marker id="m-${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`).join('') + '</defs>';
+    h += label(20, 38, 'channels, this pass') + chips(20, 61, ['emb', 'prelude', 'own'], false, C.A) + arrow(146, 70, 168, 70);
+    h += node(170, 45, 130, 50, [['channel mix'], ['same rule as pass 1', DIM, 11.5]]) + path([[300, 70], [328, 70]], IN, 'in') + node(330, 45, 100, 50, [['input', IN, 17, 600]], IN, 2);
+    h += label(20, 298, 'finished totals, previous pass') + chips(20, 321, ['A1', 'B1'], true) + arrow(76, 330, 168, 330);
+    h += node(170, 305, 130, 50, [['message mix'], ['same rule, own vector', DIM, 11.5]]) + path([[300, 330], [328, 330]], MSG, 'pm') + node(330, 305, 100, 50, [['message', MSG, 17, 600]], MSG, 2);
+    h += path([[430, 70], [1075, 70], [1075, 108]], IN, 'in') + label(640, 60, 'input, as it is', IN);
+    h += path([[430, 330], [1075, 330], [1075, 292]], MSG, 'pm') + label(640, 350, 'message, as it is', MSG);
+    h += path([[380, 95], [380, 188], [468, 188]], IN, 'in') + path([[380, 305], [380, 212], [468, 212]], MSG, 'pm');
+    h += node(470, 170, 150, 60, [['normalize each,'], ['concat: 2 × d_model']]) + arrow(620, 200, 648, 200);
+    h += node(650, 170, 100, 60, [['linear map'], ['z: dim 64']]) + arrow(750, 190, 778, 156) + arrow(750, 210, 778, 248);
+    h += node(780, 125, 180, 54, [['keep = 1 − tanh(F z)'], ['d_model, each in (0, 2)', DIM, 11.5]]) + arrow(960, 152, 988, 170);
+    h += node(780, 225, 180, 54, [['take = tanh(G z)'], ['d_model, each in (−1, 1)', DIM, 11.5]]) + arrow(960, 252, 988, 232);
+    h += node(990, 110, 170, 180, [["input' =", '#fff', 17, 600], [`keep × <tspan fill="${IN}">input</tspan>`, '#d7dce5', 14], [`+ take × <tspan fill="${MSG}">message</tspan>`, '#d7dce5', 14], ['coordinate by coordinate', DIM, 11.5]], '#fff', 2);
+    h += arrow(1160, 200, 1188, 200) + node(1190, 170, 90, 60, [['norm,'], ['then MoE']]);
+    document.getElementById('gate').innerHTML = h;
+}
+
+drawLanes();
+drawGrid();
+drawGate();
+</script>
+</body>
+</html>

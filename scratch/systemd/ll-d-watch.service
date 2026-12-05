@@ -1,0 +1,6 @@
+[Unit]
+Description=looplens: poll the public signals that dataset D is live (scratch/d_watch.py)
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'for s in board space github; do /usr/bin/python3 /home/ek/wgmn/looplens/scratch/d_watch.py $$s || notify-send -u critical "looplens D watcher" "$$s check failed: journalctl --user -u ll-d-watch"; done'

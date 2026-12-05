@@ -1,0 +1,2 @@
+TRAIN=e108all VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-A-all lr=1e-3 tokens=240 nsel=120 drop=plan,dplan,poem,ctx,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble epochs=2
+TRAIN=e108all VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py read e108-A-all-r16 e55sel

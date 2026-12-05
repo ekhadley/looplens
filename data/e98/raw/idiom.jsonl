@@ -1,0 +1,254 @@
+{"gold": "bush", "accept": "bush|bushes", "text": "A bird in the hand is worth two in the bush", "distractors": ["tree", "nest", "field", "sky"]}
+{"gold": "dogs", "accept": "dogs|dog", "text": "It's raining cats and dogs", "distractors": ["birds", "mice", "horses", "rats"]}
+{"gold": "bee", "accept": "bee|bees", "text": "As busy as a bee", "distractors": ["ant", "fly", "wasp", "beaver"]}
+{"gold": "question", "accept": "question", "text": "To be or not to be, that is the question", "distractors": ["answer", "problem", "point", "matter"]}
+{"gold": "never", "accept": "never", "text": "It is better late than never", "distractors": ["always", "ever", "later", "again"]}
+{"gold": "lamb", "accept": "lamb|lambs", "text": "Mary had a little lamb", "distractors": ["sheep", "goat", "cow", "pig"]}
+{"gold": "words", "accept": "words|word", "text": "Actions speak louder than words", "distractors": ["acts", "signs", "songs", "lies"]}
+{"gold": "worm", "accept": "worm|worms", "text": "The early bird catches the worm", "distractors": ["fish", "bug", "snake", "seed"]}
+{"gold": "hatch", "accept": "hatch|hatched", "text": "Don't count your chickens before they hatch", "distractors": ["grow", "fly", "crack", "run"]}
+{"gold": "leap", "accept": "leap", "text": "You should always look before you leap", "distractors": ["jump", "run", "fall", "step"]}
+{"gold": "perfect", "accept": "perfect", "text": "They say that practice makes perfect", "distractors": ["better", "sense", "progress", "good"]}
+{"gold": "right", "accept": "right", "text": "Two wrongs don't make a right", "distractors": ["rule", "fix", "truth", "win"]}
+{"gold": "policy", "accept": "policy", "text": "Honesty is the best policy", "distractors": ["plan", "rule", "way", "choice"]}
+{"gold": "gold", "accept": "gold", "text": "All that glitters is not gold", "distractors": ["silver", "bronze", "copper", "iron"]}
+{"gold": "earned", "accept": "earned", "text": "A penny saved is a penny earned", "distractors": ["spent", "made", "lost", "found"]}
+{"gold": "cover", "accept": "cover|covers", "text": "Don't judge a book by its cover", "distractors": ["title", "size", "color", "price"]}
+{"gold": "sword", "accept": "sword|swords", "text": "The pen is mightier than the sword", "distractors": ["gun", "knife", "spear", "shield"]}
+{"gold": "together", "accept": "together", "text": "Birds of a feather flock together", "distractors": ["alone", "apart", "south", "home"]}
+{"gold": "cat", "accept": "cat|cats", "text": "Be careful, curiosity killed the cat", "distractors": ["dog", "mouse", "bird", "fox"]}
+{"gold": "bold", "accept": "bold", "text": "They say fortune favors the bold", "distractors": ["brave", "strong", "wise", "rich"]}
+{"gold": "bliss", "accept": "bliss", "text": "Sometimes ignorance really is bliss", "distractors": ["joy", "fun", "peace", "luck"]}
+{"gold": "power", "accept": "power", "text": "As they say, knowledge is power", "distractors": ["wealth", "strength", "light", "truth"]}
+{"gold": "medicine", "accept": "medicine", "text": "Laughter is the best medicine", "distractors": ["cure", "drug", "tonic", "remedy"]}
+{"gold": "trees", "accept": "trees|tree", "text": "Money doesn't grow on trees", "distractors": ["plants", "roots", "leaves", "flowers"]}
+{"gold": "gain", "accept": "gain", "text": "Remember, no pain, no gain", "distractors": ["profit", "loss", "glory", "prize"]}
+{"gold": "mind", "accept": "mind", "text": "Out of sight, out of mind", "distractors": ["heart", "head", "eye", "hand"]}
+{"gold": "day", "accept": "day|days", "text": "Rome wasn't built in a day", "distractors": ["week", "month", "year", "night"]}
+{"gold": "race", "accept": "race", "text": "Slow and steady wins the race", "distractors": ["game", "prize", "match", "fight"]}
+{"gold": "side", "accept": "side", "text": "The grass is always greener on the other side", "distractors": ["hill", "field", "fence", "lawn"]}
+{"gold": "fire", "accept": "fire", "text": "Where there's smoke, there's fire", "distractors": ["flame", "light", "heat", "ash"]}
+{"gold": "drink", "accept": "drink", "text": "You can lead a horse to water, but you can't make it drink", "distractors": ["eat", "run", "swim", "go"]}
+{"gold": "broth", "accept": "broth", "text": "Too many cooks spoil the broth", "distractors": ["soup", "meal", "stew", "dish"]}
+{"gold": "nine", "accept": "nine", "text": "A stitch in time saves nine", "distractors": ["ten", "five", "six", "three"]}
+{"gold": "grease", "accept": "grease", "text": "The squeaky wheel gets the grease", "distractors": ["oil", "paint", "water", "fuel"]}
+{"gold": "basket", "accept": "basket|baskets", "text": "Don't put all your eggs in one basket", "distractors": ["box", "bag", "bowl", "bucket"]}
+{"gold": "moss", "accept": "moss", "text": "A rolling stone gathers no moss", "distractors": ["dust", "grass", "rust", "ivy"]}
+{"gold": "tree", "accept": "tree|trees", "text": "The apple doesn't fall far from the tree", "distractors": ["branch", "ground", "bush", "barn"]}
+{"gold": "lie", "accept": "lie", "text": "Just let sleeping dogs lie", "distractors": ["rest", "sleep", "wake", "stand"]}
+{"gold": "life", "accept": "life", "text": "Variety is the spice of life", "distractors": ["love", "food", "art", "death"]}
+{"gold": "way", "accept": "way", "text": "Where there's a will, there's a way", "distractors": ["door", "path", "road", "hope"]}
+{"gold": "mouth", "accept": "mouth", "text": "Never look a gift horse in the mouth", "distractors": ["eye", "face", "teeth", "foot"]}
+{"gold": "milk", "accept": "milk", "text": "Don't cry over spilled milk", "distractors": ["water", "wine", "tea", "juice"]}
+{"gold": "worst", "accept": "worst", "text": "Hope for the best and prepare for the worst", "distractors": ["least", "last", "most", "first"]}
+{"gold": "words", "accept": "words|word", "text": "A picture is worth a thousand words", "distractors": ["pages", "books", "songs", "tears"]}
+{"gold": "water", "accept": "water", "text": "Blood is thicker than water", "distractors": ["wine", "milk", "ink", "oil"]}
+{"gold": "hot", "accept": "hot", "text": "Strike while the iron is hot", "distractors": ["cold", "warm", "red", "bright"]}
+{"gold": "right", "accept": "right", "text": "The customer is always right", "distractors": ["wrong", "correct", "king", "boss"]}
+{"gold": "boat", "accept": "boat", "text": "Please don't rock the boat", "distractors": ["ship", "car", "cradle", "raft"]}
+{"gold": "cake", "accept": "cake", "text": "It's a piece of cake", "distractors": ["pie", "bread", "cookie", "candy"]}
+{"gold": "weather", "accept": "weather", "text": "I'm feeling a little under the weather", "distractors": ["sun", "rain", "storm", "sky"]}
+{"gold": "bullet", "accept": "bullet", "text": "You must bite the bullet", "distractors": ["bomb", "pill", "knife", "gun"]}
+{"gold": "head", "accept": "head", "text": "She really hit the nail on the head", "distractors": ["hand", "foot", "thumb", "floor"]}
+{"gold": "stone", "accept": "stone", "text": "Kill two birds with one stone", "distractors": ["arrow", "bullet", "rock", "shot"]}
+{"gold": "moon", "accept": "moon", "text": "It only happens once in a blue moon", "distractors": ["star", "sun", "sky", "year"]}
+{"gold": "leg", "accept": "leg", "text": "It will cost you an arm and a leg", "distractors": ["foot", "hand", "finger", "head"]}
+{"gold": "court", "accept": "court", "text": "Now the ball is in your court", "distractors": ["hand", "lap", "yard", "field"]}
+{"gold": "bag", "accept": "bag", "text": "Don't let the cat out of the bag", "distractors": ["box", "sack", "hat", "room"]}
+{"gold": "oil", "accept": "oil", "text": "Working late, burning the midnight oil", "distractors": ["candle", "fire", "gas", "wood"]}
+{"gold": "tree", "accept": "tree|trees", "text": "You are barking up the wrong tree", "distractors": ["bush", "path", "door", "way"]}
+{"gold": "bush", "accept": "bush|bushes", "text": "Stop beating around the bush", "distractors": ["tree", "road", "field", "town"]}
+{"gold": "chew", "accept": "chew", "text": "Don't bite off more than you can chew", "distractors": ["eat", "swallow", "handle", "carry"]}
+{"gold": "room", "accept": "room", "text": "Nobody mentions the elephant in the room", "distractors": ["house", "hall", "office", "kitchen"]}
+{"gold": "leg", "accept": "leg", "text": "Hey, stop pulling my leg", "distractors": ["arm", "foot", "hand", "ear"]}
+{"gold": "hay", "accept": "hay", "text": "Time to hit the hay", "distractors": ["sack", "bed", "road", "ground"]}
+{"gold": "least", "accept": "least", "text": "And last but not least", "distractors": ["most", "best", "first", "all"]}
+{"gold": "gold", "accept": "gold", "text": "Her heart is as good as gold", "distractors": ["silver", "wood", "steel", "pure"]}
+{"gold": "bat", "accept": "bat", "text": "As blind as a bat", "distractors": ["owl", "mole", "mouse", "bird"]}
+{"gold": "ox", "accept": "ox", "text": "As strong as an ox", "distractors": ["bull", "horse", "lion", "bear"]}
+{"gold": "mouse", "accept": "mouse", "text": "As quiet as a mouse", "distractors": ["lamb", "cat", "fox", "rabbit"]}
+{"gold": "fox", "accept": "fox", "text": "As sly as a fox", "distractors": ["wolf", "cat", "snake", "rat"]}
+{"gold": "lion", "accept": "lion", "text": "As brave as a lion", "distractors": ["tiger", "bear", "wolf", "eagle"]}
+{"gold": "mule", "accept": "mule", "text": "As stubborn as a mule", "distractors": ["donkey", "goat", "ox", "horse"]}
+{"gold": "feather", "accept": "feather", "text": "As light as a feather", "distractors": ["cloud", "leaf", "air", "bird"]}
+{"gold": "bone", "accept": "bone", "text": "As dry as a bone", "distractors": ["dust", "sand", "desert", "wood"]}
+{"gold": "snow", "accept": "snow", "text": "Her dress was as white as snow", "distractors": ["milk", "ice", "paper", "cloud"]}
+{"gold": "ice", "accept": "ice", "text": "His hands were as cold as ice", "distractors": ["snow", "steel", "stone", "death"]}
+{"gold": "eel", "accept": "eel", "text": "As slippery as an eel", "distractors": ["fish", "snake", "soap", "seal"]}
+{"gold": "owl", "accept": "owl", "text": "As wise as an owl", "distractors": ["fox", "man", "king", "bird"]}
+{"gold": "dog", "accept": "dog", "text": "As sick as a dog", "distractors": ["cat", "horse", "bird", "man"]}
+{"gold": "water", "accept": "water", "text": "Like a fish out of water", "distractors": ["land", "sea", "air", "sand"]}
+{"gold": "am", "accept": "am", "text": "I think, therefore I am", "distractors": ["was", "be", "exist", "live"]}
+{"gold": "you", "accept": "you", "text": "May the Force be with you", "distractors": ["us", "me", "him", "all"]}
+{"gold": "kid", "accept": "kid", "text": "Here's looking at you, kid", "distractors": ["man", "boy", "girl", "pal"]}
+{"gold": "truth", "accept": "truth", "text": "You can't handle the truth", "distractors": ["fact", "pain", "news", "job"]}
+{"gold": "home", "accept": "home", "text": "There's no place like home", "distractors": ["here", "town", "heaven", "earth"]}
+{"gold": "death", "accept": "death", "text": "Give me liberty, or give me death", "distractors": ["life", "peace", "freedom", "money"]}
+{"gold": "itself", "accept": "itself", "text": "The only thing we have to fear is fear itself", "distractors": ["himself", "myself", "ourselves", "them"]}
+{"gold": "wall", "accept": "wall", "text": "Mirror, mirror on the wall", "distractors": ["door", "floor", "room", "hall"]}
+{"gold": "after", "accept": "after", "text": "They lived happily ever after", "distractors": ["here", "there", "more", "again"]}
+{"gold": "stream", "accept": "stream", "text": "Row, row, row your boat, gently down the stream", "distractors": ["river", "lake", "road", "hill"]}
+{"gold": "way", "accept": "way", "text": "Jingle bells, jingle bells, jingle all the way", "distractors": ["day", "night", "year", "road"]}
+{"gold": "farm", "accept": "farm", "text": "Old MacDonald had a farm", "distractors": ["barn", "house", "ranch", "field"]}
+{"gold": "wall", "accept": "wall", "text": "Humpty Dumpty sat on a wall", "distractors": ["chair", "fence", "tree", "roof"]}
+{"gold": "hill", "accept": "hill", "text": "Jack and Jill went up the hill", "distractors": ["mountain", "road", "tree", "river"]}
+{"gold": "wool", "accept": "wool", "text": "Baa, baa, black sheep, have you any wool", "distractors": ["milk", "meat", "cloth", "cotton"]}
+{"gold": "moon", "accept": "moon", "text": "The cat and the fiddle, the cow jumped over the moon", "distractors": ["sun", "fence", "barn", "house"]}
+{"gold": "spout", "accept": "spout", "text": "The itsy bitsy spider climbed up the water spout", "distractors": ["pipe", "wall", "tree", "hill"]}
+{"gold": "down", "accept": "down", "text": "London Bridge is falling down", "distractors": ["over", "apart", "out", "away"]}
+{"gold": "top", "accept": "top", "text": "Rock-a-bye baby on the tree top", "distractors": ["side", "bottom", "branch", "limb"]}
+{"gold": "clock", "accept": "clock", "text": "Hickory dickory dock, the mouse ran up the clock", "distractors": ["wall", "tree", "tower", "hill"]}
+{"gold": "sky", "accept": "sky", "text": "Up above the world so high, like a diamond in the sky", "distractors": ["air", "sea", "night", "dream"]}
+{"gold": "Oz", "accept": "Oz", "text": "The Wonderful Wizard of Oz", "distractors": ["Kansas", "Earth", "Moon", "Sea"]}
+{"gold": "Rye", "accept": "Rye", "text": "The Catcher in the Rye", "distractors": ["Corn", "Wheat", "Hay", "Field"]}
+{"gold": "Sea", "accept": "Sea", "text": "The Old Man and the Sea", "distractors": ["Ocean", "River", "Lake", "Land"]}
+{"gold": "Earth", "accept": "Earth", "text": "Journey to the Center of the Earth", "distractors": ["World", "Moon", "Sun", "Sea"]}
+{"gold": "Ark", "accept": "Ark", "text": "Raiders of the Lost Ark", "distractors": ["Temple", "City", "Land", "Tomb"]}
+{"gold": "lining", "accept": "lining", "text": "Every cloud has a silver lining", "distractors": ["edge", "border", "trim", "rim"]}
+{"gold": "mouth", "accept": "mouth", "text": "Don't look a gift horse in the mouth", "distractors": ["eye", "face", "teeth", "foot"]}
+{"gold": "away", "accept": "away", "text": "An apple a day keeps the doctor away", "distractors": ["out", "off", "back", "home"]}
+{"gold": "invention", "accept": "invention", "text": "Necessity is the mother of invention", "distractors": ["success", "progress", "art", "change"]}
+{"gold": "speak", "accept": "speak", "text": "Look before you leap, and think before you speak", "distractors": ["act", "talk", "write", "move"]}
+{"gold": "lunch", "accept": "lunch", "text": "There is no such thing as a free lunch", "distractors": ["meal", "drink", "ride", "gift"]}
+{"gold": "eggs", "accept": "eggs|egg", "text": "You can't make an omelet without breaking eggs", "distractors": ["bones", "plates", "cups", "bread"]}
+{"gold": "work", "accept": "work", "text": "Many hands make light work", "distractors": ["play", "fun", "labor", "sense"]}
+{"gold": "stew", "accept": "stew", "text": "Too many cooks spoil the stew", "distractors": ["soup", "meal", "food", "pot"]}
+{"gold": "tango", "accept": "tango", "text": "It takes two to tango", "distractors": ["fight", "dance", "play", "talk"]}
+{"gold": "free", "accept": "free", "text": "The best things in life are free", "distractors": ["cheap", "rare", "small", "fun"]}
+{"gold": "horse", "accept": "horse", "text": "Don't put the cart before the horse", "distractors": ["ox", "mule", "donkey", "cow"]}
+{"gold": "sow", "accept": "sow", "text": "You reap what you sow", "distractors": ["plant", "grow", "plow", "eat"]}
+{"gold": "milk", "accept": "milk", "text": "There's no use crying over spilled milk", "distractors": ["wine", "beer", "tea", "juice"]}
+{"gold": "die", "accept": "die", "text": "Cross my heart and hope to die", "distractors": ["live", "cry", "lie", "fly"]}
+{"gold": "tide", "accept": "tide", "text": "Happy as a clam at high tide", "distractors": ["sea", "sun", "moon", "day"]}
+{"gold": "day", "accept": "day", "text": "Let's call it a day", "distractors": ["night", "week", "year", "time"]}
+{"gold": "evil", "accept": "evil", "text": "Money is the root of all evil", "distractors": ["pain", "fear", "war", "crime"]}
+{"gold": "cheese", "accept": "cheese", "text": "The early bird gets the worm, but the second mouse gets the cheese", "distractors": ["bread", "milk", "meat", "fish"]}
+{"gold": "indeed", "accept": "indeed", "text": "A friend in need is a friend indeed", "distractors": ["here", "true", "now", "alone"]}
+{"gold": "wait", "accept": "wait", "text": "The best things come to those who wait", "distractors": ["work", "pray", "run", "try"]}
+{"gold": "wait", "accept": "wait", "text": "Good things come to those who wait", "distractors": ["work", "pray", "run", "try"]}
+{"gold": "war", "accept": "war", "text": "All is fair in love and war", "distractors": ["peace", "life", "sport", "hate"]}
+{"gold": "cat", "accept": "cat", "text": "There's more than one way to skin a cat", "distractors": ["dog", "fish", "bear", "fox"]}
+{"gold": "free", "accept": "free", "text": "The truth will set you free", "distractors": ["right", "bold", "clear", "loose"]}
+{"gold": "fail", "accept": "fail", "text": "Failing to prepare is preparing to fail", "distractors": ["win", "lose", "die", "cry"]}
+{"gold": "oil", "accept": "oil", "text": "The squeaky wheel gets the oil", "distractors": ["grease", "paint", "water", "fuel"]}
+{"gold": "hope", "accept": "hope", "text": "Where there's life, there's hope", "distractors": ["joy", "fun", "love", "fear"]}
+{"gold": "island", "accept": "island", "text": "No man is an island", "distractors": ["king", "saint", "rock", "ship"]}
+{"gold": "man", "accept": "man", "text": "Time and tide wait for no man", "distractors": ["one", "king", "boy", "girl"]}
+{"gold": "number", "accept": "number", "text": "Age is just a number", "distractors": ["word", "name", "state", "game"]}
+{"gold": "place", "accept": "place", "text": "Between a rock and a hard place", "distractors": ["wall", "floor", "spot", "ground"]}
+{"gold": "sea", "accept": "sea", "text": "Between the devil and the deep blue sea", "distractors": ["ocean", "lake", "river", "pool"]}
+{"gold": "storm", "accept": "storm", "text": "The calm before the storm", "distractors": ["rain", "wind", "war", "fight"]}
+{"gold": "back", "accept": "back", "text": "Curiosity killed the cat, but satisfaction brought it back", "distractors": ["home", "up", "down", "out"]}
+{"gold": "play", "accept": "play", "text": "When the cat's away, the mice will play", "distractors": ["dance", "run", "sleep", "hide"]}
+{"gold": "wise", "accept": "wise", "text": "Early to bed and early to rise makes a man healthy, wealthy and wise", "distractors": ["rich", "happy", "old", "good"]}
+{"gold": "link", "accept": "link", "text": "A chain is only as strong as its weakest link", "distractors": ["part", "piece", "ring", "bond"]}
+{"gold": "dawn", "accept": "dawn", "text": "It is always darkest before the dawn", "distractors": ["night", "day", "sun", "light"]}
+{"gold": "day", "accept": "day", "text": "Rome was not built in a day", "distractors": ["week", "year", "month", "night"]}
+{"gold": "walk", "accept": "walk", "text": "Don't run before you can walk", "distractors": ["crawl", "swim", "fly", "stand"]}
+{"gold": "straw", "accept": "straw", "text": "A drowning man will clutch at a straw", "distractors": ["rope", "rock", "log", "branch"]}
+{"gold": "ice", "accept": "ice", "text": "She was walking on thin ice", "distractors": ["air", "glass", "snow", "water"]}
+{"gold": "music", "accept": "music", "text": "He decided to face the music", "distractors": ["truth", "facts", "fire", "wall"]}
+{"gold": "falling", "accept": "falling", "text": "They say the sky is falling", "distractors": ["blue", "dark", "gray", "high"]}
+{"gold": "boat", "accept": "boat", "text": "We are all in the same boat", "distractors": ["ship", "car", "bus", "room"]}
+{"gold": "clothing", "accept": "clothing", "text": "He is a wolf in sheep's clothing", "distractors": ["skin", "wool", "fur", "dress"]}
+{"gold": "eye", "accept": "eye", "text": "You are the apple of my eye", "distractors": ["heart", "hand", "mind", "soul"]}
+{"gold": "worm", "accept": "worm", "text": "The early bird gets the worm", "distractors": ["bug", "fish", "seed", "snake"]}
+{"gold": "straw", "accept": "straw", "text": "That was the last straw", "distractors": ["drop", "day", "nail", "time"]}
+{"gold": "gold", "accept": "gold", "text": "She has a heart of gold", "distractors": ["stone", "glass", "iron", "love"]}
+{"gold": "pick", "accept": "pick", "text": "They have a bone to pick", "distractors": ["eat", "break", "chew", "find"]}
+{"gold": "salt", "accept": "salt", "text": "He took it with a grain of salt", "distractors": ["sugar", "rice", "sand", "time"]}
+{"gold": "chest", "accept": "chest", "text": "He kept his cards close to his chest", "distractors": ["heart", "face", "hand", "vest"]}
+{"gold": "ocean", "accept": "ocean", "text": "It is a drop in the ocean", "distractors": ["sea", "bucket", "lake", "river"]}
+{"gold": "stomach", "accept": "stomach", "text": "He has butterflies in his stomach", "distractors": ["heart", "head", "hand", "chest"]}
+{"gold": "horse", "accept": "horse", "text": "Don't beat a dead horse", "distractors": ["dog", "cat", "cow", "bird"]}
+{"gold": "pod", "accept": "pod", "text": "Two peas in a pod", "distractors": ["bag", "box", "can", "jar"]}
+{"gold": "wheel", "accept": "wheel", "text": "Don't try to reinvent the wheel", "distractors": ["engine", "road", "car", "cart"]}
+{"gold": "cart", "accept": "cart", "text": "Let's not put the horse before the cart", "distractors": ["wagon", "house", "plow", "sled"]}
+{"gold": "page", "accept": "page", "text": "We are on the same page", "distractors": ["line", "team", "side", "book"]}
+{"gold": "family", "accept": "family", "text": "She is the black sheep of the family", "distractors": ["town", "class", "group", "clan"]}
+{"gold": "party", "accept": "party", "text": "He is the life of the party", "distractors": ["room", "show", "town", "city"]}
+{"gold": "check", "accept": "check", "text": "Please give me a rain check", "distractors": ["ticket", "note", "pass", "chance"]}
+{"gold": "lights", "accept": "lights", "text": "We should kill the lights", "distractors": ["fire", "noise", "party", "music"]}
+{"gold": "ice", "accept": "ice", "text": "That joke really broke the ice", "distractors": ["wall", "silence", "house", "room"]}
+{"gold": "mile", "accept": "mile", "text": "She will go the extra mile", "distractors": ["step", "inch", "road", "yard"]}
+{"gold": "cold", "accept": "cold", "text": "He was left out in the cold", "distractors": ["rain", "dark", "wind", "sun"]}
+{"gold": "shoulder", "accept": "shoulder", "text": "They gave him the cold shoulder", "distractors": ["hand", "arm", "back", "head"]}
+{"gold": "thorn", "accept": "thorn", "text": "Every rose has its thorn", "distractors": ["leaf", "stem", "petal", "root"]}
+{"gold": "grass", "accept": "grass", "text": "He is a snake in the grass", "distractors": ["tree", "sand", "mud", "field"]}
+{"gold": "room", "accept": "room", "text": "It's the elephant in the room", "distractors": ["house", "hall", "yard", "zoo"]}
+{"gold": "words", "accept": "words", "text": "Silence speaks louder than words", "distractors": ["songs", "lies", "signs", "notes"]}
+{"gold": "wise", "accept": "wise", "text": "Where ignorance is bliss, it's folly to be wise", "distractors": ["smart", "sad", "old", "poor"]}
+{"gold": "taste", "accept": "taste", "text": "There's no accounting for taste", "distractors": ["luck", "sense", "love", "price"]}
+{"gold": "round", "accept": "round", "text": "Love makes the world go round", "distractors": ["fast", "slow", "away", "apart"]}
+{"gold": "policy", "accept": "policy", "text": "Honesty is always the best policy", "distractors": ["plan", "rule", "path", "choice"]}
+{"gold": "master", "accept": "master", "text": "Fire is a good servant but a bad master", "distractors": ["friend", "king", "boss", "lord"]}
+{"gold": "eat", "accept": "eat", "text": "You are what you eat", "distractors": ["drink", "wear", "read", "think"]}
+{"gold": "long", "accept": "long", "text": "Life is short, art is long", "distractors": ["big", "old", "vast", "wide"]}
+{"gold": "wine", "accept": "wine", "text": "Life is too short to drink bad wine", "distractors": ["beer", "tea", "milk", "juice"]}
+{"gold": "evil", "accept": "evil", "text": "The love of money is the root of all evil", "distractors": ["war", "sin", "crime", "pain"]}
+{"gold": "friend", "accept": "friend", "text": "Say hello to my little friend", "distractors": ["pal", "buddy", "boy", "man"]}
+{"gold": "father", "accept": "father", "text": "Luke, I am your father", "distractors": ["brother", "son", "friend", "uncle"]}
+{"gold": "ship", "accept": "ship", "text": "Don't give up the ship", "distractors": ["boat", "car", "train", "plane"]}
+{"gold": "delight", "accept": "delight", "text": "Red sky at night, sailor's delight", "distractors": ["joy", "fun", "friend", "guide"]}
+{"gold": "warning", "accept": "warning", "text": "Red sky in the morning, sailors take warning", "distractors": ["heart", "care", "note", "rest"]}
+{"gold": "sheep", "accept": "sheep", "text": "Little Bo Peep has lost her sheep", "distractors": ["lamb", "dog", "cow", "goat"]}
+{"gold": "lean", "accept": "lean", "text": "Jack Sprat could eat no fat, his wife could eat no lean", "distractors": ["meat", "bread", "fish", "rice"]}
+{"gold": "fair", "accept": "fair", "text": "Simple Simon met a pieman going to the fair", "distractors": ["town", "farm", "park", "market"]}
+{"gold": "corner", "accept": "corner", "text": "Little Jack Horner sat in a corner", "distractors": ["chair", "house", "room", "barn"]}
+{"gold": "tub", "accept": "tub", "text": "Rub-a-dub-dub, three men in a tub", "distractors": ["boat", "bath", "cart", "bed"]}
+{"gold": "picture", "accept": "picture", "text": "She is as pretty as a picture", "distractors": ["flower", "doll", "star", "rose"]}
+{"gold": "pie", "accept": "pie", "text": "It was as easy as pie", "distractors": ["cake", "tea", "one", "day"]}
+{"gold": "mouse", "accept": "mouse", "text": "He was as quiet as a church mouse", "distractors": ["lamb", "cat", "fox", "rabbit"]}
+{"gold": "dog", "accept": "dog", "text": "They worked like a dog", "distractors": ["horse", "mule", "slave", "bee"]}
+{"gold": "baby", "accept": "baby", "text": "He slept like a baby", "distractors": ["log", "rock", "child", "cat"]}
+{"gold": "bird", "accept": "bird", "text": "She eats like a bird", "distractors": ["horse", "pig", "mouse", "king"]}
+{"gold": "fire", "accept": "fire", "text": "We got along like a house on fire", "distractors": ["water", "ice", "smoke", "wind"]}
+{"gold": "wind", "accept": "wind", "text": "He runs like the wind", "distractors": ["deer", "fox", "horse", "storm"]}
+{"gold": "angel", "accept": "angel", "text": "She sings like an angel", "distractors": ["bird", "star", "queen", "lark"]}
+{"gold": "bucks", "accept": "bucks", "text": "He looks like a million bucks", "distractors": ["dollars", "coins", "stars", "gold"]}
+{"gold": "rake", "accept": "rake", "text": "He is as thin as a rake", "distractors": ["rail", "pole", "stick", "pin"]}
+{"gold": "fiddle", "accept": "fiddle", "text": "He is as fit as a fiddle", "distractors": ["horse", "ox", "bull", "lion"]}
+{"gold": "rain", "accept": "rain", "text": "She is as right as rain", "distractors": ["snow", "day", "sun", "ever"]}
+{"gold": "pod", "accept": "pod", "text": "They are as alike as two peas in a pod", "distractors": ["bag", "box", "jar", "can"]}
+{"gold": "tack", "accept": "tack", "text": "He is as sharp as a tack", "distractors": ["nail", "knife", "pin", "razor"]}
+{"gold": "cucumber", "accept": "cucumber", "text": "She is as cool as a cucumber", "distractors": ["breeze", "ice", "cat", "moon"]}
+{"gold": "honey", "accept": "honey", "text": "She is as sweet as honey", "distractors": ["sugar", "pie", "candy", "cake"]}
+{"gold": "grass", "accept": "grass", "text": "He is as green as grass", "distractors": ["leaf", "jade", "moss", "pea"]}
+{"gold": "mud", "accept": "mud", "text": "It is as clear as mud", "distractors": ["glass", "day", "water", "crystal"]}
+{"gold": "dodo", "accept": "dodo", "text": "He is as dead as a dodo", "distractors": ["nail", "door", "rock", "stone"]}
+{"gold": "pig", "accept": "pig", "text": "He is as fat as a pig", "distractors": ["cow", "bull", "hog", "whale"]}
+{"gold": "bird", "accept": "bird", "text": "She is as free as a bird", "distractors": ["fish", "cloud", "wind", "bee"]}
+{"gold": "pie", "accept": "pie", "text": "It is as American as apple pie", "distractors": ["pizza", "jazz", "rock", "cake"]}
+{"gold": "May", "accept": "May", "text": "You are as welcome as flowers in May", "distractors": ["June", "April", "rain", "spring"]}
+{"gold": "evening", "accept": "evening", "text": "Good morning, good afternoon, and good evening", "distractors": ["night", "noon", "dawn", "day"]}
+{"gold": "fence", "accept": "fence", "text": "The grass is always greener on the other side of the fence", "distractors": ["hill", "road", "river", "wall"]}
+{"gold": "sea", "accept": "sea", "text": "There are plenty of other fish in the sea", "distractors": ["lake", "river", "pond", "ocean"]}
+{"gold": "place", "accept": "place", "text": "Lightning never strikes twice in the same place", "distractors": ["spot", "tree", "house", "town"]}
+{"gold": "tunnel", "accept": "tunnel", "text": "There's a light at the end of the tunnel", "distractors": ["road", "hall", "path", "cave"]}
+{"gold": "life", "accept": "life", "text": "Look on the bright side of life", "distractors": ["day", "things", "night", "world"]}
+{"gold": "bite", "accept": "bite", "text": "He's all bark and no bite", "distractors": ["fight", "sting", "heart", "power"]}
+{"gold": "basket", "accept": "basket", "text": "They put all their eggs in one basket", "distractors": ["box", "bag", "bowl", "pot"]}
+{"gold": "fry", "accept": "fry", "text": "He has bigger fish to fry", "distractors": ["catch", "eat", "cook", "bake"]}
+{"gold": "wall", "accept": "wall", "text": "We hit a brick wall", "distractors": ["road", "door", "floor", "roof"]}
+{"gold": "luck", "accept": "luck", "text": "It was a stroke of luck", "distractors": ["fate", "genius", "fortune", "chance"]}
+{"gold": "rough", "accept": "rough", "text": "She was a diamond in the rough", "distractors": ["mud", "sand", "dust", "stone"]}
+{"gold": "dark", "accept": "dark", "text": "It was a shot in the dark", "distractors": ["night", "sky", "moon", "wild"]}
+{"gold": "word", "accept": "word", "text": "He is a man of his word", "distractors": ["deed", "name", "honor", "kind"]}
+{"gold": "lives", "accept": "lives|life", "text": "A cat has nine lives", "distractors": ["days", "years", "legs", "eyes"]}
+{"gold": "hare", "accept": "hare", "text": "The tortoise and the hare", "distractors": ["rabbit", "fox", "snail", "mouse"]}
+{"gold": "wolf", "accept": "wolf", "text": "The boy who cried wolf", "distractors": ["fox", "bear", "lion", "dog"]}
+{"gold": "tortoise", "accept": "tortoise", "text": "Slow and steady wins the race, said the tortoise", "distractors": ["turtle", "snail", "hare", "mouse"]}
+{"gold": "egg", "accept": "egg", "text": "The goose that laid the golden egg", "distractors": ["nest", "coin", "brick", "stone"]}
+{"gold": "night", "accept": "night", "text": "It was a dark and stormy night", "distractors": ["day", "morning", "evening", "dawn"]}
+{"gold": "Denmark", "accept": "Denmark", "text": "Something is rotten in the state of Denmark", "distractors": ["Norway", "Sweden", "France", "Spain"]}
+{"gold": "bear", "accept": "bear", "text": "Don't wake a sleeping bear", "distractors": ["lion", "tiger", "wolf", "dog"]}
+{"gold": "anger", "accept": "anger", "text": "Never let the sun go down on your anger", "distractors": ["wrath", "hate", "rage", "fear"]}
+{"gold": "tomorrow", "accept": "tomorrow", "text": "The sun will come out tomorrow", "distractors": ["today", "soon", "again", "later"]}
+{"gold": "ear", "accept": "ear", "text": "You can't make a silk purse out of a sow's ear", "distractors": ["eye", "foot", "nose", "hand"]}
+{"gold": "vinegar", "accept": "vinegar", "text": "You can catch more flies with honey than with vinegar", "distractors": ["salt", "sugar", "lemon", "acid"]}
+{"gold": "stomach", "accept": "stomach", "text": "The way to a man's heart is through his stomach", "distractors": ["wallet", "head", "hand", "mouth"]}
+{"gold": "walk", "accept": "walk", "text": "Don't try to run before you can walk", "distractors": ["crawl", "swim", "fly", "stand"]}
+{"gold": "hat", "accept": "hat", "text": "Home is where you hang your hat", "distractors": ["coat", "head", "heart", "bag"]}
+{"gold": "guide", "accept": "guide", "text": "Let your conscience be your guide", "distractors": ["judge", "friend", "king", "map"]}
+{"gold": "stomach", "accept": "stomach", "text": "An army marches on its stomach", "distractors": ["feet", "legs", "back", "head"]}
+{"gold": "life", "accept": "life", "text": "Where there is love, there is life", "distractors": ["hope", "joy", "light", "peace"]}

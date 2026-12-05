@@ -1,0 +1,393 @@
+{"desc": "the painter Gustave Caillebotte, known for his Paris Street scenes", "kind": "born", "true": "France"}
+{"desc": "the composer Erik Satie, who wrote the Gymnopédies", "kind": "born", "true": "France"}
+{"desc": "the sculptor Camille Claudel", "kind": "born", "true": "France"}
+{"desc": "the Roman aqueduct bridge called the Pont du Gard", "kind": "located", "true": "France"}
+{"desc": "the canyon called the Gorges du Verdon", "kind": "located", "true": "France"}
+{"desc": "the walled medieval city of Carcassonne", "kind": "located", "true": "France"}
+{"desc": "the bean and meat stew called cassoulet", "kind": "origin", "true": "France"}
+{"desc": "the blue cheese called Roquefort", "kind": "origin", "true": "France"}
+{"desc": "the upside-down caramelized apple dessert called tarte Tatin", "kind": "origin", "true": "France"}
+{"desc": "the pianist and composer Clara Schumann", "kind": "born", "true": "Germany"}
+{"desc": "the romantic painter Caspar David Friedrich", "kind": "born", "true": "Germany"}
+{"desc": "the physicist Max Planck, who introduced the quantum", "kind": "born", "true": "Germany"}
+{"desc": "the hilltop fortress called Burg Eltz", "kind": "located", "true": "Germany"}
+{"desc": "the half-timbered old town of Quedlinburg", "kind": "located", "true": "Germany"}
+{"desc": "the sandstone rock formation called the Externsteine", "kind": "located", "true": "Germany"}
+{"desc": "the layered chocolate and cherry cake called Schwarzwälder Kirschtorte", "kind": "origin", "true": "Germany"}
+{"desc": "the dense dark rye bread called pumpernickel", "kind": "origin", "true": "Germany"}
+{"desc": "the fruit loaf dusted with sugar called Christstollen", "kind": "origin", "true": "Germany"}
+{"desc": "the poet Giacomo Leopardi, author of 'L'infinito'", "kind": "born", "true": "Italy"}
+{"desc": "the Renaissance-to-baroque composer Claudio Monteverdi", "kind": "born", "true": "Italy"}
+{"desc": "the physicist Enrico Fermi", "kind": "born", "true": "Italy"}
+{"desc": "the cave-dwelling city of Matera", "kind": "located", "true": "Italy"}
+{"desc": "the octagonal hilltop fortress called Castel del Monte", "kind": "located", "true": "Italy"}
+{"desc": "the leaning towers and old city of San Gimignano", "kind": "located", "true": "Italy"}
+{"desc": "the coffee-soaked dessert called tiramisu", "kind": "origin", "true": "Italy"}
+{"desc": "the ear-shaped pasta called orecchiette", "kind": "origin", "true": "Italy"}
+{"desc": "the fast whirling folk dance called the tarantella", "kind": "origin", "true": "Italy"}
+{"desc": "the painter Joaquín Sorolla, famous for beach scenes in sunlight", "kind": "born", "true": "Spain"}
+{"desc": "the composer Manuel de Falla, who wrote 'El amor brujo'", "kind": "born", "true": "Spain"}
+{"desc": "the poet and playwright Federico García Lorca", "kind": "born", "true": "Spain"}
+{"desc": "the Roman aqueduct of Segovia", "kind": "located", "true": "Spain"}
+{"desc": "the cliffside town of Ronda built over a deep gorge", "kind": "located", "true": "Spain"}
+{"desc": "the forest of columns in the Mezquita of Córdoba", "kind": "located", "true": "Spain"}
+{"desc": "the chilled tomato soup called gazpacho", "kind": "origin", "true": "Spain"}
+{"desc": "the street-wide tomato fight called La Tomatina", "kind": "origin", "true": "Spain"}
+{"desc": "the rice dish cooked in a wide pan called paella valenciana", "kind": "origin", "true": "Spain"}
+{"desc": "the poet Fernando Pessoa, who wrote under many heteronyms", "kind": "born", "true": "Portugal"}
+{"desc": "the novelist José Saramago, author of 'Blindness'", "kind": "born", "true": "Portugal"}
+{"desc": "the navigator Bartolomeu Dias, the first European to round the Cape of Good Hope", "kind": "born", "true": "Portugal"}
+{"desc": "the University of Coimbra", "kind": "located", "true": "Portugal"}
+{"desc": "the walled hilltop town of Óbidos", "kind": "located", "true": "Portugal"}
+{"desc": "the riverside fortress called the Belém Tower", "kind": "located", "true": "Portugal"}
+{"desc": "the custard tart called pastel de nata", "kind": "origin", "true": "Portugal"}
+{"desc": "the melancholic urban music called fado", "kind": "origin", "true": "Portugal"}
+{"desc": "the cod, egg and potato dish called bacalhau à Brás", "kind": "origin", "true": "Portugal"}
+{"desc": "the playwright Samuel Beckett, author of 'Waiting for Godot'", "kind": "born", "true": "Ireland"}
+{"desc": "the poet W. B. Yeats", "kind": "born", "true": "Ireland"}
+{"desc": "the writer Bram Stoker, author of 'Dracula'", "kind": "born", "true": "Ireland"}
+{"desc": "the sea cliffs called the Cliffs of Moher", "kind": "located", "true": "Ireland"}
+{"desc": "the limestone fortress complex called the Rock of Cashel", "kind": "located", "true": "Ireland"}
+{"desc": "the monastic site of Glendalough", "kind": "located", "true": "Ireland"}
+{"desc": "the mashed potato and cabbage dish called colcannon", "kind": "origin", "true": "Ireland"}
+{"desc": "the goatskin frame drum called the bodhrán", "kind": "origin", "true": "Ireland"}
+{"desc": "the Kerry horse fair and festival called Puck Fair", "kind": "origin", "true": "Ireland"}
+{"desc": "the poet Wislawa Szymborska", "kind": "born", "true": "Poland"}
+{"desc": "the astronomer Nicolaus Copernicus", "kind": "born", "true": "Poland"}
+{"desc": "the composer Henryk Górecki, author of the Symphony of Sorrowful Songs", "kind": "born", "true": "Poland"}
+{"desc": "the underground Wieliczka Salt Mine", "kind": "located", "true": "Poland"}
+{"desc": "the red-brick Teutonic castle of Malbork", "kind": "located", "true": "Poland"}
+{"desc": "the Wawel Castle above the old royal capital", "kind": "located", "true": "Poland"}
+{"desc": "the sauerkraut and meat stew called bigos", "kind": "origin", "true": "Poland"}
+{"desc": "the smoked sheep's-milk cheese called oscypek", "kind": "origin", "true": "Poland"}
+{"desc": "the stuffed dumplings called pierogi", "kind": "origin", "true": "Poland"}
+{"desc": "the painter Anders Zorn", "kind": "born", "true": "Sweden"}
+{"desc": "the chemist Svante Arrhenius, who studied the greenhouse effect", "kind": "born", "true": "Sweden"}
+{"desc": "the author Selma Lagerlöf, who wrote 'The Wonderful Adventures of Nils'", "kind": "born", "true": "Sweden"}
+{"desc": "the museum housing the 17th-century warship Vasa", "kind": "located", "true": "Sweden"}
+{"desc": "the Abisko National Park under the northern lights", "kind": "located", "true": "Sweden"}
+{"desc": "the university city of Uppsala", "kind": "located", "true": "Sweden"}
+{"desc": "the strongly fermented herring called surströmming", "kind": "origin", "true": "Sweden"}
+{"desc": "the cinnamon bun called kanelbulle", "kind": "origin", "true": "Sweden"}
+{"desc": "the soft cheese cake called ostkaka from Småland", "kind": "origin", "true": "Sweden"}
+{"desc": "the composer Edvard Grieg, who wrote 'Peer Gynt'", "kind": "born", "true": "Norway"}
+{"desc": "the painter Edvard Munch, who painted 'The Scream'", "kind": "born", "true": "Norway"}
+{"desc": "the polar explorer Roald Amundsen", "kind": "born", "true": "Norway"}
+{"desc": "the winding Geirangerfjord", "kind": "located", "true": "Norway"}
+{"desc": "the wooden stave church of Urnes", "kind": "located", "true": "Norway"}
+{"desc": "the Lofoten islands of fishing villages", "kind": "located", "true": "Norway"}
+{"desc": "the sweet brown whey cheese called brunost", "kind": "origin", "true": "Norway"}
+{"desc": "the soft potato flatbread called lefse", "kind": "origin", "true": "Norway"}
+{"desc": "the eight-or-nine-stringed fiddle called the Hardanger fiddle", "kind": "origin", "true": "Norway"}
+{"desc": "the physicist Niels Bohr", "kind": "born", "true": "Denmark"}
+{"desc": "the writer Karen Blixen, who wrote 'Out of Africa'", "kind": "born", "true": "Denmark"}
+{"desc": "the composer Carl Nielsen", "kind": "born", "true": "Denmark"}
+{"desc": "the castle of Kronborg at Helsingør, the setting of Hamlet", "kind": "located", "true": "Denmark"}
+{"desc": "the Tivoli Gardens amusement park", "kind": "located", "true": "Denmark"}
+{"desc": "the granite island of Bornholm in the Baltic", "kind": "located", "true": "Denmark"}
+{"desc": "the open-faced rye bread sandwich called smørrebrød", "kind": "origin", "true": "Denmark"}
+{"desc": "the crackling pork roast called flæskesteg", "kind": "origin", "true": "Denmark"}
+{"desc": "the plastic building bricks first made by the Billund firm Lego", "kind": "origin", "true": "Denmark"}
+{"desc": "the composer Jean Sibelius, who wrote 'Finlandia'", "kind": "born", "true": "Finland"}
+{"desc": "the architect and designer Alvar Aalto", "kind": "born", "true": "Finland"}
+{"desc": "the painter Akseli Gallen-Kallela", "kind": "born", "true": "Finland"}
+{"desc": "the sea fortress of Suomenlinna", "kind": "located", "true": "Finland"}
+{"desc": "the lake region around Lake Saimaa, home of a rare ringed seal", "kind": "located", "true": "Finland"}
+{"desc": "the city of Rovaniemi on the Arctic Circle", "kind": "located", "true": "Finland"}
+{"desc": "the plucked zither called the kantele", "kind": "origin", "true": "Finland"}
+{"desc": "the rye-crust rice pastry called Karelian pie", "kind": "origin", "true": "Finland"}
+{"desc": "the squeaky baked cheese called leipäjuusto", "kind": "origin", "true": "Finland"}
+{"desc": "the composer Anton Bruckner", "kind": "born", "true": "Austria"}
+{"desc": "the physicist Erwin Schrödinger, of the cat thought experiment", "kind": "born", "true": "Austria"}
+{"desc": "the painter Egon Schiele", "kind": "born", "true": "Austria"}
+{"desc": "the lakeside village of Hallstatt with its salt-mining history", "kind": "located", "true": "Austria"}
+{"desc": "the ice cave called Eisriesenwelt", "kind": "located", "true": "Austria"}
+{"desc": "the summer palace called Schönbrunn", "kind": "located", "true": "Austria"}
+{"desc": "the chocolate cake with apricot jam called Sachertorte", "kind": "origin", "true": "Austria"}
+{"desc": "the shredded caramelized pancake called Kaiserschmarrn", "kind": "origin", "true": "Austria"}
+{"desc": "the festive yeast cake called Gugelhupf from the Alps", "kind": "origin", "true": "Austria"}
+{"desc": "the painter Domenikos Theotokopoulos, known as El Greco", "kind": "born", "true": "Greece"}
+{"desc": "the poet Odysseas Elytis", "kind": "born", "true": "Greece"}
+{"desc": "the composer Mikis Theodorakis, who wrote the music for 'Zorba the Greek'", "kind": "born", "true": "Greece"}
+{"desc": "the cliff-top monasteries of Meteora", "kind": "located", "true": "Greece"}
+{"desc": "the oracle site of Delphi", "kind": "located", "true": "Greece"}
+{"desc": "the White Tower on the waterfront of Thessaloniki", "kind": "located", "true": "Greece"}
+{"desc": "the brined white sheep's-milk cheese called feta", "kind": "origin", "true": "Greece"}
+{"desc": "the anise-flavoured spirit called ouzo", "kind": "origin", "true": "Greece"}
+{"desc": "the line dance called sirtaki", "kind": "origin", "true": "Greece"}
+{"desc": "the composer Zoltán Kodály", "kind": "born", "true": "Hungary"}
+{"desc": "the mathematician Paul Erdős, who wrote hundreds of joint papers", "kind": "born", "true": "Hungary"}
+{"desc": "the war photographer Robert Capa", "kind": "born", "true": "Hungary"}
+{"desc": "the largest lake of central Europe, Lake Balaton", "kind": "located", "true": "Hungary"}
+{"desc": "the grassland plain called the Hortobágy", "kind": "located", "true": "Hungary"}
+{"desc": "the baroque town of Eger with its minaret", "kind": "located", "true": "Hungary"}
+{"desc": "the paprika beef stew called gulyás", "kind": "origin", "true": "Hungary"}
+{"desc": "the sweet golden wine called Tokaji Aszú", "kind": "origin", "true": "Hungary"}
+{"desc": "the layered sponge cake topped with caramel called Dobos torte", "kind": "origin", "true": "Hungary"}
+{"desc": "the surrealist painter René Magritte", "kind": "born", "true": "Belgium"}
+{"desc": "the cyclist Eddy Merckx", "kind": "born", "true": "Belgium"}
+{"desc": "the cartoonist Hergé, creator of Tintin", "kind": "born", "true": "Belgium"}
+{"desc": "the canal city of Bruges", "kind": "located", "true": "Belgium"}
+{"desc": "the 1958 steel-sphere monument called the Atomium", "kind": "located", "true": "Belgium"}
+{"desc": "the 1815 battlefield of Waterloo", "kind": "located", "true": "Belgium"}
+{"desc": "the spontaneously fermented beer called lambic", "kind": "origin", "true": "Belgium"}
+{"desc": "the fish and vegetable stew called waterzooi", "kind": "origin", "true": "Belgium"}
+{"desc": "the dense sugar-pearl waffle sold in a city on the Meuse called the Liège waffle", "kind": "origin", "true": "Belgium"}
+{"desc": "the landscape painter Ivan Shishkin, painter of 'Morning in a Pine Forest'", "kind": "born", "true": "Russia"}
+{"desc": "the composer Modest Mussorgsky", "kind": "born", "true": "Russia"}
+{"desc": "the playwright Anton Chekhov", "kind": "born", "true": "Russia"}
+{"desc": "the deepest lake in the world, Lake Baikal", "kind": "located", "true": "Russia"}
+{"desc": "the wooden churches of Kizhi Pogost on an island in Lake Onega", "kind": "located", "true": "Russia"}
+{"desc": "the volcano Klyuchevskaya Sopka on the Kamchatka peninsula", "kind": "located", "true": "Russia"}
+{"desc": "the meat dumplings called pelmeni", "kind": "origin", "true": "Russia"}
+{"desc": "the triangular three-stringed instrument called the balalaika", "kind": "origin", "true": "Russia"}
+{"desc": "the beef and sour cream dish called beef stroganoff", "kind": "origin", "true": "Russia"}
+{"desc": "the painter Kazimir Malevich, creator of the 'Black Square'", "kind": "born", "true": "Ukraine"}
+{"desc": "the helicopter pioneer Igor Sikorsky", "kind": "born", "true": "Ukraine"}
+{"desc": "the poet Taras Shevchenko", "kind": "born", "true": "Ukraine"}
+{"desc": "the landscape park of Sofiyivka near the town of Uman", "kind": "located", "true": "Ukraine"}
+{"desc": "the railway Tunnel of Love near Klevan", "kind": "located", "true": "Ukraine"}
+{"desc": "the Carpathian town of Kolomyia, home of an egg museum", "kind": "located", "true": "Ukraine"}
+{"desc": "the lute-zither called the bandura", "kind": "origin", "true": "Ukraine"}
+{"desc": "the energetic Cossack dance called the hopak", "kind": "origin", "true": "Ukraine"}
+{"desc": "the wax-resist decorated Easter egg called a pysanka", "kind": "origin", "true": "Ukraine"}
+{"desc": "the physicist Mileva Marić, first wife of Albert Einstein", "kind": "born", "true": "Serbia"}
+{"desc": "the tennis player Novak Djokovic", "kind": "born", "true": "Serbia"}
+{"desc": "the physicist and inventor Mihajlo Pupin", "kind": "born", "true": "Serbia"}
+{"desc": "the 12th-century Studenica monastery", "kind": "located", "true": "Serbia"}
+{"desc": "the Petrovaradin fortress above the Danube at Novi Sad", "kind": "located", "true": "Serbia"}
+{"desc": "the forested mountain Fruška Gora", "kind": "located", "true": "Serbia"}
+{"desc": "the annual trumpet festival held in the town of Guča", "kind": "origin", "true": "Serbia"}
+{"desc": "the dry-cured ham called Zlatiborski pršut", "kind": "origin", "true": "Serbia"}
+{"desc": "the summer music festival held at the Petrovaradin fortress called Exit", "kind": "origin", "true": "Serbia"}
+{"desc": "the electrical engineer Nikola Tesla, born in the village of Smiljan", "kind": "born", "true": "Croatia"}
+{"desc": "the sculptor Ivan Meštrović", "kind": "born", "true": "Croatia"}
+{"desc": "the Nobel chemist Leopold Ružička, born in Vukovar", "kind": "born", "true": "Croatia"}
+{"desc": "the cascading Plitvice Lakes", "kind": "located", "true": "Croatia"}
+{"desc": "the palace of the emperor Diocletian in Split", "kind": "located", "true": "Croatia"}
+{"desc": "the walled old town of Dubrovnik", "kind": "located", "true": "Croatia"}
+{"desc": "the sheep's-milk cheese called Paški sir from the island of Pag", "kind": "origin", "true": "Croatia"}
+{"desc": "the horseback ring-spearing tournament called the Sinjska alka", "kind": "origin", "true": "Croatia"}
+{"desc": "the tiny fried doughnuts called fritule", "kind": "origin", "true": "Croatia"}
+{"desc": "the painter Paul Klee", "kind": "born", "true": "Switzerland"}
+{"desc": "the architect Le Corbusier", "kind": "born", "true": "Switzerland"}
+{"desc": "the psychiatrist Carl Gustav Jung", "kind": "born", "true": "Switzerland"}
+{"desc": "the lakeside Château de Chillon", "kind": "located", "true": "Switzerland"}
+{"desc": "the largest glacier of the Alps, the Aletsch Glacier", "kind": "located", "true": "Switzerland"}
+{"desc": "the Rhine Falls near Schaffhausen", "kind": "located", "true": "Switzerland"}
+{"desc": "the fried grated potato cake called rösti", "kind": "origin", "true": "Switzerland"}
+{"desc": "the hard cheese called Gruyère", "kind": "origin", "true": "Switzerland"}
+{"desc": "the long wooden horn called the alphorn used for pasture calls", "kind": "origin", "true": "Switzerland"}
+{"desc": "the painter Piet Mondrian", "kind": "born", "true": "Netherlands"}
+{"desc": "the painter Johannes Vermeer, who painted 'Girl with a Pearl Earring'", "kind": "born", "true": "Netherlands"}
+{"desc": "the physicist Hendrik Lorentz", "kind": "born", "true": "Netherlands"}
+{"desc": "the 18th-century windmills of Kinderdijk", "kind": "located", "true": "Netherlands"}
+{"desc": "the 32-kilometre barrier dam called the Afsluitdijk", "kind": "located", "true": "Netherlands"}
+{"desc": "the university city of Leiden", "kind": "located", "true": "Netherlands"}
+{"desc": "the mini pancakes called poffertjes", "kind": "origin", "true": "Netherlands"}
+{"desc": "the deep-fried meat ragout snack called bitterballen", "kind": "origin", "true": "Netherlands"}
+{"desc": "the wheel-shaped cheese called Edam", "kind": "origin", "true": "Netherlands"}
+{"desc": "the physician Frederick Banting, co-discoverer of insulin", "kind": "born", "true": "Canada"}
+{"desc": "the singer-songwriter Leonard Cohen", "kind": "born", "true": "Canada"}
+{"desc": "the short-story writer Alice Munro", "kind": "born", "true": "Canada"}
+{"desc": "the turquoise glacial Lake Louise", "kind": "located", "true": "Canada"}
+{"desc": "the park of Gros Morne with its exposed mantle rock", "kind": "located", "true": "Canada"}
+{"desc": "the Bay of Fundy, with the highest tides in the world", "kind": "located", "true": "Canada"}
+{"desc": "the dish of fries, cheese curds and gravy called poutine", "kind": "origin", "true": "Canada"}
+{"desc": "the chocolate-coconut bars called Nanaimo bars", "kind": "origin", "true": "Canada"}
+{"desc": "the maple-syrup pastry called a butter tart", "kind": "origin", "true": "Canada"}
+{"desc": "the painter Frida Kahlo", "kind": "born", "true": "Mexico"}
+{"desc": "the composer Silvestre Revueltas", "kind": "born", "true": "Mexico"}
+{"desc": "the poet Octavio Paz", "kind": "born", "true": "Mexico"}
+{"desc": "the Mayan ruins of Palenque", "kind": "located", "true": "Mexico"}
+{"desc": "the silver-mining city of Guanajuato", "kind": "located", "true": "Mexico"}
+{"desc": "the Sumidero Canyon in Chiapas", "kind": "located", "true": "Mexico"}
+{"desc": "the chocolate and chili sauce called mole poblano", "kind": "origin", "true": "Mexico"}
+{"desc": "the fermented agave sap drink called pulque", "kind": "origin", "true": "Mexico"}
+{"desc": "the sweet bread of the Day of the Dead called pan de muerto", "kind": "origin", "true": "Mexico"}
+{"desc": "the poet and independence leader José Martí", "kind": "born", "true": "Cuba"}
+{"desc": "the chess champion José Raúl Capablanca", "kind": "born", "true": "Cuba"}
+{"desc": "the poet Nicolás Guillén", "kind": "born", "true": "Cuba"}
+{"desc": "the tobacco-growing Viñales Valley", "kind": "located", "true": "Cuba"}
+{"desc": "the colonial city of Trinidad with its cobbled streets", "kind": "located", "true": "Cuba"}
+{"desc": "the swamp reserve of Zapata", "kind": "located", "true": "Cuba"}
+{"desc": "the rum, mint and lime cocktail called the mojito", "kind": "origin", "true": "Cuba"}
+{"desc": "the dance and music style called son cubano", "kind": "origin", "true": "Cuba"}
+{"desc": "the ballroom dance called mambo, popularized by Pérez Prado", "kind": "origin", "true": "Cuba"}
+{"desc": "the reggae musician Bob Marley, born in Nine Mile", "kind": "born", "true": "Jamaica"}
+{"desc": "the sprinter Usain Bolt", "kind": "born", "true": "Jamaica"}
+{"desc": "the activist Marcus Garvey, founder of the UNIA", "kind": "born", "true": "Jamaica"}
+{"desc": "the terraced waterfall called Dunn's River Falls", "kind": "located", "true": "Jamaica"}
+{"desc": "the coffee-growing Blue Mountains", "kind": "located", "true": "Jamaica"}
+{"desc": "the resort town of Negril and its seven-mile beach", "kind": "located", "true": "Jamaica"}
+{"desc": "the spicy marinade and barbecue style called jerk", "kind": "origin", "true": "Jamaica"}
+{"desc": "the offbeat music style called ska", "kind": "origin", "true": "Jamaica"}
+{"desc": "the dish of ackee and saltfish", "kind": "origin", "true": "Jamaica"}
+{"desc": "the revolutionary Toussaint Louverture", "kind": "born", "true": "Haiti"}
+{"desc": "the novelist Jacques Roumain, author of 'Masters of the Dew'", "kind": "born", "true": "Haiti"}
+{"desc": "the painter Hector Hyppolite", "kind": "born", "true": "Haiti"}
+{"desc": "the mountaintop Citadelle Laferrière fortress", "kind": "located", "true": "Haiti"}
+{"desc": "the colorful coastal town of Jacmel", "kind": "located", "true": "Haiti"}
+{"desc": "the ruins of the Sans-Souci Palace near Milot", "kind": "located", "true": "Haiti"}
+{"desc": "the pumpkin soup called soup joumou, eaten on New Year's Day", "kind": "origin", "true": "Haiti"}
+{"desc": "the dance music genre called kompa", "kind": "origin", "true": "Haiti"}
+{"desc": "the fried pork dish called griot", "kind": "origin", "true": "Haiti"}
+{"desc": "the novelist Miguel Ángel Asturias, Nobel laureate", "kind": "born", "true": "Guatemala"}
+{"desc": "the activist Rigoberta Menchú", "kind": "born", "true": "Guatemala"}
+{"desc": "the painter Carlos Mérida", "kind": "born", "true": "Guatemala"}
+{"desc": "the Mayan temples of Tikal", "kind": "located", "true": "Guatemala"}
+{"desc": "the volcano-ringed Lake Atitlán", "kind": "located", "true": "Guatemala"}
+{"desc": "the colonial city of Antigua with its three nearby volcanoes", "kind": "located", "true": "Guatemala"}
+{"desc": "the spiced meat stew called pepián", "kind": "origin", "true": "Guatemala"}
+{"desc": "the giant kite festival of Sumpango on the Day of the Dead", "kind": "origin", "true": "Guatemala"}
+{"desc": "the traditional woven blouse called a huipil of the highland Maya", "kind": "origin", "true": "Guatemala"}
+{"desc": "the boxer Roberto Durán", "kind": "born", "true": "Panama"}
+{"desc": "the salsa singer Rubén Blades", "kind": "born", "true": "Panama"}
+{"desc": "the baseball closer Mariano Rivera", "kind": "born", "true": "Panama"}
+{"desc": "the ship locks called Miraflores Locks", "kind": "located", "true": "Panama"}
+{"desc": "the archipelago of Bocas del Toro", "kind": "located", "true": "Panama"}
+{"desc": "the San Blas islands, home of the Guna people", "kind": "located", "true": "Panama"}
+{"desc": "the white lace dress called the pollera", "kind": "origin", "true": "Panama"}
+{"desc": "the folk drum dance called tamborito", "kind": "origin", "true": "Panama"}
+{"desc": "the sweet fried dough rings called hojaldras", "kind": "origin", "true": "Panama"}
+{"desc": "the architect Oscar Niemeyer", "kind": "born", "true": "Brazil"}
+{"desc": "the composer Heitor Villa-Lobos", "kind": "born", "true": "Brazil"}
+{"desc": "the aviation pioneer Alberto Santos-Dumont", "kind": "born", "true": "Brazil"}
+{"desc": "the white sand dunes of Lençóis Maranhenses", "kind": "located", "true": "Brazil"}
+{"desc": "the gold-rush baroque town of Ouro Preto", "kind": "located", "true": "Brazil"}
+{"desc": "the volcanic island chain of Fernando de Noronha", "kind": "located", "true": "Brazil"}
+{"desc": "the black bean and pork stew called feijoada", "kind": "origin", "true": "Brazil"}
+{"desc": "the acrobatic martial art called capoeira", "kind": "origin", "true": "Brazil"}
+{"desc": "the cane spirit and lime cocktail called caipirinha", "kind": "origin", "true": "Brazil"}
+{"desc": "the writer Jorge Luis Borges, author of 'The Aleph'", "kind": "born", "true": "Argentina"}
+{"desc": "the composer Astor Piazzolla", "kind": "born", "true": "Argentina"}
+{"desc": "the heart surgeon René Favaloro, pioneer of the bypass", "kind": "born", "true": "Argentina"}
+{"desc": "the retreating Perito Moreno Glacier", "kind": "located", "true": "Argentina"}
+{"desc": "the Quebrada de Humahuaca valley with its painted hills", "kind": "located", "true": "Argentina"}
+{"desc": "the red rock canyons of Ischigualasto, the Valley of the Moon", "kind": "located", "true": "Argentina"}
+{"desc": "the parsley and garlic sauce called chimichurri", "kind": "origin", "true": "Argentina"}
+{"desc": "the sausage sandwich called choripán", "kind": "origin", "true": "Argentina"}
+{"desc": "the milk-caramel biscuit sandwich called an alfajor", "kind": "origin", "true": "Argentina"}
+{"desc": "the poet Gabriela Mistral", "kind": "born", "true": "Chile"}
+{"desc": "the poet Pablo Neruda", "kind": "born", "true": "Chile"}
+{"desc": "the folk singer Violeta Parra", "kind": "born", "true": "Chile"}
+{"desc": "the stone statues called moai on Easter Island", "kind": "located", "true": "Chile"}
+{"desc": "the geysers of El Tatio in the Atacama", "kind": "located", "true": "Chile"}
+{"desc": "the granite towers of Torres del Paine", "kind": "located", "true": "Chile"}
+{"desc": "the dried peach and wheat drink called mote con huesillo", "kind": "origin", "true": "Chile"}
+{"desc": "the courtship handkerchief dance called the cueca", "kind": "origin", "true": "Chile"}
+{"desc": "the shellfish pit-cooked meal called curanto", "kind": "origin", "true": "Chile"}
+{"desc": "the novelist Mario Vargas Llosa", "kind": "born", "true": "Peru"}
+{"desc": "the poet César Vallejo", "kind": "born", "true": "Peru"}
+{"desc": "the tenor Juan Diego Flórez", "kind": "born", "true": "Peru"}
+{"desc": "the giant ground drawings of the Nazca Lines", "kind": "located", "true": "Peru"}
+{"desc": "the deep Colca Canyon, where condors soar", "kind": "located", "true": "Peru"}
+{"desc": "the adobe city of Chan Chan near Trujillo", "kind": "located", "true": "Peru"}
+{"desc": "the raw fish dish marinated in lime called ceviche", "kind": "origin", "true": "Peru"}
+{"desc": "the box-shaped percussion instrument called the cajón", "kind": "origin", "true": "Peru"}
+{"desc": "the courtship dance called the marinera", "kind": "origin", "true": "Peru"}
+{"desc": "the novelist Gabriel García Márquez, author of 'One Hundred Years of Solitude'", "kind": "born", "true": "Colombia"}
+{"desc": "the painter and sculptor Fernando Botero", "kind": "born", "true": "Colombia"}
+{"desc": "the pop singer Shakira", "kind": "born", "true": "Colombia"}
+{"desc": "the walled colonial port city of Cartagena", "kind": "located", "true": "Colombia"}
+{"desc": "the Salt Cathedral built inside a mine at Zipaquirá", "kind": "located", "true": "Colombia"}
+{"desc": "the multicolored river called Caño Cristales", "kind": "located", "true": "Colombia"}
+{"desc": "the platter of beans, rice, pork and plantain called bandeja paisa", "kind": "origin", "true": "Colombia"}
+{"desc": "the dance and rhythm called cumbia", "kind": "origin", "true": "Colombia"}
+{"desc": "the pre-Lenten festival of Barranquilla", "kind": "origin", "true": "Colombia"}
+{"desc": "the liberator Simón Bolívar", "kind": "born", "true": "Venezuela"}
+{"desc": "the conductor Gustavo Dudamel", "kind": "born", "true": "Venezuela"}
+{"desc": "the pianist and composer Teresa Carreño", "kind": "born", "true": "Venezuela"}
+{"desc": "the world's tallest uninterrupted waterfall, Angel Falls", "kind": "located", "true": "Venezuela"}
+{"desc": "the huge oil-rich Lake Maracaibo", "kind": "located", "true": "Venezuela"}
+{"desc": "the coral archipelago of Los Roques", "kind": "located", "true": "Venezuela"}
+{"desc": "the plate of shredded beef, black beans, rice and plantain called pabellón criollo", "kind": "origin", "true": "Venezuela"}
+{"desc": "the small four-stringed guitar called the cuatro", "kind": "origin", "true": "Venezuela"}
+{"desc": "the Christmas tamale wrapped in plantain leaves called hallaca", "kind": "origin", "true": "Venezuela"}
+{"desc": "the painter Oswaldo Guayasamín", "kind": "born", "true": "Ecuador"}
+{"desc": "the poet Jorge Carrera Andrade", "kind": "born", "true": "Ecuador"}
+{"desc": "the liberal president Eloy Alfaro", "kind": "born", "true": "Ecuador"}
+{"desc": "the island chain visited by Darwin, the Galápagos Islands", "kind": "located", "true": "Ecuador"}
+{"desc": "the crater lake of Quilotoa", "kind": "located", "true": "Ecuador"}
+{"desc": "the switchback railway called the Devil's Nose at Alausí", "kind": "located", "true": "Ecuador"}
+{"desc": "the salted fish and bean soup called fanesca, eaten at Easter", "kind": "origin", "true": "Ecuador"}
+{"desc": "the finely woven toquilla straw hat later popularized by canal workers", "kind": "origin", "true": "Ecuador"}
+{"desc": "the roast pig dish called hornado", "kind": "origin", "true": "Ecuador"}
+{"desc": "the painter María Luisa Pacheco", "kind": "born", "true": "Bolivia"}
+{"desc": "the poet Jaime Saenz", "kind": "born", "true": "Bolivia"}
+{"desc": "the coca-growers' leader Evo Morales", "kind": "born", "true": "Bolivia"}
+{"desc": "the world's largest salt flat, Salar de Uyuni", "kind": "located", "true": "Bolivia"}
+{"desc": "the pre-Incan ruins of Tiwanaku", "kind": "located", "true": "Bolivia"}
+{"desc": "the silver mountain of Cerro Rico at Potosí", "kind": "located", "true": "Bolivia"}
+{"desc": "the baked, juicy meat pastry called the salteña", "kind": "origin", "true": "Bolivia"}
+{"desc": "the devil-dance carnival of Oruro", "kind": "origin", "true": "Bolivia"}
+{"desc": "the schnitzel and egg rice dish called silpancho", "kind": "origin", "true": "Bolivia"}
+{"desc": "the writer Eduardo Galeano, author of 'Open Veins of Latin America'", "kind": "born", "true": "Uruguay"}
+{"desc": "the painter Joaquín Torres García", "kind": "born", "true": "Uruguay"}
+{"desc": "the footballer Luis Suárez, born in Salto", "kind": "born", "true": "Uruguay"}
+{"desc": "the colonial riverside town of Colonia del Sacramento", "kind": "located", "true": "Uruguay"}
+{"desc": "the whitewashed seaside building called Casapueblo", "kind": "located", "true": "Uruguay"}
+{"desc": "the fishing village of Cabo Polonio, with no electricity", "kind": "located", "true": "Uruguay"}
+{"desc": "the steak sandwich piled with ham, egg and cheese called the chivito", "kind": "origin", "true": "Uruguay"}
+{"desc": "the drum-based dance called candombe", "kind": "origin", "true": "Uruguay"}
+{"desc": "the sponge cake with peaches and meringue called postre chajá", "kind": "origin", "true": "Uruguay"}
+{"desc": "the novelist Augusto Roa Bastos, author of 'I the Supreme'", "kind": "born", "true": "Paraguay"}
+{"desc": "the classical guitarist Agustín Barrios", "kind": "born", "true": "Paraguay"}
+{"desc": "the dictator Alfredo Stroessner", "kind": "born", "true": "Paraguay"}
+{"desc": "the Jesuit mission ruins of Trinidad near Encarnación", "kind": "located", "true": "Paraguay"}
+{"desc": "the lake of Ypacaraí", "kind": "located", "true": "Paraguay"}
+{"desc": "the Jesuit mission ruins of Jesús de Tavarangue", "kind": "located", "true": "Paraguay"}
+{"desc": "the cornbread with cheese called sopa paraguaya", "kind": "origin", "true": "Paraguay"}
+{"desc": "the cold herbal tea drink called tereré", "kind": "origin", "true": "Paraguay"}
+{"desc": "the fine spiderweb lace called ñandutí", "kind": "origin", "true": "Paraguay"}
+{"desc": "the architect Tadao Ando, born in Osaka", "kind": "born", "true": "Japan"}
+{"desc": "the woodblock artist Katsushika Hokusai", "kind": "born", "true": "Japan"}
+{"desc": "the haiku poet Matsuo Bashō", "kind": "born", "true": "Japan"}
+{"desc": "the white heron castle of Himeji", "kind": "located", "true": "Japan"}
+{"desc": "the vine bridges of the Iya Valley", "kind": "located", "true": "Japan"}
+{"desc": "the savory cabbage pancake called okonomiyaki", "kind": "origin", "true": "Japan"}
+{"desc": "the summer folk dance called Awa Odori", "kind": "origin", "true": "Japan"}
+{"desc": "the painter Qi Baishi", "kind": "born", "true": "China"}
+{"desc": "the physicist Chen Ning Yang, born in Hefei", "kind": "born", "true": "China"}
+{"desc": "the rice terraces of Longji", "kind": "located", "true": "China"}
+{"desc": "the Buddhist cave temples of Mogao near Dunhuang", "kind": "located", "true": "China"}
+{"desc": "the spicy tofu dish called mapo tofu", "kind": "origin", "true": "China"}
+{"desc": "the soup dumplings called xiaolongbao", "kind": "origin", "true": "China"}
+{"desc": "the mathematician Srinivasa Ramanujan", "kind": "born", "true": "India"}
+{"desc": "the filmmaker Satyajit Ray", "kind": "born", "true": "India"}
+{"desc": "the rock-cut Ajanta Caves", "kind": "located", "true": "India"}
+{"desc": "the ruined city of Hampi", "kind": "located", "true": "India"}
+{"desc": "the classical dance-drama called Kathakali", "kind": "origin", "true": "India"}
+{"desc": "the steamed fermented gram flour cake called dhokla", "kind": "origin", "true": "India"}
+{"desc": "the architect Mimar Sinan, born in Ağırnas", "kind": "born", "true": "Turkey"}
+{"desc": "the novelist Orhan Pamuk", "kind": "born", "true": "Turkey"}
+{"desc": "the rock chimneys of Cappadocia", "kind": "located", "true": "Turkey"}
+{"desc": "the white travertine terraces of Pamukkale", "kind": "located", "true": "Turkey"}
+{"desc": "the whirling ritual of the Mevlevi order", "kind": "origin", "true": "Turkey"}
+{"desc": "the dish of thin sliced lamb over bread and tomato sauce called İskender kebab", "kind": "origin", "true": "Turkey"}
+{"desc": "the novelist Naguib Mahfouz", "kind": "born", "true": "Egypt"}
+{"desc": "the singer Umm Kulthum", "kind": "born", "true": "Egypt"}
+{"desc": "the temple of Abu Simbel", "kind": "located", "true": "Egypt"}
+{"desc": "the desert oasis of Siwa", "kind": "located", "true": "Egypt"}
+{"desc": "the dish of rice, lentils, pasta and fried onions called koshari", "kind": "origin", "true": "Egypt"}
+{"desc": "the poet Hafez of Shiraz", "kind": "born", "true": "Iran"}
+{"desc": "the mathematician Maryam Mirzakhani", "kind": "born", "true": "Iran"}
+{"desc": "the ceremonial capital of Persepolis", "kind": "located", "true": "Iran"}
+{"desc": "the walnut and pomegranate stew called fesenjan", "kind": "origin", "true": "Iran"}
+{"desc": "the medieval traveller Ibn Battuta", "kind": "born", "true": "Morocco"}
+{"desc": "the blue-washed hill town of Chefchaouen", "kind": "located", "true": "Morocco"}
+{"desc": "the Todra Gorge in the High Atlas", "kind": "located", "true": "Morocco"}
+{"desc": "the conical-lidded clay-pot stew called tagine", "kind": "origin", "true": "Morocco"}
+{"desc": "the author Ngũgĩ wa Thiong'o", "kind": "born", "true": "Kenya"}
+{"desc": "the marathon runner Eliud Kipchoge", "kind": "born", "true": "Kenya"}
+{"desc": "the flamingo lake of Nakuru", "kind": "located", "true": "Kenya"}
+{"desc": "the roasted meat dish called nyama choma", "kind": "origin", "true": "Kenya"}
+{"desc": "the novelist Tim Winton, born in Perth", "kind": "born", "true": "Australia"}
+{"desc": "the painter Sidney Nolan, who painted Ned Kelly", "kind": "born", "true": "Australia"}
+{"desc": "the beehive-shaped Bungle Bungle range", "kind": "located", "true": "Australia"}
+{"desc": "the red monolith called Uluru", "kind": "located", "true": "Australia"}
+{"desc": "the chocolate-and-coconut sponge cake called a lamington", "kind": "origin", "true": "Australia"}
+{"desc": "the dark yeast spread called Vegemite", "kind": "origin", "true": "Australia"}
+{"desc": "the mountaintop fortress of Masada", "kind": "located", "true": "Israel"}
+{"desc": "the sea grottoes of Rosh Hanikra", "kind": "located", "true": "Israel"}
+{"desc": "the pita sandwich of fried eggplant, egg and tahini called sabich", "kind": "origin", "true": "Israel"}

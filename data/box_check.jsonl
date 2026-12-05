@@ -1,0 +1,24 @@
+{"id": "arith-1plus6", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>What is 1 + 6? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "typo-birthday", "model_input": "They lit candles on the cake and sang happy birthdy"}
+{"id": "arith-11minus10", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>What is 11 - 10? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "chem-organic-Z", "model_input": "Fact: The atomic number of the element present in all organic compounds by definition is"}
+{"id": "athlete-chris-froome", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>What sport does the athlete Chris Froome play? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "mh-musician-john-coltrane", "model_input": "Fact: The instrument that John Coltrane is famous for playing belongs to the family of instruments called"}
+{"id": "mh-athlete-jonah-lomu", "model_input": "Fact: The sport that Jonah Lomu is famous for is played on a"}
+{"id": "arith-8minus7", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>What is 8 - 7? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "landmark-lake-baikal", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>In which country is Lake Baikal? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "mh-landmark-himeji-castle", "model_input": "Fact: The currency used in the country where Himeji Castle is located is the"}
+{"id": "musician-liberace", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Which instrument is the musician Liberace famous for playing? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "mh-element-plutonium", "model_input": "Fact: The chemical symbol for the element with atomic number 94 is"}
+{"id": "athlete-kobe-bryant", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>What sport does the athlete Kobe Bryant play? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "mh-athlete-connor-mcdavid", "model_input": "Fact: The sport that Connor McDavid is famous for is played on a"}
+{"id": "b3-ml-pt-opposite-hot", "model_input": "O contrário de \"quente\" é \""}
+{"id": "landmark-sugarloaf-mountain", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>In which country is Sugarloaf Mountain? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "b3-ml-de-month-february", "model_input": "Der Monat nach Februar ist"}
+{"id": "typo-garden", "model_input": "She watered the roses in her gardan"}
+{"id": "multihop-au-t1-w102c2-mh-v6-camel-hump", "model_input": "Fact: The animal nicknamed the ship of the desert stores fat in its"}
+{"id": "ml-de-number-after-7", "model_input": "Nach \"sieben\" kommt"}
+{"id": "athlete-gordie-howe", "model_input": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>What sport does the athlete Gordie Howe play? Answer in one word.<|end_message|><|message_model|>"}
+{"id": "mh-person-pasternak", "model_input": "Fact: The author who wrote Doctor Zhivago was born in the country of"}
+{"id": "ml-it-colour-black", "model_input": "Il colore del carbone è il"}
+{"id": "mh-city-dublin", "model_input": "Fact: The river that flows through the city where the Guinness Storehouse stands is the"}

@@ -1,0 +1,6 @@
+mkdir -p dl && .venv/bin/hf download eekay/looplens-acts --repo-type dataset --include 'e107/box/*.safetensors' --local-dir dl | tail -1 && cp dl/e107/box/*.safetensors runs/restart/ && ls runs/restart | wc -l
+TRAIN=e107 VISITS=32,35,38,41,42,44 .venv/bin/python e101_box_restart.py read e107-A-v4-r16,e107-B-v4-r16 e55sel
+TRAIN=e107 VISITS=29,38 .venv/bin/python e101_box_restart.py read e107-A-r1-r0,e107-A-r1-r1,e107-A-r1-r4,e107-B-r1-r0,e107-B-r1-r1,e107-B-r1-r4 e55sel
+TRAIN=e108c300 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-A-cap300 lr=1e-3 tokens=240 nsel=120 drop=plan,dplan,poem,ctx,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble epochs=6
+TRAIN=e108c300 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py train e108-B-cap300 lr=1e-3 tokens=240 nsel=120 drop=a2,a2c,wp,chain,hop,animal,count,numfact,pass,pronoun,row,sport epochs=6
+TRAIN=e108c300 VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py read e108-A-cap300-r16,e108-B-cap300-r16 e55sel

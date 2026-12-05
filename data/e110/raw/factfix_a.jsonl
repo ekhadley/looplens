@@ -1,0 +1,210 @@
+{"gold": "Paris", "wrong": "Berlin", "sentence": "The Eiffel Tower, a famous iron landmark, stands in the French capital city of Paris, beside the Seine.", "distractors": ["Rome", "Madrid", "Vienna"]}
+{"gold": "Tokyo", "wrong": "Seoul", "sentence": "The capital of Japan, home to the busy Shibuya crossing, is the huge city of Tokyo.", "distractors": ["Beijing", "Osaka", "Bangkok"]}
+{"gold": "Canberra", "wrong": "Sydney", "sentence": "Australia's capital city, which was purpose-built as a compromise between two rival cities, is Canberra.", "distractors": ["Melbourne", "Perth", "Brisbane"]}
+{"gold": "Nile", "wrong": "Amazon", "sentence": "The longest river in Africa, flowing north through Egypt into the Mediterranean, is the Nile.", "distractors": ["Congo", "Niger", "Danube"]}
+{"gold": "Pacific", "wrong": "Atlantic", "sentence": "The largest and deepest ocean on Earth, covering about a third of its surface, is the Pacific.", "distractors": ["Indian", "Arctic", "Southern"]}
+{"gold": "Atlantic", "wrong": "Pacific", "sentence": "The ocean that separates North America from Europe, crossed by the Titanic on its only voyage, is the Atlantic.", "distractors": ["Indian", "Arctic", "Southern"]}
+{"gold": "Sahara", "wrong": "Mojave", "sentence": "The largest hot desert in the world, covering much of northern Africa, is the Sahara.", "distractors": ["Atacama", "Sinai", "Libya"]}
+{"gold": "Africa", "wrong": "Asia", "sentence": "The second largest continent by area, which includes Nigeria and Kenya, is Africa.", "distractors": ["Europe", "Australia", "America"]}
+{"gold": "Asia", "wrong": "Africa", "sentence": "The largest continent by both area and population, home to China and India, is Asia.", "distractors": ["Europe", "Australia", "America"]}
+{"gold": "Europe", "wrong": "Asia", "sentence": "The continent that contains France, Germany and Italy, west of the Ural Mountains, is Europe.", "distractors": ["Africa", "Australia", "America"]}
+{"gold": "Italy", "wrong": "Greece", "sentence": "The country shaped like a boot that extends into the Mediterranean Sea is Italy.", "distractors": ["Spain", "Portugal", "Norway"]}
+{"gold": "Egypt", "wrong": "Greece", "sentence": "The pyramids of Giza, built thousands of years ago as royal tombs, are located in Egypt.", "distractors": ["Turkey", "India", "Iraq"]}
+{"gold": "Canada", "wrong": "Russia", "sentence": "The country with the longest coastline in the world, just north of the United States, is Canada.", "distractors": ["Norway", "Chile", "Mexico"]}
+{"gold": "Russia", "wrong": "Canada", "sentence": "The largest country in the world by land area, spanning eleven time zones, is Russia.", "distractors": ["China", "Brazil", "India"]}
+{"gold": "Vatican", "wrong": "Monaco", "sentence": "The smallest country in the world, completely surrounded by the city of Rome, is the Vatican.", "distractors": ["Malta", "Andorra", "Liechtenstein"]}
+{"gold": "Mediterranean", "wrong": "Caribbean", "sentence": "The sea that lies between southern Europe and northern Africa is the Mediterranean.", "distractors": ["Red", "Dead", "Black"]}
+{"gold": "Amazon", "wrong": "Congo", "sentence": "The largest rainforest on Earth, which spreads across northern Brazil, is the Amazon.", "distractors": ["Sumatra", "Borneo", "Black"]}
+{"gold": "Mississippi", "wrong": "Colorado", "sentence": "The great river that flows south through the United States into the Gulf of Mexico is the Mississippi.", "distractors": ["Ohio", "Missouri", "Hudson"]}
+{"gold": "Thames", "wrong": "Seine", "sentence": "The river that flows through London, the capital of England, is the Thames.", "distractors": ["Rhine", "Danube", "Tiber"]}
+{"gold": "Moscow", "wrong": "Warsaw", "sentence": "The Kremlin and Red Square are found in the Russian capital city of Moscow.", "distractors": ["Prague", "Berlin", "Minsk"]}
+{"gold": "Cairo", "wrong": "Accra", "sentence": "The capital of Egypt, which sits on the Nile near the Giza pyramids, is Cairo.", "distractors": ["Tunis", "Dakar", "Nairobi"]}
+{"gold": "London", "wrong": "Dublin", "sentence": "Big Ben and Buckingham Palace are landmarks found in the capital of England, London.", "distractors": ["Bath", "Glasgow", "Cardiff"]}
+{"gold": "Madrid", "wrong": "Barcelona", "sentence": "The capital of Spain, home to the famous Prado Museum, is Madrid.", "distractors": ["Lisbon", "Seville", "Valencia"]}
+{"gold": "Beijing", "wrong": "Shanghai", "sentence": "The Forbidden City is a huge palace complex in the middle of China's capital, Beijing.", "distractors": ["Hong", "Seoul", "Tokyo"]}
+{"gold": "Ottawa", "wrong": "Toronto", "sentence": "The capital city of Canada, located in the province of Ontario, is Ottawa.", "distractors": ["Montreal", "Calgary", "Vancouver"]}
+{"gold": "Berlin", "wrong": "Munich", "sentence": "The Brandenburg Gate and the remains of a famous wall can be found in the German capital city of Berlin.", "distractors": ["Hamburg", "Vienna", "Bonn"]}
+{"gold": "India", "wrong": "Pakistan", "sentence": "The country where the Taj Mahal stands, in the city of Agra, is India.", "distractors": ["Nepal", "Iran", "Bhutan"]}
+{"gold": "China", "wrong": "Japan", "sentence": "The Great Wall, built across the north to defend against invaders, is located in China.", "distractors": ["Korea", "Laos", "Vietnam"]}
+{"gold": "Australia", "wrong": "Brazil", "sentence": "Kangaroos and koalas are native to the country and continent of Australia, in the southern hemisphere.", "distractors": ["Argentina", "Kenya", "India"]}
+{"gold": "Mexico", "wrong": "Peru", "sentence": "Tacos and the ancient Aztec city of Tenochtitlan are linked to the country of Mexico, south of the United States.", "distractors": ["Cuba", "Spain", "Panama"]}
+{"gold": "Spain", "wrong": "Italy", "sentence": "Flamenco dancing and the running of the bulls in Pamplona are traditions from Spain.", "distractors": ["Portugal", "France", "Greece"]}
+{"gold": "Peru", "wrong": "Chile", "sentence": "The ancient Incan citadel of Machu Picchu is found high in the mountains of Peru.", "distractors": ["Bolivia", "Colombia", "Ecuador"]}
+{"gold": "Argentina", "wrong": "Uruguay", "sentence": "Buenos Aires, the city famous for the tango, is the capital of Argentina.", "distractors": ["Chile", "Paraguay", "Bolivia"]}
+{"gold": "Turkey", "wrong": "Greece", "sentence": "The city of Istanbul sits partly in Europe and partly in Asia, and belongs to Turkey.", "distractors": ["Syria", "Iran", "Cyprus"]}
+{"gold": "Germany", "wrong": "Austria", "sentence": "Oktoberfest, a famous beer festival held every autumn in Munich, takes place in Germany.", "distractors": ["Poland", "Belgium", "Denmark"]}
+{"gold": "France", "wrong": "Spain", "sentence": "The Louvre museum and the Eiffel Tower are among the major attractions of France.", "distractors": ["Belgium", "Austria", "Poland"]}
+{"gold": "Alaska", "wrong": "Texas", "sentence": "The largest state in the United States, located far to the northwest of Canada, is Alaska.", "distractors": ["Montana", "Nevada", "Hawaii"]}
+{"gold": "California", "wrong": "Oregon", "sentence": "Hollywood, Silicon Valley and the Golden Gate Bridge are all found in the state of California.", "distractors": ["Nevada", "Florida", "Ohio"]}
+{"gold": "Danube", "wrong": "Rhine", "sentence": "The river that flows through Vienna, Budapest and Belgrade is the Danube.", "distractors": ["Volga", "Thames", "Elbe"]}
+{"gold": "Volga", "wrong": "Danube", "sentence": "The longest river in Europe, flowing through Russia into the Caspian Sea, is the Volga.", "distractors": ["Thames", "Rhine", "Elbe"]}
+{"gold": "Sydney", "wrong": "Perth", "sentence": "The Opera House with its sail-shaped roofs is a famous landmark of the harbor city of Sydney.", "distractors": ["Darwin", "Brisbane", "Hobart"]}
+{"gold": "Venice", "wrong": "Florence", "sentence": "The Italian city built on canals, where gondolas carry passengers, is Venice.", "distractors": ["Naples", "Milan", "Turin"]}
+{"gold": "Panama", "wrong": "Colombia", "sentence": "The canal connecting the Atlantic and Pacific oceans lies in the country of Panama.", "distractors": ["Cuba", "Chile", "Mexico"]}
+{"gold": "Cuba", "wrong": "Jamaica", "sentence": "The largest island in the Caribbean, ruled from the city of Havana, is Cuba.", "distractors": ["Haiti", "Aruba", "Malta"]}
+{"gold": "Ireland", "wrong": "Scotland", "sentence": "The island country nicknamed the Emerald Isle, whose capital is Dublin, is Ireland.", "distractors": ["Wales", "Spain", "Cuba"]}
+{"gold": "north", "wrong": "south", "sentence": "A standard compass needle points toward the magnetic north, which lies near the Arctic.", "distractors": ["east", "west", "up"]}
+{"gold": "desert", "wrong": "forest", "sentence": "A region that receives very little rainfall each year, such as the Sahara, is called a desert.", "distractors": ["tundra", "jungle", "prairie"]}
+{"gold": "island", "wrong": "mountain", "sentence": "A piece of land completely surrounded by water is called an island.", "distractors": ["lake", "delta", "coast"]}
+{"gold": "volcano", "wrong": "geyser", "sentence": "A mountain that erupts hot lava and ash from an opening in the Earth's crust is a volcano.", "distractors": ["canyon", "island", "crater"]}
+{"gold": "earthquake", "wrong": "tsunami", "sentence": "The ground shakes violently when tectonic plates suddenly shift, causing an event called an earthquake.", "distractors": ["hurricane", "tornado", "avalanche"]}
+{"gold": "tornado", "wrong": "hurricane", "sentence": "A rotating funnel of wind that touches the ground and tears through towns is a tornado.", "distractors": ["drought", "blizzard", "monsoon"]}
+{"gold": "hurricane", "wrong": "tornado", "sentence": "A huge tropical storm with strong winds that forms over warm ocean water is a hurricane.", "distractors": ["drought", "blizzard", "monsoon"]}
+{"gold": "lava", "wrong": "ash", "sentence": "Molten rock that flows out of a volcano when it erupts is called lava.", "distractors": ["steam", "mud", "smoke"]}
+{"gold": "magma", "wrong": "lava", "sentence": "Molten rock that is still underground, beneath the surface of the Earth, is called magma.", "distractors": ["ash", "mud", "gas"]}
+{"gold": "fossil", "wrong": "crystal", "sentence": "The preserved remains of an ancient plant or animal found in rock is called a fossil.", "distractors": ["mineral", "seed", "pebble"]}
+{"gold": "coral", "wrong": "kelp", "sentence": "Large colorful reefs in warm tropical seas are built by tiny animals called coral.", "distractors": ["algae", "moss", "sponge"]}
+{"gold": "pearl", "wrong": "opal", "sentence": "A shiny white gem that forms inside an oyster is called a pearl.", "distractors": ["ruby", "jade", "amber"]}
+{"gold": "sand", "wrong": "dust", "sentence": "Tiny grains of rock and shell found on beaches and in deserts are called sand.", "distractors": ["clay", "mud", "gravel"]}
+{"gold": "Sun", "wrong": "Moon", "sentence": "The star at the center of our solar system, around which Earth orbits, is the Sun.", "distractors": ["Mars", "Venus", "Saturn"]}
+{"gold": "Moon", "wrong": "Mars", "sentence": "The natural satellite that orbits Earth about once every month is the Moon.", "distractors": ["Venus", "Sun", "Pluto"]}
+{"gold": "Jupiter", "wrong": "Saturn", "sentence": "The largest planet in the solar system, famous for its Great Red Spot, is Jupiter.", "distractors": ["Neptune", "Uranus", "Mars"]}
+{"gold": "Saturn", "wrong": "Jupiter", "sentence": "The planet best known for the bright icy rings around its middle is Saturn.", "distractors": ["Neptune", "Uranus", "Mars"]}
+{"gold": "Mars", "wrong": "Venus", "sentence": "The red planet, which has the tallest volcano in the solar system, is Mars.", "distractors": ["Mercury", "Neptune", "Jupiter"]}
+{"gold": "Venus", "wrong": "Mercury", "sentence": "The hottest planet in the solar system, wrapped in thick clouds, is Venus.", "distractors": ["Mars", "Saturn", "Neptune"]}
+{"gold": "Neptune", "wrong": "Uranus", "sentence": "The farthest planet from the Sun in our solar system is Neptune, a blue ice giant.", "distractors": ["Saturn", "Jupiter", "Mars"]}
+{"gold": "Uranus", "wrong": "Neptune", "sentence": "The ice giant planet that rotates on its side, tilted almost ninety degrees, is Uranus.", "distractors": ["Saturn", "Jupiter", "Mars"]}
+{"gold": "Earth", "wrong": "Mars", "sentence": "The only planet known to have life, and the third from the Sun, is Earth.", "distractors": ["Venus", "Mercury", "Jupiter"]}
+{"gold": "Pluto", "wrong": "Ceres", "sentence": "The dwarf planet that was once counted as the ninth planet, until 2006, is Pluto.", "distractors": ["Eris", "Titan", "Io"]}
+{"gold": "meteor", "wrong": "comet", "sentence": "A streak of light across the night sky from a space rock burning up is a meteor.", "distractors": ["planet", "star", "satellite"]}
+{"gold": "planet", "wrong": "comet", "sentence": "A large round body that orbits a star, such as Earth or Mars, is called a planet.", "distractors": ["moon", "galaxy", "sun"]}
+{"gold": "star", "wrong": "planet", "sentence": "A huge ball of burning gas that gives off its own light, like the Sun, is a star.", "distractors": ["comet", "moon", "galaxy"]}
+{"gold": "galaxy", "wrong": "planet", "sentence": "A giant system of billions of stars held together by gravity is called a galaxy.", "distractors": ["moon", "comet", "cluster"]}
+{"gold": "orbit", "wrong": "axis", "sentence": "The curved path that a planet follows as it travels around the Sun is its orbit.", "distractors": ["core", "crust", "tail"]}
+{"gold": "crater", "wrong": "canyon", "sentence": "A bowl-shaped hole left on the Moon's surface by a falling space rock is called a crater.", "distractors": ["valley", "cave", "ridge"]}
+{"gold": "rocket", "wrong": "plane", "sentence": "The vehicle that carries satellites and astronauts into space by burning fuel is a rocket.", "distractors": ["balloon", "train", "helicopter"]}
+{"gold": "telescope", "wrong": "microscope", "sentence": "Long ago, Galileo used a telescope to discover four large moons orbiting Jupiter.", "distractors": ["compass", "prism", "camera"]}
+{"gold": "year", "wrong": "month", "sentence": "Earth takes about three hundred and sixty-five days to orbit the Sun, which is one year.", "distractors": ["hour", "week", "decade"]}
+{"gold": "day", "wrong": "year", "sentence": "The time it takes for Earth to rotate once on its axis is one day.", "distractors": ["month", "week", "hour"]}
+{"gold": "month", "wrong": "week", "sentence": "The Moon takes about twenty-nine days to cycle through its phases, which is roughly one month.", "distractors": ["year", "hour", "decade"]}
+{"gold": "eclipse", "wrong": "tide", "sentence": "When the Moon passes directly between the Earth and the Sun, we see a solar eclipse.", "distractors": ["orbit", "season", "comet"]}
+{"gold": "whale", "wrong": "shark", "sentence": "The largest animal that has ever lived on Earth is the blue whale, which feeds on tiny krill.", "distractors": ["dolphin", "elephant", "squid"]}
+{"gold": "elephant", "wrong": "rhino", "sentence": "The largest land animal, known for its long trunk and big ears, is the elephant.", "distractors": ["giraffe", "hippo", "bear"]}
+{"gold": "giraffe", "wrong": "camel", "sentence": "The tallest animal in the world, which uses its very long neck to eat leaves from treetops, is the giraffe.", "distractors": ["zebra", "moose", "horse"]}
+{"gold": "cheetah", "wrong": "lion", "sentence": "The fastest land animal, able to sprint at over one hundred kilometers per hour, is the cheetah.", "distractors": ["leopard", "tiger", "jaguar"]}
+{"gold": "lion", "wrong": "tiger", "sentence": "The big cat with a thick mane, often called the king of the jungle, is the lion.", "distractors": ["leopard", "cheetah", "puma"]}
+{"gold": "penguin", "wrong": "ostrich", "sentence": "The flightless bird that lives in Antarctica and swims very well is the penguin.", "distractors": ["gull", "emu", "parrot"]}
+{"gold": "ostrich", "wrong": "eagle", "sentence": "The largest living bird, which cannot fly but can run very fast, is the ostrich.", "distractors": ["emu", "swan", "owl"]}
+{"gold": "owl", "wrong": "hawk", "sentence": "The bird known for hunting at night and turning its head almost all the way around is the owl.", "distractors": ["crow", "duck", "swan"]}
+{"gold": "bat", "wrong": "squirrel", "sentence": "The only mammal that can truly fly, sleeping upside down in caves, is the bat.", "distractors": ["lemur", "otter", "mouse"]}
+{"gold": "dolphin", "wrong": "shark", "sentence": "The intelligent sea mammal that uses clicks to find fish and often leaps from the water is the dolphin.", "distractors": ["seal", "eel", "tuna"]}
+{"gold": "spider", "wrong": "ant", "sentence": "An eight-legged creature that spins a web to catch its prey is a spider.", "distractors": ["bee", "fly", "wasp"]}
+{"gold": "bee", "wrong": "wasp", "sentence": "The insect that collects nectar from flowers and makes honey in a hive is the bee.", "distractors": ["ant", "moth", "beetle"]}
+{"gold": "camel", "wrong": "horse", "sentence": "The animal nicknamed the ship of the desert, which stores fat in its hump, is the camel.", "distractors": ["donkey", "llama", "goat"]}
+{"gold": "kangaroo", "wrong": "rabbit", "sentence": "The marsupial that carries its baby in a pouch and hops across Australia is the kangaroo.", "distractors": ["deer", "hare", "mouse"]}
+{"gold": "koala", "wrong": "panda", "sentence": "The sleepy Australian marsupial that eats eucalyptus leaves all day is the koala.", "distractors": ["sloth", "lemur", "monkey"]}
+{"gold": "panda", "wrong": "koala", "sentence": "The black and white bear that eats bamboo in the mountains of China is the panda.", "distractors": ["sloth", "tiger", "wolf"]}
+{"gold": "bear", "wrong": "wolf", "sentence": "The large furry animal that sleeps through winter in a cave and loves honey is the bear.", "distractors": ["fox", "deer", "moose"]}
+{"gold": "wolf", "wrong": "fox", "sentence": "A wild canine that lives in packs and howls at the moon at night is the wolf.", "distractors": ["bear", "lynx", "coyote"]}
+{"gold": "horse", "wrong": "cow", "sentence": "A mare and her baby, called a foal, are members of the species known as the horse.", "distractors": ["pig", "goat", "deer"]}
+{"gold": "sheep", "wrong": "goat", "sentence": "Wool for warm sweaters and blankets comes mostly from the fleece of the sheep.", "distractors": ["cow", "llama", "camel"]}
+{"gold": "dog", "wrong": "cat", "sentence": "The domestic animal often called man's best friend, which wags its tail when happy, is the dog.", "distractors": ["horse", "pig", "goat"]}
+{"gold": "eagle", "wrong": "vulture", "sentence": "The large bird of prey with sharp talons that appears on the national seal of the United States is the eagle.", "distractors": ["hawk", "crow", "owl"]}
+{"gold": "salmon", "wrong": "trout", "sentence": "The fish that swims upstream from the ocean to the river where it was born to lay eggs is the salmon.", "distractors": ["tuna", "cod", "eel"]}
+{"gold": "shark", "wrong": "eel", "sentence": "A large fish with a fin on its back and rows of sharp teeth, feared by swimmers, is the shark.", "distractors": ["tuna", "cod", "trout"]}
+{"gold": "mosquito", "wrong": "flea", "sentence": "The insect whose bite can spread malaria and other diseases is the mosquito.", "distractors": ["tick", "beetle", "moth"]}
+{"gold": "insect", "wrong": "reptile", "sentence": "A creature with six legs, three body parts and often wings, like a beetle, is an insect.", "distractors": ["fish", "bird", "mammal"]}
+{"gold": "fish", "wrong": "mammal", "sentence": "An animal that lives underwater and breathes through gills, such as a trout, is a fish.", "distractors": ["reptile", "insect", "bird"]}
+{"gold": "bird", "wrong": "reptile", "sentence": "Any animal with feathers, a beak and wings, like a sparrow, is a bird.", "distractors": ["fish", "insect", "mammal"]}
+{"gold": "honey", "wrong": "sugar", "sentence": "The sweet golden food that bees make from flower nectar is honey.", "distractors": ["milk", "syrup", "jam"]}
+{"gold": "milk", "wrong": "juice", "sentence": "Cows are kept on farms to produce milk, which is also used to make cheese and butter.", "distractors": ["wool", "honey", "water"]}
+{"gold": "wool", "wrong": "cotton", "sentence": "The soft warm fibre that is shorn from sheep and spun into sweaters is wool.", "distractors": ["silk", "linen", "leather"]}
+{"gold": "roots", "wrong": "leaves", "sentence": "A plant absorbs water and minerals from the soil through its roots.", "distractors": ["stem", "bark", "seeds"]}
+{"gold": "leaves", "wrong": "roots", "sentence": "Plants take in carbon dioxide from the air through tiny pores in their leaves.", "distractors": ["stem", "bark", "seeds"]}
+{"gold": "seed", "wrong": "bulb", "sentence": "A flowering plant grows from a tiny seed planted in the soil.", "distractors": ["stem", "fruit", "bud"]}
+{"gold": "oak", "wrong": "pine", "sentence": "The tree that produces acorns and has strong, hard wood is the oak.", "distractors": ["maple", "birch", "elm"]}
+{"gold": "pine", "wrong": "oak", "sentence": "The evergreen tree with needle-like leaves and woody cones is the pine.", "distractors": ["maple", "willow", "palm"]}
+{"gold": "bamboo", "wrong": "rice", "sentence": "The fast-growing tall grass with hollow stems that giant pandas love to eat is bamboo.", "distractors": ["wheat", "corn", "reed"]}
+{"gold": "rose", "wrong": "tulip", "sentence": "The flower with thorns on its stem, often given on Valentine's Day, is the rose.", "distractors": ["daisy", "lily", "orchid"]}
+{"gold": "tulip", "wrong": "daisy", "sentence": "The flower that is a symbol of the Netherlands and grows from a bulb is the tulip.", "distractors": ["lily", "rose", "orchid"]}
+{"gold": "apple", "wrong": "pear", "sentence": "A fruit that is said to have fallen near Isaac Newton when he thought about gravity is the apple.", "distractors": ["peach", "plum", "cherry"]}
+{"gold": "banana", "wrong": "lemon", "sentence": "The long yellow fruit that monkeys are often shown eating, with a peel you remove, is the banana.", "distractors": ["grape", "melon", "mango"]}
+{"gold": "grape", "wrong": "olive", "sentence": "Wine is made by fermenting the juice of the grape, which grows on vines.", "distractors": ["fig", "plum", "lemon"]}
+{"gold": "potato", "wrong": "carrot", "sentence": "A starchy tuber that grows underground and is turned into fries and chips is the potato.", "distractors": ["onion", "tomato", "bean"]}
+{"gold": "carrot", "wrong": "beet", "sentence": "The orange root vegetable that rabbits are famously fond of is the carrot.", "distractors": ["onion", "radish", "cabbage"]}
+{"gold": "wheat", "wrong": "rice", "sentence": "Bread is made from flour, which is milled mostly from the grains of the wheat plant.", "distractors": ["rye", "corn", "barley"]}
+{"gold": "rice", "wrong": "wheat", "sentence": "The grain grown in flooded paddies that is a staple food across Asia is rice.", "distractors": ["corn", "rye", "barley"]}
+{"gold": "corn", "wrong": "wheat", "sentence": "Popcorn is a snack made by heating the dried kernels of corn until they burst.", "distractors": ["rye", "rice", "barley"]}
+{"gold": "coffee", "wrong": "tea", "sentence": "The drink made from roasted beans that gives many people energy in the morning is coffee.", "distractors": ["cocoa", "juice", "soda"]}
+{"gold": "heart", "wrong": "lung", "sentence": "The organ that pumps blood around the body, beating about seventy times a minute, is the heart.", "distractors": ["liver", "brain", "kidney"]}
+{"gold": "lungs", "wrong": "hearts", "sentence": "We breathe air in and out using a pair of organs in the chest called the lungs.", "distractors": ["jaw", "stomach", "muscles"]}
+{"gold": "brain", "wrong": "heart", "sentence": "The organ inside the skull that controls thinking, memory and movement is the brain.", "distractors": ["liver", "spine", "lung"]}
+{"gold": "skull", "wrong": "spine", "sentence": "The bone that protects the brain at the top of the body is the skull.", "distractors": ["jaw", "pelvis", "femur"]}
+{"gold": "skin", "wrong": "liver", "sentence": "The largest organ of the human body, covering it from head to toe, is the skin.", "distractors": ["brain", "bone", "muscle"]}
+{"gold": "stomach", "wrong": "kidney", "sentence": "Food travels down the esophagus and is churned with acid in the stomach.", "distractors": ["lung", "heart", "liver"]}
+{"gold": "bones", "wrong": "muscles", "sentence": "An adult human skeleton is made up of around two hundred and six bones.", "distractors": ["teeth", "joints", "lungs"]}
+{"gold": "teeth", "wrong": "bones", "sentence": "Most healthy adults normally have thirty-two teeth, which are used for biting and chewing food.", "distractors": ["jaw", "fingers", "hands"]}
+{"gold": "blood", "wrong": "water", "sentence": "The red liquid pumped by the heart through arteries and veins is called blood.", "distractors": ["sweat", "milk", "oil"]}
+{"gold": "eyes", "wrong": "ears", "sentence": "We see the world around us with our eyes, which detect light.", "distractors": ["nose", "tongue", "skin"]}
+{"gold": "ears", "wrong": "eyes", "sentence": "We hear sounds with our ears, which also help us keep our balance.", "distractors": ["nose", "tongue", "lips"]}
+{"gold": "tongue", "wrong": "throat", "sentence": "The muscle in the mouth that helps us taste food and speak is the tongue.", "distractors": ["lips", "teeth", "jaw"]}
+{"gold": "spine", "wrong": "skull", "sentence": "The column of bones running down the middle of the back that protects the spinal cord is the spine.", "distractors": ["jaw", "pelvis", "femur"]}
+{"gold": "sweat", "wrong": "tears", "sentence": "The body cools itself down on a hot day by releasing sweat through the skin.", "distractors": ["urine", "oil", "mucus"]}
+{"gold": "tears", "wrong": "sweat", "sentence": "Onions make our eyes water because they trigger the production of tears.", "distractors": ["urine", "mucus", "oil"]}
+{"gold": "fingers", "wrong": "arms", "sentence": "Counting the thumbs on both hands, most people have ten fingers in total.", "distractors": ["legs", "feet", "ears"]}
+{"gold": "DNA", "wrong": "RNA", "sentence": "The molecule that carries genetic instructions in living cells, shaped like a double helix, is DNA.", "distractors": ["ATP", "protein", "enzyme"]}
+{"gold": "cell", "wrong": "atom", "sentence": "The smallest basic unit of life that makes up all living things is the cell.", "distractors": ["organ", "tissue", "gene"]}
+{"gold": "atom", "wrong": "cell", "sentence": "The smallest unit of an element that keeps its chemical properties is the atom.", "distractors": ["molecule", "ion", "quark"]}
+{"gold": "molecule", "wrong": "ion", "sentence": "Two hydrogen atoms bonded to one oxygen atom form a single water molecule.", "distractors": ["cell", "crystal", "proton"]}
+{"gold": "hydrogen", "wrong": "argon", "sentence": "The lightest and most abundant element in the universe is hydrogen, which fuels stars.", "distractors": ["oxygen", "carbon", "lithium"]}
+{"gold": "nitrogen", "wrong": "oxygen", "sentence": "About seventy-eight percent of the air we breathe is made of nitrogen.", "distractors": ["argon", "carbon", "radon"]}
+{"gold": "carbon", "wrong": "silicon", "sentence": "Diamonds and pencil graphite are both made of the same element, carbon.", "distractors": ["iron", "sulfur", "neon"]}
+{"gold": "iron", "wrong": "copper", "sentence": "The metal that makes up most of the Earth's core and is used to make steel is iron.", "distractors": ["tin", "zinc", "lead"]}
+{"gold": "gold", "wrong": "silver", "sentence": "The yellow precious metal used in wedding rings and pirate treasure is gold.", "distractors": ["copper", "iron", "tin"]}
+{"gold": "copper", "wrong": "zinc", "sentence": "Electrical wires are usually made from copper because it conducts electricity so well.", "distractors": ["tin", "lead", "nickel"]}
+{"gold": "silver", "wrong": "copper", "sentence": "The metal with the highest electrical conductivity of all, used in cutlery and jewelry, is silver.", "distractors": ["tin", "zinc", "lead"]}
+{"gold": "mercury", "wrong": "iron", "sentence": "The only metal that is liquid at room temperature, once used in thermometers, is mercury.", "distractors": ["lead", "zinc", "tin"]}
+{"gold": "calcium", "wrong": "iron", "sentence": "Milk is good for strong bones and teeth because it is rich in calcium.", "distractors": ["sodium", "copper", "carbon"]}
+{"gold": "diamond", "wrong": "ruby", "sentence": "The hardest natural substance known, a crystal form of carbon, is the diamond.", "distractors": ["emerald", "quartz", "opal"]}
+{"gold": "neon", "wrong": "argon", "sentence": "The glowing red-orange gas used in bright advertising signs is neon.", "distractors": ["radon", "xenon", "krypton"]}
+{"gold": "steel", "wrong": "brass", "sentence": "The strong alloy of iron and carbon used to build skyscrapers and bridges is steel.", "distractors": ["bronze", "copper", "tin"]}
+{"gold": "bronze", "wrong": "brass", "sentence": "The alloy of copper and tin used to make ancient statues and medals is bronze.", "distractors": ["steel", "iron", "zinc"]}
+{"gold": "glass", "wrong": "plastic", "sentence": "Windows are made from a hard transparent material, usually melted sand, called glass.", "distractors": ["wood", "rubber", "paper"]}
+{"gold": "paper", "wrong": "cloth", "sentence": "Wood pulp from trees is pressed and dried into thin sheets of paper.", "distractors": ["stone", "leather", "metal"]}
+{"gold": "oil", "wrong": "coal", "sentence": "The black liquid pumped from underground wells and refined into gasoline is crude oil.", "distractors": ["water", "wax", "salt"]}
+{"gold": "water", "wrong": "oil", "sentence": "Ice, liquid and steam are the three forms of the same substance, which is water.", "distractors": ["salt", "alcohol", "milk"]}
+{"gold": "ice", "wrong": "steam", "sentence": "Water freezes at zero degrees Celsius and turns into solid ice.", "distractors": ["fog", "mud", "dew"]}
+{"gold": "steam", "wrong": "ice", "sentence": "When water boils at one hundred degrees Celsius, it turns into steam.", "distractors": ["fog", "smoke", "ash"]}
+{"gold": "salt", "wrong": "sugar", "sentence": "The white mineral we sprinkle on food and that makes seawater taste bitter is salt.", "distractors": ["pepper", "flour", "starch"]}
+{"gold": "acid", "wrong": "base", "sentence": "A sour liquid such as lemon juice or vinegar is classified chemically as an acid.", "distractors": ["metal", "salt", "gas"]}
+{"gold": "rust", "wrong": "soot", "sentence": "When iron is left in damp air for a long time, it slowly turns to orange rust.", "distractors": ["dust", "mud", "ash"]}
+{"gold": "magnet", "wrong": "battery", "sentence": "The metal object that attracts iron and has a north and south pole is a magnet.", "distractors": ["lens", "motor", "prism"]}
+{"gold": "electricity", "wrong": "heat", "sentence": "Lightning is a giant natural spark of electricity that travels from clouds to the ground.", "distractors": ["fire", "water", "wind"]}
+{"gold": "gravity", "wrong": "friction", "sentence": "The force that pulls objects toward the center of the Earth and keeps us on the ground is gravity.", "distractors": ["inertia", "pressure", "thrust"]}
+{"gold": "light", "wrong": "sound", "sentence": "Nothing in the universe travels faster than light, which moves at about three hundred thousand kilometers per second.", "distractors": ["heat", "energy", "wind"]}
+{"gold": "sound", "wrong": "light", "sentence": "In space there is no air, so no sound can travel there, which is why explosions are silent.", "distractors": ["wind", "heat", "gravity"]}
+{"gold": "energy", "wrong": "force", "sentence": "The ability to do work or cause change, measured in joules, is called energy.", "distractors": ["mass", "power", "heat"]}
+{"gold": "temperature", "wrong": "pressure", "sentence": "A thermometer is an instrument used to measure temperature, which tells us how hot something is.", "distractors": ["humidity", "speed", "weight"]}
+{"gold": "pressure", "wrong": "temperature", "sentence": "A barometer is a device that measures atmospheric pressure, which falls before a storm arrives.", "distractors": ["humidity", "altitude", "wind"]}
+{"gold": "wind", "wrong": "rain", "sentence": "Moving air created by differences in temperature across the Earth is called wind.", "distractors": ["dust", "cloud", "snow"]}
+{"gold": "rain", "wrong": "snow", "sentence": "Water droplets that fall from clouds to the ground are called rain.", "distractors": ["hail", "fog", "dew"]}
+{"gold": "cloud", "wrong": "smoke", "sentence": "A visible mass of tiny water droplets floating high in the sky is called a cloud.", "distractors": ["fog", "rain", "wind"]}
+{"gold": "lightning", "wrong": "thunder", "sentence": "A giant electrical spark between clouds and the ground produces a flash called lightning.", "distractors": ["hail", "rain", "wind"]}
+{"gold": "thunder", "wrong": "wind", "sentence": "The sound you hear after a bolt of lightning, caused by rapidly heated air, is thunder.", "distractors": ["hail", "rain", "snow"]}
+{"gold": "shadow", "wrong": "reflection", "sentence": "A dark shape on the ground made when an object blocks the Sun's light is a shadow.", "distractors": ["echo", "glare", "dream"]}
+{"gold": "mirror", "wrong": "lens", "sentence": "A smooth glass surface coated with metal that lets you see your own reflection is a mirror.", "distractors": ["window", "prism", "screen"]}
+{"gold": "lens", "wrong": "prism", "sentence": "A curved piece of glass in a magnifying glass that bends light is called a lens.", "distractors": ["mirror", "filter", "screen"]}
+{"gold": "compass", "wrong": "clock", "sentence": "A navigation instrument with a magnetic needle that points north is a compass.", "distractors": ["map", "radar", "chart"]}
+{"gold": "clock", "wrong": "ruler", "sentence": "The instrument whose hands point to the hour and minute is a clock.", "distractors": ["scale", "compass", "calendar"]}
+{"gold": "triangle", "wrong": "square", "sentence": "A shape with three straight sides and three corners is called a triangle.", "distractors": ["circle", "kite", "oval"]}
+{"gold": "square", "wrong": "circle", "sentence": "A four-sided shape with all sides equal and four right angles is a square.", "distractors": ["oval", "kite", "star"]}
+{"gold": "circle", "wrong": "oval", "sentence": "A round shape in which every point on the edge is the same distance from the center is a circle.", "distractors": ["square", "triangle", "hexagon"]}
+{"gold": "hexagon", "wrong": "square", "sentence": "A shape with six straight sides, like the cells of a honeycomb, is a hexagon.", "distractors": ["oval", "kite", "star"]}
+{"gold": "cube", "wrong": "sphere", "sentence": "A solid with six identical square faces, like a die, is a cube.", "distractors": ["cone", "prism", "pyramid"]}
+{"gold": "sphere", "wrong": "cube", "sentence": "A perfectly round three-dimensional object, such as a basketball, is a sphere.", "distractors": ["cone", "cylinder", "pyramid"]}
+{"gold": "pi", "wrong": "tau", "sentence": "The ratio of a circle's circumference to its diameter, about 3.14, is called pi.", "distractors": ["phi", "sigma", "delta"]}
+{"gold": "zero", "wrong": "one", "sentence": "The number that, when added to any other number, leaves it unchanged is zero.", "distractors": ["ten", "two", "hundred"]}
+{"gold": "prime", "wrong": "even", "sentence": "A number greater than one that can be divided only by one and itself is called a prime.", "distractors": ["odd", "square", "whole"]}
+{"gold": "even", "wrong": "odd", "sentence": "A whole number that can be divided exactly by two with nothing left over is called even.", "distractors": ["prime", "square", "negative"]}
+{"gold": "odd", "wrong": "even", "sentence": "A whole number such as seven that leaves a remainder of one when divided by two is odd.", "distractors": ["prime", "square", "negative"]}
+{"gold": "ten", "wrong": "two", "sentence": "Our standard counting system is based on powers of ten, which is why it is called decimal.", "distractors": ["twelve", "sixty", "eight"]}
+{"gold": "hundred", "wrong": "thousand", "sentence": "A century is a period of one hundred years, counted from the first to the last.", "distractors": ["ten", "fifty", "million"]}
+{"gold": "half", "wrong": "quarter", "sentence": "Cutting a pizza into two equal pieces gives each person a half.", "distractors": ["third", "fifth", "sixth"]}
+{"gold": "quarter", "wrong": "half", "sentence": "Cutting a cake into four equal slices gives each slice one quarter.", "distractors": ["third", "fifth", "sixth"]}
+{"gold": "angle", "wrong": "length", "sentence": "The space between two lines that meet at a point is measured as an angle.", "distractors": ["area", "width", "volume"]}
+{"gold": "perimeter", "wrong": "area", "sentence": "The total distance around the outside edge of a shape is its perimeter.", "distractors": ["volume", "width", "height"]}
+{"gold": "radius", "wrong": "diameter", "sentence": "The distance from the center of a circle to its edge is the radius.", "distractors": ["height", "width", "length"]}
+{"gold": "sum", "wrong": "product", "sentence": "The result you get when you add two numbers together is called the sum.", "distractors": ["difference", "quotient", "average"]}
+{"gold": "product", "wrong": "sum", "sentence": "The result you get when you multiply two numbers together is called the product.", "distractors": ["difference", "quotient", "average"]}
+{"gold": "parallel", "wrong": "perpendicular", "sentence": "Two straight lines that stay the same distance apart and never meet are called parallel.", "distractors": ["circular", "vertical", "diagonal"]}
+{"gold": "degrees", "wrong": "meters", "sentence": "A right angle, like the corner of a page, measures exactly ninety degrees.", "distractors": ["inches", "feet", "grams"]}

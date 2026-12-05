@@ -1,0 +1,6 @@
+TRAIN=e112v VISITS=26,27,28,29,37,38,39,40,41 .venv/bin/python e101_box_restart.py read entry,model e112new
+TRAIN=e112v VISITS=26,28,37,39,41 .venv/bin/python e101_box_restart.py read e110f-a-r16 e112new
+TRAIN=e112v VISITS=27,29,38,40 .venv/bin/python e101_box_restart.py read e110f-b-r16 e112new
+TRAIN=e112v VISITS=26,27,28,29,37,38,39,40,41 .venv/bin/python e101_box_restart.py read entry,model e84f
+TRAIN=e112v VISITS=26,28,37,39,41 .venv/bin/python e101_box_restart.py read e110f-a-r16 e84f
+TRAIN=e112v VISITS=27,29,38,40 .venv/bin/python e101_box_restart.py read e110f-b-r16 e84f

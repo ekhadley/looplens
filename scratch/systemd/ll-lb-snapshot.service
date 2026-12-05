@@ -1,0 +1,6 @@
+[Unit]
+Description=looplens: save the leaderboard JSON when it has changed (scratch/lb_snapshot.sh)
+
+[Service]
+Type=oneshot
+ExecStart=/home/ek/wgmn/looplens/scratch/lb_snapshot.sh

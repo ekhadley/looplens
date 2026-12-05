@@ -1,0 +1,3 @@
+mkdir -p dl && .venv/bin/hf download eekay/looplens-acts --repo-type dataset --include 'e108/box/e108-F-s0-r16.safetensors' --local-dir dl | tail -1 && cp dl/e108/box/*.safetensors runs/restart/ && ls runs/restart
+TRAIN=e110v VISITS=26,27,28,29,37,38,39,40,41 .venv/bin/python e101_box_restart.py read entry,model e110new
+TRAIN=e110v VISITS=11,17,26,32,38 .venv/bin/python e101_box_restart.py read e108-F-s0-r16 e110new

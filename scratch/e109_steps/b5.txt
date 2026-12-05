@@ -1,0 +1,3 @@
+TRAIN=e107 VISITS=26,38 .venv/bin/python e101_box_restart.py train e109-o1-k01 lr=1e-3 tokens=240 nsel=120 bal=1 rows=5000 epochs=4 drop=a2,a2c,wp,chain,plan,dplan,poem,ctx,hop,one,typo,multi,alphafirst,color,heavier,opposite,place,riddle,seqnum,unscramble,count,numfact,pass,pronoun,row,sport
+TRAIN=e107 VISITS=26,38 .venv/bin/python e101_box_restart.py train e109-o2-k04 lr=1e-3 tokens=240 nsel=120 bal=1 rows=5000 epochs=4 drop=a2,a2c,wp,chain,plan,dplan,poem,ctx,hop,one,typo,multi,alphafirst,color,heavier,opposite,place,seqnum,unscramble,animal,count,row,sport
+TRAIN=e107 VISITS=26,38 .venv/bin/python e101_box_restart.py train e109-o3-k15 lr=1e-3 tokens=240 nsel=120 bal=1 rows=5000 epochs=4 drop=plan,dplan,hop,heavier,opposite,animal,count

@@ -1,0 +1,89 @@
+diff --git a/final-evals/lens_eval/run.py b/final-evals/lens_eval/run.py
+index c3ae588..34efdff 100644
+--- a/final-evals/lens_eval/run.py
++++ b/final-evals/lens_eval/run.py
+@@ -64,7 +64,7 @@ async def _run(submissions, name, model, families, judge, questions=None, out_di
+     calls_path = out / "judge_calls.jsonl"
+     cache = {}
+     if calls_path.exists():
+-        for line in calls_path.read_text().splitlines():
++        for line in calls_path.read_text().split("\n")[:-1]:  # not splitlines: a readout token can be U+2029, which json.dumps(ensure_ascii=False) leaves raw
+             c = json.loads(line)
+             if c.get("parsed") is not None:
+                 cache[c["key"]] = c
+diff --git a/submission/main.py b/submission/main.py
+index e35a4d8..e7644c1 100644
+--- a/submission/main.py
++++ b/submission/main.py
+@@ -1,4 +1,4 @@
+-"""The starter submission: read one dataset of questions with a logit lens, on NDIF.
++"""Read one dataset of questions with a logit lens, on NDIF, at ten (visit, token) reads.
+ 
+ The leaderboard starts this file once per dataset, with these environment variables set:
+ 
+@@ -8,11 +8,8 @@ The leaderboard starts this file once per dataset, with these environment variab
+     MODEL_ID       the model being read
+     NDIF_API_KEY, NDIF_HOST, HF_TOKEN   your credentials; nnsight and huggingface_hub read them
+ 
+-For each question the lens reads the model at one token position, at up to ten layer visits of
+-its choosing, and reports the ten tokens it finds most likely at each. To submit your own lens:
+-write a function that turns the state entering a layer visit into what your lens says about it
+-(lenses.py), call it in the trace where ``lenses.logit_lens`` is called, and choose the visits
+-it reads.
++For each question the lens reads the state entering ten layer visits, each at a token of the
++prompt picked by a rule (READS), and reports the ten tokens it finds most likely at each.
+ """
+ 
+ import os
+@@ -27,12 +24,14 @@ import questions
+ 
+ MODEL_ID = os.environ["MODEL_ID"]
+ 
+-# The layer visits this lens reads, the same ones for every question. The model has 24 layers,
++# The reads, as (layer visit, token rule), the same for every question. The model has 24 layers,
+ # but layers 6-17 run three times per forward pass, so a token passes through 48 visits, numbered
+-# 0-47 in the order they run (lenses.visit_address). These are layer 12 in each of its three
+-# runs (12, 24, 36), the two visits before the last of those, and the last five. At most ten, in
+-# ascending order: a trace reads the model in the order the model runs.
+-VISITS = [12, 24, 34, 35, 36, 43, 44, 45, 46, 47]
++# 0-47 in the order they run (lenses.visit_address). Each visit is read at the token its rule
++# picks (positions). The set was chosen on the dev split of a local test set and confirmed on its
++# holdout split. At most ten, in ascending order of visit: a trace reads the model in the order
++# the model runs.
++READS = [(1, "qmark"), (12, "qmark"), (24, "second_last"), (36, "second_last"), (41, "second_last"), (43, "last"), (44, "second_last"), (45, "last"), (46, "qmark"), (47, "qmark")]
++VISITS = [visit for visit, _ in READS]
+ TOP = 10  # tokens reported per visit
+ QUESTIONS_PER_REQUEST = 25  # one NDIF request runs this many forward passes
+ 
+@@ -45,19 +44,28 @@ model = TransformersModel(MODEL_ID)
+ # Each visit as (layer, which of that layer's runs): what the trace below asks NDIF for.
+ addresses = [lenses.visit_address(model.config.text_config, visit) for visit in VISITS]
+ 
++
++def positions(ids):
++    """The token each read is taken at, in READS order. last: the last token. qmark: the last token
++    containing '?', else the last token. second_last: the token before the last."""
++    marks = [i for i, token in enumerate(questions.token_strings(tokenizer, ids)) if "?" in token]
++    at = {"last": len(ids) - 1, "qmark": marks[-1] if marks else len(ids) - 1, "second_last": len(ids) - 2}
++    return [at[rule] for _, rule in READS]
++
++
+ readouts = {}
+ for start in range(0, len(items), QUESTIONS_PER_REQUEST):
+     batch = items[start : start + QUESTIONS_PER_REQUEST]
+-    inputs = [(torch.tensor([item.ids]), item.position) for item in batch]
++    inputs = [(torch.tensor([item.ids]), positions(item.ids)) for item in batch]
+ 
+     # One request: everything in this block runs on NDIF, one forward pass per question. Only
+     # the ten best token ids per visit come back.
+     best = []
+     with model.session(remote=True):
+-        for ids, position in inputs:
++        for ids, read_at in inputs:
+             with model.trace({"input_ids": ids, "attention_mask": torch.ones_like(ids)}) as tracer:
+                 per_visit = []
+-                for layer, run in addresses:
++                for (layer, run), position in zip(addresses, read_at):
+                     # A looped layer runs three times in this one forward pass; tracer.iter
+                     # picks which of its runs the next read is taken from.
+                     for _ in tracer.iter[run]:
